@@ -1,313 +1,262 @@
 <!DOCTYPE html>
+<!-- DOCTYPE: indica al navegador que esto es un documento HTML5 moderno -->
+<!-- =====================================================================
+     PÁGINA: MI MÉTODO (forma de trabajar)
+     Archivo: proceso.html
+     Estilos que usa: css/styles.css (comunes) + css/proceso.css (solo de esta página)
+
+     CÓMO LEER ESTE HTML
+     HTML son «etiquetas» que dicen QUÉ es cada cosa de la página:
+         <etiqueta atributo="valor">contenido</etiqueta>
+     Las etiquetas se abren <así> y se cierran </así>; unas dentro de otras.
+     El atributo class="nombre" conecta la etiqueta con su aspecto en el CSS.
+     Atributos frecuentes:
+         href   = dirección a la que lleva un enlace
+         src    = ruta del archivo de una imagen
+         alt    = descripción de la imagen para quien no puede verla
+         target="_blank" = abre el enlace en una pestaña nueva
+         rel="noopener noreferrer" = medida de seguridad para enlaces externos
+         aria-label = texto para lectores de pantalla (accesibilidad)
+
+     ETIQUETAS QUE APARECEN EN ESTE ARCHIVO
+      <html>     = raíz del documento; lang="es" indica que está en español
+      <head>     = información «invisible»: título, estilos, descripción...
+      <meta>     = dato sobre la página (codificación, descripción...)
+      <title>    = título que sale en la pestaña del navegador
+      <link>     = enlaza con otro archivo (estilos CSS, canales RSS...)
+      <body>     = todo lo que se ve en la página
+      <header>   = cabecera
+      <a>        = enlace (href = a dónde lleva)
+      <span>     = trozo de texto dentro de una línea
+      <small>    = texto pequeño
+      <nav>      = zona de menú / enlaces de navegación
+      <div>      = caja genérica para agrupar cosas
+      <main>     = contenido principal
+      <section>  = sección temática
+      <p>        = párrafo
+      <h1>       = título principal (solo uno por página)
+      <br>       = salto de línea
+      <h2>       = título de sección
+      <article>  = bloque independiente (tarjeta, proyecto...)
+      <h3>       = subtítulo
+      <aside>    = contenido lateral
+      <strong>   = texto importante (negrita)
+      <ul>       = lista con viñetas
+      <li>       = elemento de una lista
+      <footer>   = pie de página
+
+     Guía completa del código: LEEME_GUIA_DEL_CODIGO.md
+     ===================================================================== -->
 <html lang="es">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-  <meta content="Metodolog&iacute;a de trabajo de Rafael Lanti Garrocho para abordar proyectos inform&aacute;ticos." name="description"/>
-  <title>
-   Mi m&eacute;todo | Rafael Lanti Garrocho
-  </title>
-  <link href="css/styles.css" rel="stylesheet"/>
-  <link href="css/proceso.css" rel="stylesheet"/>
- </head>
- <body>
-  <header class="cabecera-sitio">
-   <a class="marca" href="index.html">
-    <span class="simbolo-marca">
-     RL
-    </span>
-    <span class="nombre-marca">
-     Rafael Lanti Garrocho
-     <small>
-      Inform&aacute;tica &middot; Sistemas &middot; Redes
-     </small>
-    </span>
-   </a>
-   <nav aria-label="Navegaci&oacute;n principal" class="navegacion">
-    <a class="" href="index.html">
-     Inicio
-    </a>
-    <a class="" href="sobre-mi.html">
-     Sobre m&iacute;
-    </a>
-    <a class="" href="habilidades.html">
-     Habilidades
-    </a>
-    <a class="" href="proyectos.html">
-     Proyectos
-    </a>
-    <a class="activo" href="proceso.html">
-     Mi m&eacute;todo
-    </a>
-    <a class="contacto-navegacion" href="contacto.html">
-     Contacto &nearrow;
-    </a>
-   </nav>
-  </header>
-  <div class="estructura-pagina">
-   <main class="contenido-principal">
-    <section class="portada-interior contenedor">
-     <p class="antetitulo">
-      04 / MI M&Eacute;TODO
-     </p>
-     <h1>
-      Analizar. Configurar.
-      <br/>
-      <span>
-       Probar. Mejorar.
-      </span>
-     </h1>
-     <p class="introduccion-interior">
-      Me gusta tener claro el objetivo antes de empezar. Una forma de trabajo ordenada ayuda a resolver
-                    incidencias, aprender por el camino y entregar un resultado fiable.
-     </p>
-    </section>
-    <section class="seccion contenedor">
-     <div class="introduccion-metodo">
-      <p class="antetitulo">
-       DE PRINCIPIO A FIN
-      </p>
-      <h2>
-       Un proceso claro, adaptable a cada tarea.
-      </h2>
-     </div>
-     <div class="pasos-metodo">
-      <article>
-       <span class="numero-paso">
-        01
-       </span>
-       <span class="simbolo-metodo">
-        ◎
-       </span>
-       <div>
-        <h3>
-         Entender el problema
-        </h3>
-        <p>
-         Escucho las necesidades, identifico el objetivo y aclaro las dudas antes de empezar.
-        </p>
-       </div>
-       <small>
-        AN&Aacute;LISIS
-       </small>
-      </article>
-      <article>
-       <span class="numero-paso">
-        02
-       </span>
-       <span class="simbolo-metodo">
-        &telrec;
-       </span>
-       <div>
-        <h3>
-         Investigar y planificar
-        </h3>
-        <p>
-         Consulto documentaci&oacute;n, comparo opciones y divido el trabajo en pasos concretos.
-        </p>
-       </div>
-       <small>
-        PLANIFICACI&Oacute;N
-       </small>
-      </article>
-      <article>
-       <span class="numero-paso">
-        03
-       </span>
-       <span class="simbolo-metodo">
-        &lt;/&gt;
-       </span>
-       <div>
-        <h3>
-         Implementar la soluci&oacute;n
-        </h3>
-        <p>
-         Desarrollo, configuro o ajusto los elementos necesarios con orden y atenci&oacute;n al detalle.
-        </p>
-       </div>
-       <small>
-        EJECUCI&Oacute;N
-       </small>
-      </article>
-      <article>
-       <span class="numero-paso">
-        04
-       </span>
-       <span class="simbolo-metodo">
-        &checkmark;
-       </span>
-       <div>
-        <h3>
-         Probar y corregir
-        </h3>
-        <p>
-         Compruebo el funcionamiento, reviso errores y hago los cambios necesarios.
-        </p>
-       </div>
-       <small>
-        VALIDACI&Oacute;N
-       </small>
-      </article>
-      <article>
-       <span class="numero-paso">
-        05
-       </span>
-       <span class="simbolo-metodo">
-        &nearrow;
-       </span>
-       <div>
-        <h3>
-         Entregar y aprender
-        </h3>
-        <p>
-         Reviso el resultado final y me quedo con lo aprendido para aplicarlo en el siguiente
-                                reto.
-        </p>
-       </div>
-       <small>
-        MEJORA CONTINUA
-       </small>
-      </article>
-     </div>
-    </section>
-    <section class="destacado-metodo contenedor">
-     <span>
-      &ldquo;
-     </span>
-     <div>
-      <p class="antetitulo">
-       MI FILOSOF&Iacute;A
-      </p>
-      <h2>
-       Prefiero entender bien una soluci&oacute;n y hacerla mantenible antes que resolverlo todo deprisa.
-      </h2>
-     </div>
-    </section>
-   </main>
-   <aside aria-label="Barra lateral de acceso r&aacute;pido" class="barra-lateral">
-    <div class="tarjeta-lateral">
-     <div class="perfil-lateral">
-      <span class="avatar-lateral">
-       RL
-      </span>
-      <div class="datos-lateral">
-       <strong>
-        Rafael Lanti
-       </strong>
-       <small>
-        ASIR &middot; Redes y Sistemas
-       </small>
-      </div>
-     </div>
-     <div class="estado-lateral">
-      <span class="punto-estado">
-      </span>
-      <span>
-       Disponible
-      </span>
-     </div>
+
+  <head>
+    <!-- Codificación de caracteres UTF-8: permite tildes, la ñ y símbolos -->
+    <meta charset="utf-8">
+    <!-- Hace que la página se adapte al ancho de los móviles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Descripción de la página: es el texto que suelen mostrar los buscadores (Google...) -->
+    <meta
+      name="description"
+      content="Metodología de trabajo de Rafael Lanti Garrocho para abordar proyectos informáticos."
+    >
+    <!-- Título que aparece en la pestaña del navegador -->
+    <title>Mi método | Rafael Lanti Garrocho</title>
+    <!-- Estilos (CSS) COMUNES a todas las páginas -->
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Estilos (CSS) propios de esta página: css/proceso.css -->
+    <link rel="stylesheet" href="css/proceso.css">
+  </head>
+
+  <body>
+    <!-- Cabecera de la web (arriba): logo a la izquierda y menú a la derecha -->
+    <header class="cabecera-sitio">
+      <!-- Logo + nombre de la persona (es un enlace a la página de inicio) -->
+      <a class="marca" href="index.html">
+        <span class="simbolo-marca">RL</span>
+        <span class="nombre-marca">
+          Rafael Lanti Garrocho
+          <small>Informática · Sistemas · Redes</small>
+        </span>
+      </a>
+      <!-- Menú de navegación principal -->
+      <nav class="navegacion" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+        <a href="habilidades.html">Habilidades</a>
+        <a href="proyectos.html">Proyectos</a>
+        <a class="activo" href="proceso.html">Mi método</a>
+        <!-- Botón oscuro «Contacto» del menú -->
+        <a class="contacto-navegacion" href="contacto.html">Contacto ↗</a>
+      </nav>
+    </header>
+
+    <!-- Estructura general: contenido principal a la izquierda y barra lateral a la derecha -->
+    <div class="estructura-pagina">
+      <!-- Zona principal de contenido de cada página -->
+      <main class="contenido-principal">
+        <!-- Portada de las páginas interiores: título grande + texto de introducción  —
+             Título: «Analizar. Configurar. Probar. Mejorar.» -->
+        <section class="portada-interior contenedor">
+          <!-- Texto pequeño en mayúsculas encima del título (con una raya verde delante) -->
+          <p class="antetitulo">04 / MI MÉTODO</p>
+          <h1>Analizar. Configurar. <br> <span>Probar. Mejorar.</span></h1>
+          <!-- Párrafo de introducción de las páginas interiores -->
+          <p class="introduccion-interior">
+            Me gusta tener claro el objetivo antes de empezar. Una forma de trabajo ordenada ayuda a
+            resolver incidencias, aprender por el camino y entregar un resultado fiable.
+          </p>
+        </section>
+        <!-- Sección de la página con espacio vertical arriba y abajo  —  Título: «Un proceso
+             claro, adaptable a cada tarea.» -->
+        <section class="seccion contenedor">
+          <!-- Introducción de la sección del método -->
+          <div class="introduccion-metodo">
+            <!-- Texto pequeño en mayúsculas encima del título (con una raya verde delante) -->
+            <p class="antetitulo">DE PRINCIPIO A FIN</p>
+            <h2>Un proceso claro, adaptable a cada tarea.</h2>
+          </div>
+          <!-- Lista de los pasos del método -->
+          <div class="pasos-metodo">
+            <article>
+              <span class="numero-paso">01</span>
+              <span class="simbolo-metodo">◎</span>
+              <div>
+                <h3>Entender el problema</h3>
+                <p>
+                  Escucho las necesidades, identifico el objetivo y aclaro las dudas antes de
+                  empezar.
+                </p>
+              </div>
+              <small>ANÁLISIS</small>
+            </article>
+            <article>
+              <span class="numero-paso">02</span>
+              <span class="simbolo-metodo">⌕</span>
+              <div>
+                <h3>Investigar y planificar</h3>
+                <p>
+                  Consulto documentación, comparo opciones y divido el trabajo en pasos concretos.
+                </p>
+              </div>
+              <small>PLANIFICACIÓN</small>
+            </article>
+            <article>
+              <span class="numero-paso">03</span>
+              <span class="simbolo-metodo">&lt;/&gt;</span>
+              <div>
+                <h3>Implementar la solución</h3>
+                <p>
+                  Desarrollo, configuro o ajusto los elementos necesarios con orden y atención al
+                  detalle.
+                </p>
+              </div>
+              <small>EJECUCIÓN</small>
+            </article>
+            <article>
+              <span class="numero-paso">04</span>
+              <span class="simbolo-metodo">✓</span>
+              <div>
+                <h3>Probar y corregir</h3>
+                <p>Compruebo el funcionamiento, reviso errores y hago los cambios necesarios.</p>
+              </div>
+              <small>VALIDACIÓN</small>
+            </article>
+            <article>
+              <span class="numero-paso">05</span>
+              <span class="simbolo-metodo">↗</span>
+              <div>
+                <h3>Entregar y aprender</h3>
+                <p>
+                  Reviso el resultado final y me quedo con lo aprendido para aplicarlo en el
+                  siguiente reto.
+                </p>
+              </div>
+              <small>MEJORA CONTINUA</small>
+            </article>
+          </div>
+        </section>
+        <!-- Bloque final con la frase «Mi filosofía» -->
+        <section class="destacado-metodo contenedor">
+          <span>“</span>
+          <div>
+            <!-- Texto pequeño en mayúsculas encima del título (con una raya verde delante) -->
+            <p class="antetitulo">MI FILOSOFÍA</p>
+            <h2>
+              Prefiero entender bien una solución y hacerla mantenible antes que resolverlo todo
+              deprisa.
+            </h2>
+          </div>
+        </section>
+      </main>
+      <!-- Barra lateral derecha con accesos rápidos (se queda fija al bajar la página) -->
+      <aside class="barra-lateral" aria-label="Barra lateral de acceso rápido">
+        <!-- Tarjeta lateral: perfil y disponibilidad -->
+        <div class="tarjeta-lateral">
+          <!-- Fila con las iniciales y el nombre, dentro de la tarjeta de perfil -->
+          <div class="perfil-lateral">
+            <span class="avatar-lateral">RL</span>
+            <!-- Nombre y estudios al lado del avatar -->
+            <div class="datos-lateral">
+              <strong>Rafael Lanti</strong>
+              <small>ASIR · Redes y Sistemas</small>
+            </div>
+          </div>
+          <!-- Etiqueta verde clara que indica «Disponible» -->
+          <div class="estado-lateral">
+            <span class="punto-estado"></span>
+            <span>Disponible</span>
+          </div>
+        </div>
+        <div class="tarjeta-lateral">
+          <p class="titulo-lateral">SECCIONES</p>
+          <!-- Menú de enlaces numerados de la barra lateral -->
+          <nav class="menu-lateral" aria-label="Menú lateral">
+            <a href="index.html"><span>00</span> Inicio</a>
+            <a href="sobre-mi.html"><span>01</span> Sobre mí</a>
+            <a href="habilidades.html"><span>02</span> Habilidades</a>
+            <a href="proyectos.html"><span>03</span> Proyectos</a>
+            <a class="activo-lateral" href="proceso.html"><span>04</span> Mi método</a>
+            <a href="contacto.html"><span>05</span> Contacto</a>
+          </nav>
+        </div>
+        <div class="tarjeta-lateral">
+          <p class="titulo-lateral">ESPECIALIDADES</p>
+          <!-- Lista con viñetas (puntos) de especialidades -->
+          <ul class="lista-lateral">
+            <li>Redes y Subnetting IPv4</li>
+            <li>Routers y conectividad Wi-Fi</li>
+            <li>Administración de sistemas</li>
+            <li>HTML5 y CSS3</li>
+          </ul>
+        </div>
+        <div class="tarjeta-lateral">
+          <p class="titulo-lateral">CANALES Y REDES</p>
+          <!-- Rejilla de 2 columnas con botones a redes y canales -->
+          <div class="enlaces-lateral">
+            <a
+              href="https://www.linkedin.com/in/rafael-lanti-garrocho-1a99183ab?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn ↗
+            </a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="rss.xml">Canal RSS ↗</a>
+            <a href="atom.xml">Canal Atom ↗</a>
+          </div>
+        </div>
+      </aside>
     </div>
-    <div class="tarjeta-lateral">
-     <p class="titulo-lateral">
-      SECCIONES
-     </p>
-     <nav aria-label="Men&uacute; lateral" class="menu-lateral">
-      <a href="index.html">
-       <span>
-        00
-       </span>
-       Inicio
+
+    <!-- Pie de página (abajo del todo) -->
+    <footer class="pie-sitio">
+      <!-- Logo + nombre de la persona (es un enlace a la página de inicio) -->
+      <a class="marca" href="index.html">
+        <span class="simbolo-marca">RL</span>
+        <span class="nombre-marca">Rafael Lanti Garrocho <small>Portfolio profesional</small></span>
       </a>
-      <a href="sobre-mi.html">
-       <span>
-        01
-       </span>
-       Sobre m&iacute;
-      </a>
-      <a href="habilidades.html">
-       <span>
-        02
-       </span>
-       Habilidades
-      </a>
-      <a href="proyectos.html">
-       <span>
-        03
-       </span>
-       Proyectos
-      </a>
-      <a class="activo-lateral" href="proceso.html">
-       <span>
-        04
-       </span>
-       Mi m&eacute;todo
-      </a>
-      <a href="contacto.html">
-       <span>
-        05
-       </span>
-       Contacto
-      </a>
-     </nav>
-    </div>
-    <div class="tarjeta-lateral">
-     <p class="titulo-lateral">
-      ESPECIALIDADES
-     </p>
-     <ul class="lista-lateral">
-      <li>
-       Redes y Subnetting IPv4
-      </li>
-      <li>
-       Routers y conectividad Wi-Fi
-      </li>
-      <li>
-       Administraci&oacute;n de sistemas
-      </li>
-      <li>
-       HTML5 y CSS3
-      </li>
-     </ul>
-    </div>
-    <div class="tarjeta-lateral">
-     <p class="titulo-lateral">
-      CANALES Y REDES
-     </p>
-     <div class="enlaces-lateral">
-      <a href="https://www.linkedin.com/in/rafael-lanti-garrocho-1a99183ab?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" rel="noopener noreferrer" target="_blank">
-       LinkedIn &nearrow;
-      </a>
-      <a href="https://github.com/" rel="noopener noreferrer" target="_blank">
-       GitHub &nearrow;
-      </a>
-      <a href="rss.xml">
-       Canal RSS &nearrow;
-      </a>
-      <a href="atom.xml">
-       Canal Atom &nearrow;
-      </a>
-     </div>
-    </div>
-   </aside>
-  </div>
-  <footer class="pie-sitio">
-   <a class="marca" href="index.html">
-    <span class="simbolo-marca">
-     RL
-    </span>
-    <span class="nombre-marca">
-     Rafael Lanti Garrocho
-     <small>
-      Portfolio profesional
-     </small>
-    </span>
-   </a>
-   <p>
-    En formaci&oacute;n, con ganas de aprender y aportar.
-   </p>
-   <a href="contacto.html">
-    Hablemos &nearrow;
-   </a>
-  </footer>
- </body>
+      <p>En formación, con ganas de aprender y aportar.</p>
+      <a href="contacto.html">Hablemos ↗</a>
+    </footer>
+  </body>
 </html>

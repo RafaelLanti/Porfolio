@@ -1,429 +1,351 @@
 <!DOCTYPE html>
+<!-- DOCTYPE: indica al navegador que esto es un documento HTML5 moderno -->
+<!-- =====================================================================
+     PÁGINA: PROYECTOS Y EXPERIENCIA
+     Archivo: proyectos.html
+     Estilos que usa: css/styles.css (comunes) + css/proyectos.css (solo de esta página)
+
+     CÓMO LEER ESTE HTML
+     HTML son «etiquetas» que dicen QUÉ es cada cosa de la página:
+         <etiqueta atributo="valor">contenido</etiqueta>
+     Las etiquetas se abren <así> y se cierran </así>; unas dentro de otras.
+     El atributo class="nombre" conecta la etiqueta con su aspecto en el CSS.
+     Atributos frecuentes:
+         href   = dirección a la que lleva un enlace
+         src    = ruta del archivo de una imagen
+         alt    = descripción de la imagen para quien no puede verla
+         target="_blank" = abre el enlace en una pestaña nueva
+         rel="noopener noreferrer" = medida de seguridad para enlaces externos
+         aria-label = texto para lectores de pantalla (accesibilidad)
+
+     ETIQUETAS QUE APARECEN EN ESTE ARCHIVO
+      <html>     = raíz del documento; lang="es" indica que está en español
+      <head>     = información «invisible»: título, estilos, descripción...
+      <meta>     = dato sobre la página (codificación, descripción...)
+      <title>    = título que sale en la pestaña del navegador
+      <link>     = enlaza con otro archivo (estilos CSS, canales RSS...)
+      <body>     = todo lo que se ve en la página
+      <header>   = cabecera
+      <a>        = enlace (href = a dónde lleva)
+      <span>     = trozo de texto dentro de una línea
+      <small>    = texto pequeño
+      <nav>      = zona de menú / enlaces de navegación
+      <div>      = caja genérica para agrupar cosas
+      <main>     = contenido principal
+      <section>  = sección temática
+      <p>        = párrafo
+      <h1>       = título principal (solo uno por página)
+      <br>       = salto de línea
+      <article>  = bloque independiente (tarjeta, proyecto...)
+      <i>        = aquí se usa como elemento decorativo
+      <b>        = texto en negrita
+      <h2>       = título de sección
+      <strong>   = texto importante (negrita)
+      <aside>    = contenido lateral
+      <ul>       = lista con viñetas
+      <li>       = elemento de una lista
+      <footer>   = pie de página
+
+     Guía completa del código: LEEME_GUIA_DEL_CODIGO.md
+     ===================================================================== -->
 <html lang="es">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-  <meta content="Proyectos y experiencias pr&aacute;cticas de Rafael Lanti Garrocho en desarrollo web y comunicaci&oacute;n digital." name="description"/>
-  <title>
-   Proyectos | Rafael Lanti Garrocho
-  </title>
-  <link href="css/styles.css" rel="stylesheet"/>
-  <link href="css/proyectos.css" rel="stylesheet"/>
- </head>
- <body>
-  <header class="cabecera-sitio">
-   <a class="marca" href="index.html">
-    <span class="simbolo-marca">
-     RL
-    </span>
-    <span class="nombre-marca">
-     Rafael Lanti Garrocho
-     <small>
-      Inform&aacute;tica &middot; Sistemas &middot; Redes
-     </small>
-    </span>
-   </a>
-   <nav aria-label="Navegaci&oacute;n principal" class="navegacion">
-    <a class="" href="index.html">
-     Inicio
-    </a>
-    <a class="" href="sobre-mi.html">
-     Sobre m&iacute;
-    </a>
-    <a class="" href="habilidades.html">
-     Habilidades
-    </a>
-    <a class="activo" href="proyectos.html">
-     Proyectos
-    </a>
-    <a class="" href="proceso.html">
-     Mi m&eacute;todo
-    </a>
-    <a class="contacto-navegacion" href="contacto.html">
-     Contacto &nearrow;
-    </a>
-   </nav>
-  </header>
-  <div class="estructura-pagina">
-   <main class="contenido-principal">
-    <section class="portada-interior contenedor">
-     <p class="antetitulo">
-      03 / PROYECTOS Y EXPERIENCIA
-     </p>
-     <h1>
-      Trabajo pr&aacute;ctico.
-      <br/>
-      <span>
-       Resultados que contar.
-      </span>
-     </h1>
-     <p class="introduccion-interior">
-      Una selecci&oacute;n de experiencias reales en las que he participado. Quiero seguir ampliando este
-                    apartado con enlaces, capturas y detalles t&eacute;cnicos de cada proyecto.
-     </p>
-    </section>
-    <section class="seccion contenedor lista-proyectos">
-     <article class="proyecto">
-      <div class="ilustracion-proyecto ilustracion-web">
-       <div class="marco-navegador">
-        <div class="barra-superior-navegador">
-         <i>
-         </i>
-         <i>
-         </i>
-         <i>
-         </i>
-         <span>
-          empresa-web.es
-         </span>
-        </div>
-        <div class="pagina-navegador">
-         <div class="menu-navegador">
-          <b>
-           MARCA
-          </b>
-          <span>
-           Inicio　 Servicios　 Contacto
-          </span>
-         </div>
-         <div class="portada-navegador">
-          <div>
-           <i>
-           </i>
-           <i>
-           </i>
-           <i>
-           </i>
-           <b>
-           </b>
+
+  <head>
+    <!-- Codificación de caracteres UTF-8: permite tildes, la ñ y símbolos -->
+    <meta charset="utf-8">
+    <!-- Hace que la página se adapte al ancho de los móviles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Descripción de la página: es el texto que suelen mostrar los buscadores (Google...) -->
+    <meta
+      name="description"
+      content="Proyectos y experiencias prácticas de Rafael Lanti Garrocho en desarrollo web y comunicación digital."
+    >
+    <!-- Título que aparece en la pestaña del navegador -->
+    <title>Proyectos | Rafael Lanti Garrocho</title>
+    <!-- Estilos (CSS) COMUNES a todas las páginas -->
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Estilos (CSS) propios de esta página: css/proyectos.css -->
+    <link rel="stylesheet" href="css/proyectos.css">
+  </head>
+
+  <body>
+    <!-- Cabecera de la web (arriba): logo a la izquierda y menú a la derecha -->
+    <header class="cabecera-sitio">
+      <!-- Logo + nombre de la persona (es un enlace a la página de inicio) -->
+      <a class="marca" href="index.html">
+        <span class="simbolo-marca">RL</span>
+        <span class="nombre-marca">
+          Rafael Lanti Garrocho
+          <small>Informática · Sistemas · Redes</small>
+        </span>
+      </a>
+      <!-- Menú de navegación principal -->
+      <nav class="navegacion" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+        <a href="habilidades.html">Habilidades</a>
+        <a class="activo" href="proyectos.html">Proyectos</a>
+        <a href="proceso.html">Mi método</a>
+        <!-- Botón oscuro «Contacto» del menú -->
+        <a class="contacto-navegacion" href="contacto.html">Contacto ↗</a>
+      </nav>
+    </header>
+
+    <!-- Estructura general: contenido principal a la izquierda y barra lateral a la derecha -->
+    <div class="estructura-pagina">
+      <!-- Zona principal de contenido de cada página -->
+      <main class="contenido-principal">
+        <!-- Portada de las páginas interiores: título grande + texto de introducción  —
+             Título: «Trabajo práctico. Resultados que contar.» -->
+        <section class="portada-interior contenedor">
+          <!-- Texto pequeño en mayúsculas encima del título (con una raya verde delante) -->
+          <p class="antetitulo">03 / PROYECTOS Y EXPERIENCIA</p>
+          <h1>Trabajo práctico. <br> <span>Resultados que contar.</span></h1>
+          <!-- Párrafo de introducción de las páginas interiores -->
+          <p class="introduccion-interior">
+            Una selección de experiencias reales en las que he participado. Quiero seguir ampliando
+            este apartado con enlaces, capturas y detalles técnicos de cada proyecto.
+          </p>
+        </section>
+        <!-- Sección de la página con espacio vertical arriba y abajo · Lista de todos los
+             proyectos  —  Título: «Creación y renovación de una web empresarial» -->
+        <section class="seccion contenedor lista-proyectos">
+          <!-- Un proyecto (ilustración a un lado y texto al otro)  —  Título: «Creación y
+               renovación de una web empresarial»  (se repite 3 veces seguidas) -->
+          <article class="proyecto">
+            <!-- Caja con la ilustración que acompaña a cada proyecto · Ilustración web -->
+            <div class="ilustracion-proyecto ilustracion-web">
+              <!-- Dibujo de la ventana de un navegador -->
+              <div class="marco-navegador">
+                <!-- Barra superior del navegador dibujado -->
+                <div class="barra-superior-navegador">
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                  <span>empresa-web.es</span>
+                </div>
+                <!-- Página dentro del navegador dibujado -->
+                <div class="pagina-navegador">
+                  <!-- Menú del navegador dibujado -->
+                  <div class="menu-navegador">
+                    <b>MARCA</b>
+                    <span>Inicio Servicios Contacto</span>
+                  </div>
+                  <!-- Portada dentro del navegador dibujado -->
+                  <div class="portada-navegador">
+                    <div><i></i> <i></i> <i></i> <b></b></div>
+                    <!-- Imagen dentro del navegador dibujado -->
+                    <div class="imagen-navegador"></div>
+                  </div>
+                  <!-- Tarjetas dentro del navegador dibujado -->
+                  <div class="tarjetas-navegador"><i></i> <i></i> <i></i></div>
+                </div>
+              </div>
+              <span class="etiqueta-ilustracion">DESARROLLO WEB</span>
+            </div>
+            <!-- Texto del proyecto -->
+            <div class="contenido-proyecto">
+              <p class="subtitulo-proyecto">01 / PRÁCTICAS EN EMPRESA</p>
+              <h2>Creación y renovación de una web empresarial</h2>
+              <p>
+                Participé en la creación de una página web y en la actualización de su estilo visual
+                y organización.
+              </p>
+              <!-- Bloque con un título en negrita (Objetivo / Mi contribución) y su texto  (se
+                   repite 2 veces seguidas) -->
+              <div class="detalle-proyecto">
+                <strong>Objetivo</strong>
+                <p>
+                  Mejorar la presentación del contenido y dar una estructura más clara a la web.
+                </p>
+              </div>
+              <div class="detalle-proyecto">
+                <strong>Mi contribución</strong>
+                <p>Trabajo con la estructura y los estilos de la página durante las prácticas.</p>
+              </div>
+              <!-- Etiquetas con las tecnologías usadas (HTML, CSS...) -->
+              <div class="etiquetas-proyecto">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Estructura web</span>
+              </div>
+              <!-- Caja destacada con el resultado del proyecto -->
+              <div class="resultado-proyecto">
+                <small>RESULTADO</small>
+                <p>Web reorganizada y con una presentación visual renovada.</p>
+              </div>
+            </div>
+          </article>
+          <article class="proyecto">
+            <!-- Caja con la ilustración que acompaña a cada proyecto · Ilustración del proyecto
+                 de crecimiento en redes -->
+            <div class="ilustracion-proyecto ilustracion-crecimiento">
+              <!-- Cabecera del gráfico: nombre del proyecto y «×5» -->
+              <div class="cabecera-crecimiento">
+                <span>PROYECTO · CLUB DEPORTIVO</span>
+                <b>×5</b>
+              </div>
+              <!-- Cifra grande «+400.000» con su explicación -->
+              <div class="crecimiento-destacado">
+                +400.000
+                <small>visitas adicionales aprox.</small>
+              </div>
+              <!-- Las dos barras del gráfico: Antes y Después -->
+              <div class="barras-crecimiento">
+                <div><span></span> <small>Antes</small></div>
+                <div><span></span> <small>Después</small></div>
+              </div>
+              <span class="etiqueta-ilustracion">COMUNICACIÓN DIGITAL</span>
+            </div>
+            <!-- Texto del proyecto -->
+            <div class="contenido-proyecto">
+              <p class="subtitulo-proyecto">02 / PROYECTO DE COMUNICACIÓN</p>
+              <h2>Incremento de visitas en redes sociales de un club deportivo</h2>
+              <p>
+                Una experiencia complementaria a mi perfil técnico, centrada en la presencia digital
+                de una entidad deportiva.
+              </p>
+              <!-- Bloque con un título en negrita (Objetivo / Mi contribución) y su texto  (se
+                   repite 2 veces seguidas) -->
+              <div class="detalle-proyecto">
+                <strong>Objetivo</strong>
+                <p>Mejorar el alcance y la visibilidad del contenido del club.</p>
+              </div>
+              <div class="detalle-proyecto">
+                <strong>Mi contribución</strong>
+                <p>Participación en la gestión de las redes sociales del club.</p>
+              </div>
+              <!-- Caja destacada con el resultado del proyecto -->
+              <div class="resultado-proyecto">
+                <small>RESULTADO COMUNICADO</small>
+                <p>
+                  Las visitas pasaron de unas 100.000 a unas 500.000: aproximadamente 400.000 más.
+                </p>
+              </div>
+            </div>
+          </article>
+          <article class="proyecto">
+            <!-- Caja con la ilustración que acompaña a cada proyecto · Ilustración del proyecto
+                 de páginas web -->
+            <div class="ilustracion-proyecto ilustracion-sitios">
+              <!-- Conjunto de hojas apiladas -->
+              <div class="capas-sitio">
+                <!-- Hoja que simula una página web · Hoja que está detrás -->
+                <div class="hoja-sitio hoja-trasera"></div>
+                <!-- Hoja que simula una página web · Hoja que está delante -->
+                <div class="hoja-sitio hoja-delantera">
+                  <span>WEB</span>
+                  <b>Ideas claras. <br> Presencia digital.</b>
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                </div>
+              </div>
+              <span class="etiqueta-ilustracion">PÁGINAS WEB</span>
+            </div>
+            <!-- Texto del proyecto -->
+            <div class="contenido-proyecto">
+              <p class="subtitulo-proyecto">03 / PROYECTOS WEB</p>
+              <h2>Páginas web publicadas para empresas</h2>
+              <p>
+                He creado y publicado algunas páginas web para empresas, aplicando lo que he
+                aprendido de desarrollo web.
+              </p>
+              <!-- Bloque con un título en negrita (Objetivo / Mi contribución) y su texto -->
+              <div class="detalle-proyecto">
+                <strong>Mi contribución</strong>
+                <p>
+                  Creación de páginas y organización del contenido para presentar información de
+                  forma clara.
+                </p>
+              </div>
+              <!-- Caja destacada con el resultado del proyecto -->
+              <div class="resultado-proyecto">
+                <small>PRÓXIMA MEJORA</small>
+                <p>
+                  Añadir aquí enlaces a las webs reales y capturas de pantalla para que se puedan
+                  visitar.
+                </p>
+              </div>
+            </div>
+          </article>
+          <!-- Nota de aviso o transparencia al final de la página -->
+          <p class="aviso">
+            <strong>Nota:</strong>
+            los gráficos son ilustraciones visuales, no capturas de los trabajos originales. No se
+            han añadido nombres de clientes ni métricas no proporcionadas.
+          </p>
+        </section>
+      </main>
+      <!-- Barra lateral derecha con accesos rápidos (se queda fija al bajar la página) -->
+      <aside class="barra-lateral" aria-label="Barra lateral de acceso rápido">
+        <!-- Tarjeta lateral: perfil y disponibilidad -->
+        <div class="tarjeta-lateral">
+          <!-- Fila con las iniciales y el nombre, dentro de la tarjeta de perfil -->
+          <div class="perfil-lateral">
+            <span class="avatar-lateral">RL</span>
+            <!-- Nombre y estudios al lado del avatar -->
+            <div class="datos-lateral">
+              <strong>Rafael Lanti</strong>
+              <small>ASIR · Redes y Sistemas</small>
+            </div>
           </div>
-          <div class="imagen-navegador">
+          <!-- Etiqueta verde clara que indica «Disponible» -->
+          <div class="estado-lateral">
+            <span class="punto-estado"></span>
+            <span>Disponible</span>
           </div>
-         </div>
-         <div class="tarjetas-navegador">
-          <i>
-          </i>
-          <i>
-          </i>
-          <i>
-          </i>
-         </div>
         </div>
-       </div>
-       <span class="etiqueta-ilustracion">
-        DESARROLLO WEB
-       </span>
-      </div>
-      <div class="contenido-proyecto">
-       <p class="subtitulo-proyecto">
-        01 / PR&Aacute;CTICAS EN EMPRESA
-       </p>
-       <h2>
-        Creaci&oacute;n y renovaci&oacute;n de una web empresarial
-       </h2>
-       <p>
-        Particip&eacute; en la creaci&oacute;n de una p&aacute;gina web y en la actualizaci&oacute;n de su estilo visual y
-                            organizaci&oacute;n.
-       </p>
-       <div class="detalle-proyecto">
-        <strong>
-         Objetivo
-        </strong>
-        <p>
-         Mejorar la presentaci&oacute;n del contenido y dar una estructura m&aacute;s clara a la web.
-        </p>
-       </div>
-       <div class="detalle-proyecto">
-        <strong>
-         Mi contribuci&oacute;n
-        </strong>
-        <p>
-         Trabajo con la estructura y los estilos de la p&aacute;gina durante las pr&aacute;cticas.
-        </p>
-       </div>
-       <div class="etiquetas-proyecto">
-        <span>
-         HTML
-        </span>
-        <span>
-         CSS
-        </span>
-        <span>
-         Estructura web
-        </span>
-       </div>
-       <div class="resultado-proyecto">
-        <small>
-         RESULTADO
-        </small>
-        <p>
-         Web reorganizada y con una presentaci&oacute;n visual renovada.
-        </p>
-       </div>
-      </div>
-     </article>
-     <article class="proyecto">
-      <div class="ilustracion-proyecto ilustracion-crecimiento">
-       <div class="cabecera-crecimiento">
-        <span>
-         PROYECTO &middot; CLUB DEPORTIVO
-        </span>
-        <b>
-         &times;5
-        </b>
-       </div>
-       <div class="crecimiento-destacado">
-        +400.000
-        <small>
-         visitas adicionales aprox.
-        </small>
-       </div>
-       <div class="barras-crecimiento">
-        <div>
-         <span>
-         </span>
-         <small>
-          Antes
-         </small>
+        <div class="tarjeta-lateral">
+          <p class="titulo-lateral">SECCIONES</p>
+          <!-- Menú de enlaces numerados de la barra lateral -->
+          <nav class="menu-lateral" aria-label="Menú lateral">
+            <a href="index.html"><span>00</span> Inicio</a>
+            <a href="sobre-mi.html"><span>01</span> Sobre mí</a>
+            <a href="habilidades.html"><span>02</span> Habilidades</a>
+            <a class="activo-lateral" href="proyectos.html"><span>03</span> Proyectos</a>
+            <a href="proceso.html"><span>04</span> Mi método</a>
+            <a href="contacto.html"><span>05</span> Contacto</a>
+          </nav>
         </div>
-        <div>
-         <span>
-         </span>
-         <small>
-          Despu&eacute;s
-         </small>
+        <div class="tarjeta-lateral">
+          <p class="titulo-lateral">ESPECIALIDADES</p>
+          <!-- Lista con viñetas (puntos) de especialidades -->
+          <ul class="lista-lateral">
+            <li>Redes y Subnetting IPv4</li>
+            <li>Routers y conectividad Wi-Fi</li>
+            <li>Administración de sistemas</li>
+            <li>HTML5 y CSS3</li>
+          </ul>
         </div>
-       </div>
-       <span class="etiqueta-ilustracion">
-        COMUNICACI&Oacute;N DIGITAL
-       </span>
-      </div>
-      <div class="contenido-proyecto">
-       <p class="subtitulo-proyecto">
-        02 / PROYECTO DE COMUNICACI&Oacute;N
-       </p>
-       <h2>
-        Incremento de visitas en redes sociales de un club deportivo
-       </h2>
-       <p>
-        Una experiencia complementaria a mi perfil t&eacute;cnico, centrada en la presencia digital de una
-                            entidad deportiva.
-       </p>
-       <div class="detalle-proyecto">
-        <strong>
-         Objetivo
-        </strong>
-        <p>
-         Mejorar el alcance y la visibilidad del contenido del club.
-        </p>
-       </div>
-       <div class="detalle-proyecto">
-        <strong>
-         Mi contribuci&oacute;n
-        </strong>
-        <p>
-         Participaci&oacute;n en la gesti&oacute;n de las redes sociales del club.
-        </p>
-       </div>
-       <div class="resultado-proyecto">
-        <small>
-         RESULTADO COMUNICADO
-        </small>
-        <p>
-         Las visitas pasaron de unas 100.000 a unas 500.000: aproximadamente 400.000 m&aacute;s.
-        </p>
-       </div>
-      </div>
-     </article>
-     <article class="proyecto">
-      <div class="ilustracion-proyecto ilustracion-sitios">
-       <div class="capas-sitio">
-        <div class="hoja-sitio hoja-trasera">
+        <div class="tarjeta-lateral">
+          <p class="titulo-lateral">CANALES Y REDES</p>
+          <!-- Rejilla de 2 columnas con botones a redes y canales -->
+          <div class="enlaces-lateral">
+            <a
+              href="https://www.linkedin.com/in/rafael-lanti-garrocho-1a99183ab?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn ↗
+            </a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="rss.xml">Canal RSS ↗</a>
+            <a href="atom.xml">Canal Atom ↗</a>
+          </div>
         </div>
-        <div class="hoja-sitio hoja-delantera">
-         <span>
-          WEB
-         </span>
-         <b>
-          Ideas claras.
-          <br/>
-          Presencia digital.
-         </b>
-         <i>
-         </i>
-         <i>
-         </i>
-         <i>
-         </i>
-        </div>
-       </div>
-       <span class="etiqueta-ilustracion">
-        P&Aacute;GINAS WEB
-       </span>
-      </div>
-      <div class="contenido-proyecto">
-       <p class="subtitulo-proyecto">
-        03 / PROYECTOS WEB
-       </p>
-       <h2>
-        P&aacute;ginas web publicadas para empresas
-       </h2>
-       <p>
-        He creado y publicado algunas p&aacute;ginas web para empresas, aplicando lo que he aprendido de
-                            desarrollo web.
-       </p>
-       <div class="detalle-proyecto">
-        <strong>
-         Mi contribuci&oacute;n
-        </strong>
-        <p>
-         Creaci&oacute;n de p&aacute;ginas y organizaci&oacute;n del contenido para presentar informaci&oacute;n de forma
-                                clara.
-        </p>
-       </div>
-       <div class="resultado-proyecto">
-        <small>
-         PR&Oacute;XIMA MEJORA
-        </small>
-        <p>
-         A&ntilde;adir aqu&iacute; enlaces a las webs reales y capturas de pantalla para que se puedan visitar.
-        </p>
-       </div>
-      </div>
-     </article>
-     <p class="aviso">
-      <strong>
-       Nota:
-      </strong>
-      los gr&aacute;ficos son ilustraciones visuales, no capturas de los trabajos
-                    originales. No se han a&ntilde;adido nombres de clientes ni m&eacute;tricas no proporcionadas.
-     </p>
-    </section>
-   </main>
-   <aside aria-label="Barra lateral de acceso r&aacute;pido" class="barra-lateral">
-    <div class="tarjeta-lateral">
-     <div class="perfil-lateral">
-      <span class="avatar-lateral">
-       RL
-      </span>
-      <div class="datos-lateral">
-       <strong>
-        Rafael Lanti
-       </strong>
-       <small>
-        ASIR &middot; Redes y Sistemas
-       </small>
-      </div>
-     </div>
-     <div class="estado-lateral">
-      <span class="punto-estado">
-      </span>
-      <span>
-       Disponible
-      </span>
-     </div>
+      </aside>
     </div>
-    <div class="tarjeta-lateral">
-     <p class="titulo-lateral">
-      SECCIONES
-     </p>
-     <nav aria-label="Men&uacute; lateral" class="menu-lateral">
-      <a href="index.html">
-       <span>
-        00
-       </span>
-       Inicio
+
+    <!-- Pie de página (abajo del todo) -->
+    <footer class="pie-sitio">
+      <!-- Logo + nombre de la persona (es un enlace a la página de inicio) -->
+      <a class="marca" href="index.html">
+        <span class="simbolo-marca">RL</span>
+        <span class="nombre-marca">Rafael Lanti Garrocho <small>Portfolio profesional</small></span>
       </a>
-      <a href="sobre-mi.html">
-       <span>
-        01
-       </span>
-       Sobre m&iacute;
-      </a>
-      <a href="habilidades.html">
-       <span>
-        02
-       </span>
-       Habilidades
-      </a>
-      <a class="activo-lateral" href="proyectos.html">
-       <span>
-        03
-       </span>
-       Proyectos
-      </a>
-      <a href="proceso.html">
-       <span>
-        04
-       </span>
-       Mi m&eacute;todo
-      </a>
-      <a href="contacto.html">
-       <span>
-        05
-       </span>
-       Contacto
-      </a>
-     </nav>
-    </div>
-    <div class="tarjeta-lateral">
-     <p class="titulo-lateral">
-      ESPECIALIDADES
-     </p>
-     <ul class="lista-lateral">
-      <li>
-       Redes y Subnetting IPv4
-      </li>
-      <li>
-       Routers y conectividad Wi-Fi
-      </li>
-      <li>
-       Administraci&oacute;n de sistemas
-      </li>
-      <li>
-       HTML5 y CSS3
-      </li>
-     </ul>
-    </div>
-    <div class="tarjeta-lateral">
-     <p class="titulo-lateral">
-      CANALES Y REDES
-     </p>
-     <div class="enlaces-lateral">
-      <a href="https://www.linkedin.com/in/rafael-lanti-garrocho-1a99183ab?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" rel="noopener noreferrer" target="_blank">
-       LinkedIn &nearrow;
-      </a>
-      <a href="https://github.com/" rel="noopener noreferrer" target="_blank">
-       GitHub &nearrow;
-      </a>
-      <a href="rss.xml">
-       Canal RSS &nearrow;
-      </a>
-      <a href="atom.xml">
-       Canal Atom &nearrow;
-      </a>
-     </div>
-    </div>
-   </aside>
-  </div>
-  <footer class="pie-sitio">
-   <a class="marca" href="index.html">
-    <span class="simbolo-marca">
-     RL
-    </span>
-    <span class="nombre-marca">
-     Rafael Lanti Garrocho
-     <small>
-      Portfolio profesional
-     </small>
-    </span>
-   </a>
-   <p>
-    En formaci&oacute;n, con ganas de aprender y aportar.
-   </p>
-   <a href="contacto.html">
-    Hablemos &nearrow;
-   </a>
-  </footer>
- </body>
+      <p>En formación, con ganas de aprender y aportar.</p>
+      <a href="contacto.html">Hablemos ↗</a>
+    </footer>
+  </body>
 </html>

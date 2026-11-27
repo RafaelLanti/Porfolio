@@ -1,240 +1,336 @@
-/* Estilos específicos de esta página */
+/* ESTILOS SOLO DE LA PÁGINA DE CONTACTO (contacto.html)
+   Los estilos comunes están en styles.css. */
 
 /* Contacto */
+
+/* Reparte la página de contacto en 2 columnas */
 .distribucion-contacto {
-   display: grid;
-   grid-template-columns: 1fr 1fr;
-   gap: 65px;
-   padding-top: 42px;
-   padding-bottom: 105px;
-}
-.contenido-contacto h2 {
-   font-size: 3rem;
-}
-.contenido-contacto > p:not(.antetitulo) {
-   max-width: 450px;
-   line-height: 1.8;
-}
-.boton-correo {
-   display: flex;
-   align-items: center;
-   gap: 14px;
-   max-width: 470px;
-   padding: 16px;
-   margin-top: 27px;
-   border: 1px solid #d6e1cf;
-   border-radius: 12px;
-   background: white;
-}
-.icono-correo {
-   display: grid;
-   place-items: center;
-   width: 42px;
-   height: 42px;
-   border-radius: 10px;
-   background: var(--verde);
-}
-.boton-correo small,
-.boton-correo strong {
-   display: block;
-}
-.boton-correo small {
-   font-size: 0.62rem;
-   color: #7d8b7b;
-   font-weight: 800;
-   letter-spacing: 0.1em;
-}
-.boton-correo strong {
-   font-size: 0.92rem;
-   margin-top: 3px;
-}
-.boton-correo > b {
-   margin-left: auto;
-   color: #66863a;
-}
-.nota-sustitucion {
-   font-size: 0.72rem;
-   margin-top: 10px;
-}
-.panel-social {
-   padding: 28px;
-   border: 1px solid var(--borde);
-   border-radius: var(--radio-borde);
-   background: white;
-}
-.panel-social h3 {
-   font-size: 1.7rem;
-   margin-bottom: 22px;
-}
-.fila-social {
-   display: flex;
-   align-items: center;
-   gap: 13px;
-   padding: 15px 0;
-   border-top: 1px solid #edf0e9;
-}
-.logo-social {
-   display: grid;
-   place-items: center;
-   width: 42px;
-   height: 42px;
-   flex-shrink: 0;
-   border-radius: 11px;
-   background: #eaf0e3;
-   color: #365b37;
-   font-weight: 800;
-}
-.logo-linkedin {
-   font-size: 1.1rem;
-}
-.logo-instagram svg {
-   width: 22px;
-   height: 22px;
-   fill: none;
-   stroke: currentColor;
-   stroke-width: 2;
-}
-.fila-social > span:nth-child(2) {
-   display: flex;
-   flex-direction: column;
-}
-.fila-social strong {
-   font-size: 0.9rem;
-}
-.fila-social small {
-   color: #7d8b7d;
-   font-size: 0.72rem;
-}
-.fila-social > b {
-   margin-left: auto;
-   color: #6c8c3c;
-}
-.fila-social:hover strong {
-   color: #5c7d31;
-}
-.caja-disponibilidad {
-   display: flex;
-   gap: 12px;
-   align-items: center;
-   padding: 15px;
-   margin-top: 18px;
-   background: #eef4e7;
-   border-radius: 10px;
-}
-.caja-disponibilidad > i {
-   width: 9px;
-   height: 9px;
-   flex-shrink: 0;
-   border-radius: 50%;
-   background: #7da742;
-   box-shadow: 0 0 0 4px #7da74224;
-}
-.caja-disponibilidad strong,
-.caja-disponibilidad small {
-   display: block;
-}
-.caja-disponibilidad strong {
-   font-size: 0.77rem;
-}
-.caja-disponibilidad small {
-   color: #788673;
-   font-size: 0.7rem;
-   margin-top: 3px;
+  display: grid;                              /* Tipo de caja y forma de colocar su contenido · «grid» = cuadrícula: filas y columnas */
+  grid-template-columns: 1fr 1fr;             /* Define las columnas de la cuadrícula · fr = fracción del espacio disponible */
+  gap: 65px;                                  /* Espacio entre los elementos hijos */
+  padding-top: 42px;                          /* Relleno interior superior */
+  padding-bottom: 105px;                      /* Relleno interior inferior */
 }
 
-@media  (max-width: 680px)  {
+/* Se aplica a: «h2» (título de sección), dentro de elementos con clase «contenido-contacto» */
+.contenido-contacto h2 {
+  font-size: 3rem;                            /* Tamaño de la letra */
+}
+
+/* Se aplica a: «p» (párrafo), que NO sea .antetitulo, hijo directo de elementos con clase «contenido-contacto» */
+.contenido-contacto > p:not(.antetitulo) {
+  max-width: 450px;                           /* Ancho máximo */
+  line-height: 1.8;                           /* Altura de cada línea de texto */
+}
+
+/* Botón grande para enviar un correo */
+.boton-correo {
+  display: flex;                              /* Tipo de caja y forma de colocar su contenido · «flex» = caja flexible: coloca los hijos en fila o en columna */
+  align-items: center;                        /* Alinea los elementos hijos en el eje transversal (vertical si están en fila) · «center» = centrados verticalmente */
+  gap: 14px;                                  /* Espacio entre los elementos hijos */
+  max-width: 470px;                           /* Ancho máximo */
+  padding: 16px;                              /* Relleno interior (espacio entre el borde y el contenido) */
+  margin-top: 27px;                           /* Margen exterior superior */
+  border: 1px solid #d6e1cf;                  /* Borde de la caja (grosor, tipo y color) */
+  border-radius: 12px;                        /* Redondeo de las esquinas */
+  background: white;                          /* Fondo de la caja (color, degradado o imagen) */
+}
+
+/* Cuadrado verde con el sobre ✉ */
+.icono-correo {
+  display: grid;                              /* Tipo de caja y forma de colocar su contenido · «grid» = cuadrícula: filas y columnas */
+  place-items: center;                        /* Centra el contenido de cada celda (vertical y horizontal) · «center» = centrado */
+  width: 42px;                                /* Ancho */
+  height: 42px;                               /* Alto */
+  border-radius: 10px;                        /* Redondeo de las esquinas */
+  background: var(--verde);                   /* Fondo de la caja (color, degradado o imagen) */
+}
+
+/* Se aplica a: «small» (texto pequeño), dentro de elementos con clase «boton-correo» | «strong» (texto en negrita), dentro de elementos con clase «boton-correo» */
+.boton-correo small,
+.boton-correo strong {
+  display: block;                             /* Tipo de caja y forma de colocar su contenido · «block» = ocupa toda la línea */
+}
+
+/* Se aplica a: «small» (texto pequeño), dentro de elementos con clase «boton-correo» */
+.boton-correo small {
+  font-size: 0.62rem;                         /* Tamaño de la letra */
+  color: #7d8b7b;                             /* Color del texto */
+  font-weight: 800;                           /* Grosor de la letra (400 normal, 700 negrita, 800 extranegrita) */
+  letter-spacing: 0.1em;                      /* Espacio entre letras */
+}
+
+/* Se aplica a: «strong» (texto en negrita), dentro de elementos con clase «boton-correo» */
+.boton-correo strong {
+  font-size: 0.92rem;                         /* Tamaño de la letra */
+  margin-top: 3px;                            /* Margen exterior superior */
+}
+
+/* Se aplica a: «b» (texto en negrita), hijo directo de elementos con clase «boton-correo» */
+.boton-correo > b {
+  margin-left: auto;                          /* Margen exterior izquierdo */
+  color: #66863a;                             /* Color del texto */
+}
+
+/* Nota pequeña recordando cambiar el correo de ejemplo */
+.nota-sustitucion {
+  font-size: 0.72rem;                         /* Tamaño de la letra */
+  margin-top: 10px;                           /* Margen exterior superior */
+}
+
+/* Panel blanco con los perfiles en redes sociales */
+.panel-social {
+  padding: 28px;                              /* Relleno interior (espacio entre el borde y el contenido) */
+  border: 1px solid var(--borde);             /* Borde de la caja (grosor, tipo y color) */
+  border-radius: var(--radio-borde);          /* Redondeo de las esquinas */
+  background: white;                          /* Fondo de la caja (color, degradado o imagen) */
+}
+
+/* Se aplica a: «h3» (subtítulo), dentro de elementos con clase «panel-social» */
+.panel-social h3 {
+  font-size: 1.7rem;                          /* Tamaño de la letra */
+  margin-bottom: 22px;                        /* Margen exterior inferior */
+}
+
+/* Fila de una red social (logo + nombre + flecha) */
+.fila-social {
+  display: flex;                              /* Tipo de caja y forma de colocar su contenido · «flex» = caja flexible: coloca los hijos en fila o en columna */
+  align-items: center;                        /* Alinea los elementos hijos en el eje transversal (vertical si están en fila) · «center» = centrados verticalmente */
+  gap: 13px;                                  /* Espacio entre los elementos hijos */
+  padding: 15px 0;                            /* Relleno interior (espacio entre el borde y el contenido) */
+  border-top: 1px solid #edf0e9;              /* Borde superior */
+}
+
+/* Cuadrado con el logo de una red social */
+.logo-social {
+  display: grid;                              /* Tipo de caja y forma de colocar su contenido · «grid» = cuadrícula: filas y columnas */
+  place-items: center;                        /* Centra el contenido de cada celda (vertical y horizontal) · «center» = centrado */
+  width: 42px;                                /* Ancho */
+  height: 42px;                               /* Alto */
+  flex-shrink: 0;                             /* Si el elemento puede encogerse (0 = no se encoge) · «0» = no se encoge */
+  border-radius: 11px;                        /* Redondeo de las esquinas */
+  background: #eaf0e3;                        /* Fondo de la caja (color, degradado o imagen) */
+  color: #365b37;                             /* Color del texto */
+  font-weight: 800;                           /* Grosor de la letra (400 normal, 700 negrita, 800 extranegrita) */
+}
+
+/* Logo de LinkedIn */
+.logo-linkedin {
+  font-size: 1.1rem;                          /* Tamaño de la letra */
+}
+
+/* Se aplica a: «svg» (dibujo SVG), dentro de elementos con clase «logo-instagram» */
+.logo-instagram svg {
+  width: 22px;                                /* Ancho */
+  height: 22px;                               /* Alto */
+  fill: none;                                 /* Color de relleno del dibujo SVG */
+  stroke: currentColor;                       /* Color del trazo del dibujo SVG */
+  stroke-width: 2;                            /* Grosor del trazo del dibujo SVG */
+}
+
+/* Se aplica a: «span» (texto en línea (span)), hijo directo de elementos con clase «fila-social» */
+.fila-social > span:nth-child(2) {
+  display: flex;                              /* Tipo de caja y forma de colocar su contenido · «flex» = caja flexible: coloca los hijos en fila o en columna */
+  flex-direction: column;                     /* Dirección de los elementos dentro de una caja flexible · «column» = en columna (uno debajo de otro) */
+}
+
+/* Se aplica a: «strong» (texto en negrita), dentro de elementos con clase «fila-social» */
+.fila-social strong {
+  font-size: 0.9rem;                          /* Tamaño de la letra */
+}
+
+/* Se aplica a: «small» (texto pequeño), dentro de elementos con clase «fila-social» */
+.fila-social small {
+  color: #7d8b7d;                             /* Color del texto */
+  font-size: 0.72rem;                         /* Tamaño de la letra */
+}
+
+/* Se aplica a: «b» (texto en negrita), hijo directo de elementos con clase «fila-social» */
+.fila-social > b {
+  margin-left: auto;                          /* Margen exterior izquierdo */
+  color: #6c8c3c;                             /* Color del texto */
+}
+
+/* Se aplica a: «strong» (texto en negrita), dentro de elementos con clase «fila-social», al pasar el ratón por encima */
+.fila-social:hover strong {
+  color: #5c7d31;                             /* Color del texto */
+}
+
+/* Caja «Abierto a nuevas oportunidades» */
+.caja-disponibilidad {
+  display: flex;                              /* Tipo de caja y forma de colocar su contenido · «flex» = caja flexible: coloca los hijos en fila o en columna */
+  gap: 12px;                                  /* Espacio entre los elementos hijos */
+  align-items: center;                        /* Alinea los elementos hijos en el eje transversal (vertical si están en fila) · «center» = centrados verticalmente */
+  padding: 15px;                              /* Relleno interior (espacio entre el borde y el contenido) */
+  margin-top: 18px;                           /* Margen exterior superior */
+  background: #eef4e7;                        /* Fondo de la caja (color, degradado o imagen) */
+  border-radius: 10px;                        /* Redondeo de las esquinas */
+}
+
+/* Se aplica a: «i» (elemento i (decorativo)), hijo directo de elementos con clase «caja-disponibilidad» */
+.caja-disponibilidad > i {
+  width: 9px;                                 /* Ancho */
+  height: 9px;                                /* Alto */
+  flex-shrink: 0;                             /* Si el elemento puede encogerse (0 = no se encoge) · «0» = no se encoge */
+  border-radius: 50%;                         /* Redondeo de las esquinas */
+  background: #7da742;                        /* Fondo de la caja (color, degradado o imagen) */
+  box-shadow: 0 0 0 4px #7da74224;            /* Sombra de la caja */
+}
+
+/* Se aplica a: «strong» (texto en negrita), dentro de elementos con clase «caja-disponibilidad» | «small» (texto pequeño), dentro de elementos con clase «caja-disponibilidad» */
+.caja-disponibilidad strong,
+.caja-disponibilidad small {
+  display: block;                             /* Tipo de caja y forma de colocar su contenido · «block» = ocupa toda la línea */
+}
+
+/* Se aplica a: «strong» (texto en negrita), dentro de elementos con clase «caja-disponibilidad» */
+.caja-disponibilidad strong {
+  font-size: 0.77rem;                         /* Tamaño de la letra */
+}
+
+/* Se aplica a: «small» (texto pequeño), dentro de elementos con clase «caja-disponibilidad» */
+.caja-disponibilidad small {
+  color: #788673;                             /* Color del texto */
+  font-size: 0.7rem;                          /* Tamaño de la letra */
+  margin-top: 3px;                            /* Margen exterior superior */
+}
+
+/* Reglas que SOLO se aplican cuando la ventana mide 680 píxeles de ancho o MENOS (pantallas pequeñas). */
+@media (max-width: 680px) {
+  /* Cuadrícula de 3 columnas con las tarjetas de áreas de interés / Cuadrícula con las tarjetas de habilidades / Reparte el proyecto destacado en 2 columnas: texto y gráfico / Reparte la página en 2 columnas: lateral y texto / Reparte la página de contacto en 2 columnas
+     Se aplica a: elementos con clase «rejilla-areas» | elementos con clase «rejilla-habilidades» | elementos con clase «distribucion-destacado» | elementos con clase «distribucion-sobre-mi» | elementos con clase «distribucion-contacto» */
   .rejilla-areas,
-   .rejilla-habilidades,
-   .distribucion-destacado,
-   .distribucion-sobre-mi,
-   .distribucion-contacto { grid-template-columns: 1fr; }
-  .distribucion-contacto { padding-top: 25px;
-      gap: 30px;
-      padding-bottom: 70px; }
-  .contenido-contacto h2 { font-size: 2.5rem; }
-  .panel-social { padding: 22px; }
-  .boton-correo { gap: 10px;
-      padding: 12px; }
-  .boton-correo strong { font-size: 0.78rem; }
+  .rejilla-habilidades,
+  .distribucion-destacado,
+  .distribucion-sobre-mi,
+  .distribucion-contacto {
+    grid-template-columns: 1fr;                 /* Define las columnas de la cuadrícula · fr = fracción del espacio disponible */
+  }
+
+  /* Reparte la página de contacto en 2 columnas */
+  .distribucion-contacto {
+    padding-top: 25px;                          /* Relleno interior superior */
+    gap: 30px;                                  /* Espacio entre los elementos hijos */
+    padding-bottom: 70px;                       /* Relleno interior inferior */
+  }
+
+  /* Se aplica a: «h2» (título de sección), dentro de elementos con clase «contenido-contacto» */
+  .contenido-contacto h2 {
+    font-size: 2.5rem;                          /* Tamaño de la letra */
+  }
+
+  /* Panel blanco con los perfiles en redes sociales */
+  .panel-social {
+    padding: 22px;                              /* Relleno interior (espacio entre el borde y el contenido) */
+  }
+
+  /* Botón grande para enviar un correo */
+  .boton-correo {
+    gap: 10px;                                  /* Espacio entre los elementos hijos */
+    padding: 12px;                              /* Relleno interior (espacio entre el borde y el contenido) */
+  }
+
+  /* Se aplica a: «strong» (texto en negrita), dentro de elementos con clase «boton-correo» */
+  .boton-correo strong {
+    font-size: 0.78rem;                         /* Tamaño de la letra */
+  }
 }
 
 /* Ajustes para pantallas pequeñas */
+
+/* Reglas que SOLO se aplican cuando la ventana mide 680 píxeles de ancho o MENOS (pantallas pequeñas). */
 @media (max-width: 680px) {
-   .contenido-contacto h2 {
-      font-size: clamp(2rem, 9vw, 2.5rem);
-   }
+  /* Se aplica a: «h2» (título de sección), dentro de elementos con clase «contenido-contacto» */
+  .contenido-contacto h2 {
+    font-size: clamp(2rem, 9vw, 2.5rem);        /* Tamaño de la letra · clamp(mín, ideal, máx) = tamaño que se adapta a la pantalla sin pasar de esos límites */
+  }
 
-   .boton-correo,
-   .panel-social,
-   .caja-disponibilidad {
-      min-width: 0;
-      max-width: 100%;
-   }
+  /* Botón grande para enviar un correo / Panel blanco con los perfiles en redes sociales / Caja «Abierto a nuevas oportunidades»
+     Se aplica a: elementos con clase «boton-correo» | elementos con clase «panel-social» | elementos con clase «caja-disponibilidad» */
+  .boton-correo,
+  .panel-social,
+  .caja-disponibilidad {
+    min-width: 0;                               /* Ancho mínimo */
+    max-width: 100%;                            /* Ancho máximo */
+  }
 
-   .boton-correo strong {
-      overflow-wrap: anywhere;
-   }
+  /* Se aplica a: «strong» (texto en negrita), dentro de elementos con clase «boton-correo» */
+  .boton-correo strong {
+    overflow-wrap: anywhere;                    /* Permite partir palabras largas para que no se salgan · «anywhere» = puede partir cualquier palabra */
+  }
 
-   .fila-social {
-      gap: 9px;
-   }
+  /* Fila de una red social (logo + nombre + flecha) */
+  .fila-social {
+    gap: 9px;                                   /* Espacio entre los elementos hijos */
+  }
 }
-
 
 /* Datos de contacto por teléfono y WhatsApp */
+
+/* Bloque de contacto por teléfono */
 .contacto-telefono {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    margin-top: 18px;
-    padding: 18px;
-    border: 1px solid var(--color-borde, #dddddd);
-    border-radius: 12px;
-    flex-wrap: wrap;
+  display: flex;                              /* Tipo de caja y forma de colocar su contenido · «flex» = caja flexible: coloca los hijos en fila o en columna */
+  align-items: center;                        /* Alinea los elementos hijos en el eje transversal (vertical si están en fila) · «center» = centrados verticalmente */
+  gap: 15px;                                  /* Espacio entre los elementos hijos */
+  margin-top: 18px;                           /* Margen exterior superior */
+  padding: 18px;                              /* Relleno interior (espacio entre el borde y el contenido) */
+  border: 1px solid var(--color-borde, #dddddd);  /* Borde de la caja (grosor, tipo y color) */
+  border-radius: 12px;                        /* Redondeo de las esquinas */
+  flex-wrap: wrap;                            /* Permite que los elementos pasen a la línea siguiente si no caben · «wrap» = pasa a otra línea si no cabe */
 }
 
+/* Icono del teléfono */
 .icono-telefono {
-    font-size: 25px;
+  font-size: 25px;                            /* Tamaño de la letra */
 }
 
+/* Textos del bloque de teléfono */
 .datos-telefono {
-    display: flex;
-    flex: 1;
-    flex-direction: column;
-    gap: 4px;
-    min-width: 180px;
+  display: flex;                              /* Tipo de caja y forma de colocar su contenido · «flex» = caja flexible: coloca los hijos en fila o en columna */
+  flex: 1;                                    /* Cómo crece o se encoge el elemento dentro de una caja flexible */
+  flex-direction: column;                     /* Dirección de los elementos dentro de una caja flexible · «column» = en columna (uno debajo de otro) */
+  gap: 4px;                                   /* Espacio entre los elementos hijos */
+  min-width: 180px;                           /* Ancho mínimo */
 }
 
+/* Se aplica a: «small» (texto pequeño), dentro de elementos con clase «datos-telefono» */
 .datos-telefono small {
-    font-size: 12px;
+  font-size: 12px;                            /* Tamaño de la letra */
 }
 
+/* Se aplica a: «strong» (texto en negrita), dentro de elementos con clase «datos-telefono» */
 .datos-telefono strong {
-    font-size: 20px;
+  font-size: 20px;                            /* Tamaño de la letra */
 }
 
+/* Botón verde de WhatsApp */
 .boton-whatsapp {
-    display: inline-block;
-    padding: 10px 15px;
-    border-radius: 8px;
-    text-decoration: none;
-    font-weight: bold;
-    background-color: #25a85a;
-    color: white;
+  display: inline-block;                      /* Tipo de caja y forma de colocar su contenido · «inline-block» = se comporta como texto pero admite ancho y alto */
+  padding: 10px 15px;                         /* Relleno interior (espacio entre el borde y el contenido) */
+  border-radius: 8px;                         /* Redondeo de las esquinas */
+  text-decoration: none;                      /* Subrayado u otros adornos del texto · «none» = sin subrayado */
+  font-weight: bold;                          /* Grosor de la letra (400 normal, 700 negrita, 800 extranegrita) */
+  background-color: #25a85a;                  /* Color de fondo */
+  color: white;                               /* Color del texto */
 }
 
+/* Botón verde de WhatsApp
+   Se aplica a: elementos con clase «boton-whatsapp», al pasar el ratón por encima */
 .boton-whatsapp:hover {
-    background-color: #1d8849;
+  background-color: #1d8849;                  /* Color de fondo */
 }
 
+/* Reglas que SOLO se aplican cuando la ventana mide 600 píxeles de ancho o MENOS (pantallas pequeñas). */
 @media (max-width: 600px) {
-    .contacto-telefono {
-        align-items: flex-start;
-    }
+  /* Bloque de contacto por teléfono */
+  .contacto-telefono {
+    align-items: flex-start;                    /* Alinea los elementos hijos en el eje transversal (vertical si están en fila) · «flex-start» = arriba */
+  }
 
-    .boton-whatsapp {
-        width: 100%;
-        text-align: center;
-        box-sizing: border-box;
-    }
+  /* Botón verde de WhatsApp */
+  .boton-whatsapp {
+    width: 100%;                                /* Ancho */
+    text-align: center;                         /* Alineación horizontal del texto · «center» = centrado */
+    box-sizing: border-box;                     /* Forma de calcular el tamaño: el borde y el relleno cuentan dentro del ancho · «border-box» = el tamaño incluye relleno y borde */
+  }
 }

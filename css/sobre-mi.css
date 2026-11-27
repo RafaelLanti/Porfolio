@@ -1,140 +1,195 @@
-/* Estilos específicos de esta página */
+/* ESTILOS SOLO DE LA PÁGINA «SOBRE MÍ» (sobre-mi.html)
+   Los estilos comunes están en styles.css. */
 
 /* Sobre mí */
+
+/* Reparte la página en 2 columnas: lateral y texto */
 .distribucion-sobre-mi {
-   display: grid;
-   grid-template-columns: 0.75fr 1.25fr;
-   gap: 75px;
-   padding-top: 45px;
+  display: grid;                              /* Tipo de caja y forma de colocar su contenido · «grid» = cuadrícula: filas y columnas */
+  grid-template-columns: 0.75fr 1.25fr;       /* Define las columnas de la cuadrícula · fr = fracción del espacio disponible */
+  gap: 75px;                                  /* Espacio entre los elementos hijos */
+  padding-top: 45px;                          /* Relleno interior superior */
 }
+
+/* Retrato provisional (círculos y las iniciales «RL») hasta poner una foto */
 .retrato-provisional {
-   position: relative;
-   display: flex;
-   align-items: center;
-   justify-content: center;
-   flex-direction: column;
-   min-height: 300px;
-   overflow: hidden;
-   border-radius: 45% 45% 16px 16px;
-   background: #e6eddd;
+  position: relative;                         /* Forma de colocar la caja en la página · «relative» = se coloca normal, pero sirve de referencia para las cajas absolutas de dentro */
+  display: flex;                              /* Tipo de caja y forma de colocar su contenido · «flex» = caja flexible: coloca los hijos en fila o en columna */
+  align-items: center;                        /* Alinea los elementos hijos en el eje transversal (vertical si están en fila) · «center» = centrados verticalmente */
+  justify-content: center;                    /* Reparte los elementos a lo largo del eje principal (horizontal si están en fila) · «center» = centrados */
+  flex-direction: column;                     /* Dirección de los elementos dentro de una caja flexible · «column» = en columna (uno debajo de otro) */
+  min-height: 300px;                          /* Alto mínimo */
+  overflow: hidden;                           /* Qué pasa con el contenido que se sale de la caja · «hidden» = lo que se sale se recorta */
+  border-radius: 45% 45% 16px 16px;           /* Redondeo de las esquinas */
+  background: #e6eddd;                        /* Fondo de la caja (color, degradado o imagen) */
 }
+
+/* Se aplica a: «span» (texto en línea (span)), hijo directo de elementos con clase «retrato-provisional» */
 .retrato-provisional > span {
-   z-index: 1;
-   font:
-      800 6rem "Manrope",
-      sans-serif;
-   color: #698746;
-   letter-spacing: -0.12em;
+  z-index: 1;                                 /* Capa: el número mayor se dibuja por encima */
+  font: 800 6rem "Manrope", sans-serif;       /* Atajo de tipografía: grosor, tamaño y familia de letra */
+  color: #698746;                             /* Color del texto */
+  letter-spacing: -0.12em;                    /* Espacio entre letras */
 }
+
+/* Se aplica a: «small» (texto pequeño), dentro de elementos con clase «retrato-provisional» */
 .retrato-provisional small {
-   z-index: 1;
-   font-size: 0.62rem;
-   font-weight: 800;
-   letter-spacing: 0.13em;
-   color: #74856d;
+  z-index: 1;                                 /* Capa: el número mayor se dibuja por encima */
+  font-size: 0.62rem;                         /* Tamaño de la letra */
+  font-weight: 800;                           /* Grosor de la letra (400 normal, 700 negrita, 800 extranegrita) */
+  letter-spacing: 0.13em;                     /* Espacio entre letras */
+  color: #74856d;                             /* Color del texto */
 }
+
+/* Se aplica a: «i» (elemento i (decorativo)), hijo directo de elementos con clase «retrato-provisional» */
 .retrato-provisional > i {
-   position: absolute;
-   width: 240px;
-   height: 240px;
-   border: 1px solid #c8d8bc;
-   border-radius: 50%;
-   box-shadow:
-      0 0 0 28px #ffffff40,
-      0 0 0 56px #ffffff2e;
+  position: absolute;                         /* Forma de colocar la caja en la página · «absolute» = se coloca libremente dentro del padre relativo */
+  width: 240px;                               /* Ancho */
+  height: 240px;                              /* Alto */
+  border: 1px solid #c8d8bc;                  /* Borde de la caja (grosor, tipo y color) */
+  border-radius: 50%;                         /* Redondeo de las esquinas */
+  box-shadow: 0 0 0 28px #ffffff40, 0 0 0 56px #ffffff2e;  /* Sombra de la caja */
 }
+
+/* Nota breve con un cuadradito verde delante */
 .nota-lateral {
-   display: flex;
-   gap: 13px;
-   padding: 21px 5px;
+  display: flex;                              /* Tipo de caja y forma de colocar su contenido · «flex» = caja flexible: coloca los hijos en fila o en columna */
+  gap: 13px;                                  /* Espacio entre los elementos hijos */
+  padding: 21px 5px;                          /* Relleno interior (espacio entre el borde y el contenido) */
 }
+
+/* Se aplica a: «b» (texto en negrita), hijo directo de elementos con clase «nota-lateral» */
 .nota-lateral > b {
-   width: 10px;
-   height: 10px;
-   background: #8eb648;
-   flex-shrink: 0;
-   margin-top: 7px;
+  width: 10px;                                /* Ancho */
+  height: 10px;                               /* Alto */
+  background: #8eb648;                        /* Fondo de la caja (color, degradado o imagen) */
+  flex-shrink: 0;                             /* Si el elemento puede encogerse (0 = no se encoge) · «0» = no se encoge */
+  margin-top: 7px;                            /* Margen exterior superior */
 }
+
+/* Se aplica a: «p» (párrafo), dentro de elementos con clase «nota-lateral» */
 .nota-lateral p {
-   font:
-      700 1rem "Manrope",
-      sans-serif;
-   color: #475c4b;
-   line-height: 1.6;
-   margin: 0;
+  font: 700 1rem "Manrope", sans-serif;       /* Atajo de tipografía: grosor, tamaño y familia de letra */
+  color: #475c4b;                             /* Color del texto */
+  line-height: 1.6;                           /* Altura de cada línea de texto */
+  margin: 0;                                  /* Margen exterior (espacio fuera de la caja) */
 }
+
+/* Se aplica a: «h2» (título de sección), dentro de elementos con clase «texto-sobre-mi» */
 .texto-sobre-mi h2 {
-   font-size: 2.35rem;
+  font-size: 2.35rem;                         /* Tamaño de la letra */
 }
+
+/* Se aplica a: «p» (párrafo), que NO sea .antetitulo, hijo directo de elementos con clase «texto-sobre-mi» */
 .texto-sobre-mi > p:not(.antetitulo) {
-   font-size: 0.97rem;
-   line-height: 1.9;
-   margin-bottom: 17px;
+  font-size: 0.97rem;                         /* Tamaño de la letra */
+  line-height: 1.9;                           /* Altura de cada línea de texto */
+  margin-bottom: 17px;                        /* Margen exterior inferior */
 }
+
+/* Sección con el fondo de un verde muy suave para separarla visualmente */
 .seccion-suave {
-   background: #edf0e8;
-   border-block: 1px solid var(--borde);
+  background: #edf0e8;                        /* Fondo de la caja (color, degradado o imagen) */
+  border-block: 1px solid var(--borde);       /* Borde arriba y abajo */
 }
+
+/* Lista de estudios (actual y completados) */
 .lista-formacion {
-   border-top: 1px solid #d6ded2;
+  border-top: 1px solid #d6ded2;              /* Borde superior */
 }
+
+/* Se aplica a: «article» (artículo), dentro de elementos con clase «lista-formacion» */
 .lista-formacion article {
-   display: grid;
-   grid-template-columns: 145px 1fr 25px;
-   align-items: start;
-   gap: 20px;
-   padding: 25px 5px;
-   border-bottom: 1px solid #d6ded2;
+  display: grid;                              /* Tipo de caja y forma de colocar su contenido · «grid» = cuadrícula: filas y columnas */
+  grid-template-columns: 145px 1fr 25px;      /* Define las columnas de la cuadrícula · fr = fracción del espacio disponible */
+  align-items: start;                         /* Alinea los elementos hijos en el eje transversal (vertical si están en fila) · «start» = arriba */
+  gap: 20px;                                  /* Espacio entre los elementos hijos */
+  padding: 25px 5px;                          /* Relleno interior (espacio entre el borde y el contenido) */
+  border-bottom: 1px solid #d6ded2;           /* Borde inferior */
 }
+
+/* Se aplica a: «small» (texto pequeño), hijo directo de «article» (artículo) */
 .lista-formacion article > small {
-   color: #6c843f;
-   font-size: 0.65rem;
-   font-weight: 800;
-   letter-spacing: 0.1em;
-   padding-top: 5px;
+  color: #6c843f;                             /* Color del texto */
+  font-size: 0.65rem;                         /* Tamaño de la letra */
+  font-weight: 800;                           /* Grosor de la letra (400 normal, 700 negrita, 800 extranegrita) */
+  letter-spacing: 0.1em;                      /* Espacio entre letras */
+  padding-top: 5px;                           /* Relleno interior superior */
 }
+
+/* Se aplica a: «h3» (subtítulo), dentro de elementos con clase «lista-formacion» */
 .lista-formacion h3 {
-   font-size: 1.1rem;
-   margin-bottom: 7px;
+  font-size: 1.1rem;                          /* Tamaño de la letra */
+  margin-bottom: 7px;                         /* Margen exterior inferior */
 }
+
+/* Se aplica a: «p» (párrafo), dentro de elementos con clase «lista-formacion» */
 .lista-formacion p {
-   font-size: 0.86rem;
-   margin: 0;
+  font-size: 0.86rem;                         /* Tamaño de la letra */
+  margin: 0;                                  /* Margen exterior (espacio fuera de la caja) */
 }
+
+/* Se aplica a: «b» (texto en negrita), hijo directo de «article» (artículo) */
 .lista-formacion article > b {
-   color: #7b9c43;
+  color: #7b9c43;                             /* Color del texto */
 }
 
-@media  (max-width: 960px)  {
-  .distribucion-sobre-mi { gap: 40px; }
+/* Reglas que SOLO se aplican cuando la ventana mide 960 píxeles de ancho o MENOS (pantallas pequeñas). */
+@media (max-width: 960px) {
+  /* Reparte la página en 2 columnas: lateral y texto */
+  .distribucion-sobre-mi {
+    gap: 40px;                                  /* Espacio entre los elementos hijos */
+  }
 }
 
-@media  (max-width: 680px)  {
-  .distribucion-sobre-mi { padding-top: 25px; }
-  .retrato-provisional { min-height: 240px; }
-  .lista-formacion article { grid-template-columns: 1fr 22px;
-      gap: 8px; }
-  .lista-formacion article > small { grid-column: 1/-1; }
+/* Reglas que SOLO se aplican cuando la ventana mide 680 píxeles de ancho o MENOS (pantallas pequeñas). */
+@media (max-width: 680px) {
+  /* Reparte la página en 2 columnas: lateral y texto */
+  .distribucion-sobre-mi {
+    padding-top: 25px;                          /* Relleno interior superior */
+  }
+
+  /* Retrato provisional (círculos y las iniciales «RL») hasta poner una foto */
+  .retrato-provisional {
+    min-height: 240px;                          /* Alto mínimo */
+  }
+
+  /* Se aplica a: «article» (artículo), dentro de elementos con clase «lista-formacion» */
+  .lista-formacion article {
+    grid-template-columns: 1fr 22px;            /* Define las columnas de la cuadrícula · fr = fracción del espacio disponible */
+    gap: 8px;                                   /* Espacio entre los elementos hijos */
+  }
+
+  /* Se aplica a: «small» (texto pequeño), hijo directo de «article» (artículo) */
+  .lista-formacion article > small {
+    grid-column: 1/-1;                          /* Columnas de la cuadrícula que ocupa el elemento */
+  }
 }
 
 /* Ajustes para pantallas pequeñas */
+
+/* Reglas que SOLO se aplican cuando la ventana mide 680 píxeles de ancho o MENOS (pantallas pequeñas). */
 @media (max-width: 680px) {
-   .distribucion-sobre-mi {
-      grid-template-columns: minmax(0, 1fr);
-      gap: 25px;
-   }
+  /* Reparte la página en 2 columnas: lateral y texto */
+  .distribucion-sobre-mi {
+    grid-template-columns: minmax(0, 1fr);      /* Define las columnas de la cuadrícula · minmax(mín, máx) = tamaño de columna con límites · fr = fracción del espacio disponible */
+    gap: 25px;                                  /* Espacio entre los elementos hijos */
+  }
 
-   .retrato-provisional {
-      width: 100%;
-      max-width: 360px;
-      margin-inline: auto;
-   }
+  /* Retrato provisional (círculos y las iniciales «RL») hasta poner una foto */
+  .retrato-provisional {
+    width: 100%;                                /* Ancho */
+    max-width: 360px;                           /* Ancho máximo */
+    margin-inline: auto;                        /* Margen exterior a izquierda y derecha · «auto» = centrado automático */
+  }
 
-   .texto-sobre-mi h2 {
-      font-size: clamp(1.9rem, 8vw, 2.35rem);
-   }
+  /* Se aplica a: «h2» (título de sección), dentro de elementos con clase «texto-sobre-mi» */
+  .texto-sobre-mi h2 {
+    font-size: clamp(1.9rem, 8vw, 2.35rem);     /* Tamaño de la letra · clamp(mín, ideal, máx) = tamaño que se adapta a la pantalla sin pasar de esos límites */
+  }
 
-   .lista-formacion article {
-      grid-template-columns: minmax(0, 1fr) 22px;
-   }
+  /* Se aplica a: «article» (artículo), dentro de elementos con clase «lista-formacion» */
+  .lista-formacion article {
+    grid-template-columns: minmax(0, 1fr) 22px;  /* Define las columnas de la cuadrícula · minmax(mín, máx) = tamaño de columna con límites · fr = fracción del espacio disponible */
+  }
 }

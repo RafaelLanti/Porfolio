@@ -1,118 +1,178 @@
-/* Estilos específicos de esta página */
+/* ESTILOS SOLO DE LA PÁGINA «MI MÉTODO» (proceso.html)
+   Los estilos comunes están en styles.css. */
 
 /* Método */
+
+/* Introducción de la sección del método */
 .introduccion-metodo {
-   max-width: 630px;
-   margin-bottom: 32px;
+  max-width: 630px;                           /* Ancho máximo */
+  margin-bottom: 32px;                        /* Margen exterior inferior */
 }
+
+/* Se aplica a: «h2» (título de sección), dentro de elementos con clase «introduccion-metodo» */
 .introduccion-metodo h2 {
-   font-size: 2.4rem;
+  font-size: 2.4rem;                          /* Tamaño de la letra */
 }
+
+/* Lista de los pasos del método */
 .pasos-metodo {
-   border-top: 1px solid var(--borde);
+  border-top: 1px solid var(--borde);         /* Borde superior */
 }
+
+/* Se aplica a: «article» (artículo), dentro de elementos con clase «pasos-metodo» */
 .pasos-metodo article {
-   display: grid;
-   grid-template-columns: 55px 55px 1fr 150px;
-   align-items: center;
-   gap: 22px;
-   padding: 25px 5px;
-   border-bottom: 1px solid var(--borde);
+  display: grid;                              /* Tipo de caja y forma de colocar su contenido · «grid» = cuadrícula: filas y columnas */
+  grid-template-columns: 55px 55px 1fr 150px;  /* Define las columnas de la cuadrícula · fr = fracción del espacio disponible */
+  align-items: center;                        /* Alinea los elementos hijos en el eje transversal (vertical si están en fila) · «center» = centrados verticalmente */
+  gap: 22px;                                  /* Espacio entre los elementos hijos */
+  padding: 25px 5px;                          /* Relleno interior (espacio entre el borde y el contenido) */
+  border-bottom: 1px solid var(--borde);      /* Borde inferior */
 }
+
+/* Número del paso (01, 02, 03...) */
 .numero-paso {
-   font:
-      800 0.85rem "Manrope",
-      sans-serif;
-   color: #7a8d70;
+  font: 800 0.85rem "Manrope", sans-serif;    /* Atajo de tipografía: grosor, tamaño y familia de letra */
+  color: #7a8d70;                             /* Color del texto */
 }
+
+/* Símbolo gráfico de cada paso */
 .simbolo-metodo {
-   display: grid;
-   place-items: center;
-   width: 47px;
-   height: 47px;
-   border-radius: 13px;
-   background: #e7efdd;
-   color: #5b7a35;
-   font-weight: 800;
+  display: grid;                              /* Tipo de caja y forma de colocar su contenido · «grid» = cuadrícula: filas y columnas */
+  place-items: center;                        /* Centra el contenido de cada celda (vertical y horizontal) · «center» = centrado */
+  width: 47px;                                /* Ancho */
+  height: 47px;                               /* Alto */
+  border-radius: 13px;                        /* Redondeo de las esquinas */
+  background: #e7efdd;                        /* Fondo de la caja (color, degradado o imagen) */
+  color: #5b7a35;                             /* Color del texto */
+  font-weight: 800;                           /* Grosor de la letra (400 normal, 700 negrita, 800 extranegrita) */
 }
+
+/* Se aplica a: «h3» (subtítulo), dentro de elementos con clase «pasos-metodo» */
 .pasos-metodo h3 {
-   margin: 0 0 7px;
-   font-size: 1.18rem;
+  margin: 0 0 7px;                            /* Margen exterior (espacio fuera de la caja) */
+  font-size: 1.18rem;                         /* Tamaño de la letra */
 }
+
+/* Se aplica a: «p» (párrafo), dentro de elementos con clase «pasos-metodo» */
 .pasos-metodo p {
-   margin: 0;
-   font-size: 0.88rem;
-   max-width: 580px;
+  margin: 0;                                  /* Margen exterior (espacio fuera de la caja) */
+  font-size: 0.88rem;                         /* Tamaño de la letra */
+  max-width: 580px;                           /* Ancho máximo */
 }
+
+/* Se aplica a: «small» (texto pequeño), hijo directo de «article» (artículo) */
 .pasos-metodo article > small {
-   justify-self: end;
-   font-size: 0.62rem;
-   color: #7c8a7c;
-   font-weight: 800;
-   letter-spacing: 0.1em;
+  justify-self: end;                          /* Alineación horizontal del elemento dentro de su celda */
+  font-size: 0.62rem;                         /* Tamaño de la letra */
+  color: #7c8a7c;                             /* Color del texto */
+  font-weight: 800;                           /* Grosor de la letra (400 normal, 700 negrita, 800 extranegrita) */
+  letter-spacing: 0.1em;                      /* Espacio entre letras */
 }
+
+/* Bloque final con la frase «Mi filosofía» */
 .destacado-metodo {
-   display: flex;
-   gap: 25px;
-   align-items: flex-start;
-   padding: 35px;
-   margin-bottom: 95px;
-   border-radius: var(--radio-borde);
-   background: #e8eee1;
+  display: flex;                              /* Tipo de caja y forma de colocar su contenido · «flex» = caja flexible: coloca los hijos en fila o en columna */
+  gap: 25px;                                  /* Espacio entre los elementos hijos */
+  align-items: flex-start;                    /* Alinea los elementos hijos en el eje transversal (vertical si están en fila) · «flex-start» = arriba */
+  padding: 35px;                              /* Relleno interior (espacio entre el borde y el contenido) */
+  margin-bottom: 95px;                        /* Margen exterior inferior */
+  border-radius: var(--radio-borde);          /* Redondeo de las esquinas */
+  background: #e8eee1;                        /* Fondo de la caja (color, degradado o imagen) */
 }
+
+/* Se aplica a: «span» (texto en línea (span)), hijo directo de elementos con clase «destacado-metodo» */
 .destacado-metodo > span {
-   font:
-      800 5rem "Manrope",
-      sans-serif;
-   line-height: 0.8;
-   color: #8eaf56;
+  font: 800 5rem "Manrope", sans-serif;       /* Atajo de tipografía: grosor, tamaño y familia de letra */
+  line-height: 0.8;                           /* Altura de cada línea de texto */
+  color: #8eaf56;                             /* Color del texto */
 }
+
+/* Se aplica a: «h2» (título de sección), dentro de elementos con clase «destacado-metodo» */
 .destacado-metodo h2 {
-   max-width: 820px;
-   font-size: clamp(1.6rem, 3vw, 2.6rem);
-   margin: 0;
+  max-width: 820px;                           /* Ancho máximo */
+  font-size: clamp(1.6rem, 3vw, 2.6rem);      /* Tamaño de la letra · clamp(mín, ideal, máx) = tamaño que se adapta a la pantalla sin pasar de esos límites */
+  margin: 0;                                  /* Margen exterior (espacio fuera de la caja) */
 }
 
-@media  (max-width: 960px)  {
-  .pasos-metodo article { grid-template-columns: 35px 48px 1fr; }
-  .pasos-metodo article > small { display: none; }
+/* Reglas que SOLO se aplican cuando la ventana mide 960 píxeles de ancho o MENOS (pantallas pequeñas). */
+@media (max-width: 960px) {
+  /* Se aplica a: «article» (artículo), dentro de elementos con clase «pasos-metodo» */
+  .pasos-metodo article {
+    grid-template-columns: 35px 48px 1fr;       /* Define las columnas de la cuadrícula · fr = fracción del espacio disponible */
+  }
+
+  /* Se aplica a: «small» (texto pequeño), hijo directo de «article» (artículo) */
+  .pasos-metodo article > small {
+    display: none;                              /* Tipo de caja y forma de colocar su contenido · «none» = oculto */
+  }
 }
 
-@media  (max-width: 680px)  {
-  .pasos-metodo article { grid-template-columns: 28px 43px 1fr;
-      gap: 12px;
-      padding-block: 20px; }
-  .simbolo-metodo { width: 41px;
-      height: 41px; }
-  .pasos-metodo h3 { font-size: 1rem; }
-  .pasos-metodo p { font-size: 0.82rem; }
-  .destacado-metodo { padding: 25px;
-      gap: 12px;
-      margin-bottom: 65px; }
-  .destacado-metodo > span { font-size: 3.5rem; }
+/* Reglas que SOLO se aplican cuando la ventana mide 680 píxeles de ancho o MENOS (pantallas pequeñas). */
+@media (max-width: 680px) {
+  /* Se aplica a: «article» (artículo), dentro de elementos con clase «pasos-metodo» */
+  .pasos-metodo article {
+    grid-template-columns: 28px 43px 1fr;       /* Define las columnas de la cuadrícula · fr = fracción del espacio disponible */
+    gap: 12px;                                  /* Espacio entre los elementos hijos */
+    padding-block: 20px;                        /* Relleno interior arriba y abajo */
+  }
+
+  /* Símbolo gráfico de cada paso */
+  .simbolo-metodo {
+    width: 41px;                                /* Ancho */
+    height: 41px;                               /* Alto */
+  }
+
+  /* Se aplica a: «h3» (subtítulo), dentro de elementos con clase «pasos-metodo» */
+  .pasos-metodo h3 {
+    font-size: 1rem;                            /* Tamaño de la letra */
+  }
+
+  /* Se aplica a: «p» (párrafo), dentro de elementos con clase «pasos-metodo» */
+  .pasos-metodo p {
+    font-size: 0.82rem;                         /* Tamaño de la letra */
+  }
+
+  /* Bloque final con la frase «Mi filosofía» */
+  .destacado-metodo {
+    padding: 25px;                              /* Relleno interior (espacio entre el borde y el contenido) */
+    gap: 12px;                                  /* Espacio entre los elementos hijos */
+    margin-bottom: 65px;                        /* Margen exterior inferior */
+  }
+
+  /* Se aplica a: «span» (texto en línea (span)), hijo directo de elementos con clase «destacado-metodo» */
+  .destacado-metodo > span {
+    font-size: 3.5rem;                          /* Tamaño de la letra */
+  }
 }
 
 /* Ajustes para pantallas pequeñas */
+
+/* Reglas que SOLO se aplican cuando la ventana mide 680 píxeles de ancho o MENOS (pantallas pequeñas). */
 @media (max-width: 680px) {
-   .introduccion-metodo h2 {
-      font-size: clamp(1.8rem, 8vw, 2.4rem);
-   }
+  /* Se aplica a: «h2» (título de sección), dentro de elementos con clase «introduccion-metodo» */
+  .introduccion-metodo h2 {
+    font-size: clamp(1.8rem, 8vw, 2.4rem);      /* Tamaño de la letra · clamp(mín, ideal, máx) = tamaño que se adapta a la pantalla sin pasar de esos límites */
+  }
 
-   .pasos-metodo article {
-      grid-template-columns: 25px 40px minmax(0, 1fr);
-      gap: 10px;
-   }
+  /* Se aplica a: «article» (artículo), dentro de elementos con clase «pasos-metodo» */
+  .pasos-metodo article {
+    grid-template-columns: 25px 40px minmax(0, 1fr);  /* Define las columnas de la cuadrícula · minmax(mín, máx) = tamaño de columna con límites · fr = fracción del espacio disponible */
+    gap: 10px;                                  /* Espacio entre los elementos hijos */
+  }
 
-   .pasos-metodo article > div {
-      min-width: 0;
-   }
+  /* Se aplica a: «div» (caja (div)), hijo directo de «article» (artículo) */
+  .pasos-metodo article > div {
+    min-width: 0;                               /* Ancho mínimo */
+  }
 
-   .destacado-metodo {
-      align-items: flex-start;
-      padding: 20px;
-   }
+  /* Bloque final con la frase «Mi filosofía» */
+  .destacado-metodo {
+    align-items: flex-start;                    /* Alinea los elementos hijos en el eje transversal (vertical si están en fila) · «flex-start» = arriba */
+    padding: 20px;                              /* Relleno interior (espacio entre el borde y el contenido) */
+  }
 
-   .destacado-metodo > span {
-      font-size: 2.8rem;
-   }
+  /* Se aplica a: «span» (texto en línea (span)), hijo directo de elementos con clase «destacado-metodo» */
+  .destacado-metodo > span {
+    font-size: 2.8rem;                          /* Tamaño de la letra */
+  }
 }

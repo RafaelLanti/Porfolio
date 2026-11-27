@@ -1,360 +1,271 @@
 <!DOCTYPE html>
+<!-- DOCTYPE: indica al navegador que esto es un documento HTML5 moderno -->
+<!-- =====================================================================
+     PÁGINA: HABILIDADES
+     Archivo: habilidades.html
+     Estilos que usa: css/styles.css (comunes) + css/habilidades.css (solo de esta página)
+
+     CÓMO LEER ESTE HTML
+     HTML son «etiquetas» que dicen QUÉ es cada cosa de la página:
+         <etiqueta atributo="valor">contenido</etiqueta>
+     Las etiquetas se abren <así> y se cierran </así>; unas dentro de otras.
+     El atributo class="nombre" conecta la etiqueta con su aspecto en el CSS.
+     Atributos frecuentes:
+         href   = dirección a la que lleva un enlace
+         src    = ruta del archivo de una imagen
+         alt    = descripción de la imagen para quien no puede verla
+         target="_blank" = abre el enlace en una pestaña nueva
+         rel="noopener noreferrer" = medida de seguridad para enlaces externos
+         aria-label = texto para lectores de pantalla (accesibilidad)
+
+     ETIQUETAS QUE APARECEN EN ESTE ARCHIVO
+      <html>     = raíz del documento; lang="es" indica que está en español
+      <head>     = información «invisible»: título, estilos, descripción...
+      <meta>     = dato sobre la página (codificación, descripción...)
+      <title>    = título que sale en la pestaña del navegador
+      <link>     = enlaza con otro archivo (estilos CSS, canales RSS...)
+      <body>     = todo lo que se ve en la página
+      <header>   = cabecera
+      <a>        = enlace (href = a dónde lleva)
+      <span>     = trozo de texto dentro de una línea
+      <small>    = texto pequeño
+      <nav>      = zona de menú / enlaces de navegación
+      <div>      = caja genérica para agrupar cosas
+      <main>     = contenido principal
+      <section>  = sección temática
+      <p>        = párrafo
+      <h1>       = título principal (solo uno por página)
+      <br>       = salto de línea
+      <article>  = bloque independiente (tarjeta, proyecto...)
+      <h2>       = título de sección
+      <ul>       = lista con viñetas
+      <li>       = elemento de una lista
+      <b>        = texto en negrita
+      <strong>   = texto importante (negrita)
+      <aside>    = contenido lateral
+      <footer>   = pie de página
+
+     Guía completa del código: LEEME_GUIA_DEL_CODIGO.md
+     ===================================================================== -->
 <html lang="es">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-  <meta content="Competencias en redes inform&aacute;ticas, sistemas y desarrollo web de Rafael Lanti Garrocho." name="description"/>
-  <title>
-   Habilidades | Rafael Lanti Garrocho
-  </title>
-  <link href="css/styles.css" rel="stylesheet"/>
-  <link href="css/habilidades.css" rel="stylesheet"/>
- </head>
- <body>
-  <header class="cabecera-sitio">
-   <a class="marca" href="index.html">
-    <span class="simbolo-marca">
-     RL
-    </span>
-    <span class="nombre-marca">
-     Rafael Lanti Garrocho
-     <small>
-      Inform&aacute;tica &middot; Sistemas &middot; Redes
-     </small>
-    </span>
-   </a>
-   <nav aria-label="Navegaci&oacute;n principal" class="navegacion">
-    <a class="" href="index.html">
-     Inicio
-    </a>
-    <a class="" href="sobre-mi.html">
-     Sobre m&iacute;
-    </a>
-    <a class="activo" href="habilidades.html">
-     Habilidades
-    </a>
-    <a class="" href="proyectos.html">
-     Proyectos
-    </a>
-    <a class="" href="proceso.html">
-     Mi m&eacute;todo
-    </a>
-    <a class="contacto-navegacion" href="contacto.html">
-     Contacto &nearrow;
-    </a>
-   </nav>
-  </header>
-  <div class="estructura-pagina">
-   <main class="contenido-principal">
-    <section class="portada-interior contenedor">
-     <p class="antetitulo">
-      02 / HABILIDADES
-     </p>
-     <h1>
-      Lo que conozco.
-      <br/>
-      <span>
-       Lo que sigo aprendiendo.
-      </span>
-     </h1>
-     <p class="introduccion-interior">
-      Mi perfil se centra en la infraestructura inform&aacute;tica y el desarrollo web. Presento las &aacute;reas en las
-                    que tengo formaci&oacute;n, pr&aacute;ctica o inter&eacute;s, sin atribuirme certificaciones que no tengo.
-     </p>
-    </section>
-    <section class="seccion contenedor">
-     <div class="rejilla-habilidades">
-      <article class="tarjeta-habilidad habilidad-destacada">
-       <div class="cabecera-habilidad">
-        <span>
-         ⌁
+
+  <head>
+    <!-- Codificación de caracteres UTF-8: permite tildes, la ñ y símbolos -->
+    <meta charset="utf-8">
+    <!-- Hace que la página se adapte al ancho de los móviles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Descripción de la página: es el texto que suelen mostrar los buscadores (Google...) -->
+    <meta
+      name="description"
+      content="Competencias en redes informáticas, sistemas y desarrollo web de Rafael Lanti Garrocho."
+    >
+    <!-- Título que aparece en la pestaña del navegador -->
+    <title>Habilidades | Rafael Lanti Garrocho</title>
+    <!-- Estilos (CSS) COMUNES a todas las páginas -->
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Estilos (CSS) propios de esta página: css/habilidades.css -->
+    <link rel="stylesheet" href="css/habilidades.css">
+  </head>
+
+  <body>
+    <!-- Cabecera de la web (arriba): logo a la izquierda y menú a la derecha -->
+    <header class="cabecera-sitio">
+      <!-- Logo + nombre de la persona (es un enlace a la página de inicio) -->
+      <a class="marca" href="index.html">
+        <span class="simbolo-marca">RL</span>
+        <span class="nombre-marca">
+          Rafael Lanti Garrocho
+          <small>Informática · Sistemas · Redes</small>
         </span>
-        <small>
-         01 / REDES
-        </small>
-       </div>
-       <h2>
-        Redes inform&aacute;ticas
-       </h2>
-       <p>
-        Es una de las &aacute;reas que m&aacute;s me gustan. Me interesa la conectividad y entender c&oacute;mo se
-                            comunican los dispositivos dentro de una red.
-       </p>
-       <ul>
-        <li>
-         Configuraci&oacute;n de routers
-        </li>
-        <li>
-         Configuraci&oacute;n y conectividad Wi-Fi
-        </li>
-        <li>
-         Direccionamiento IP
-        </li>
-        <li>
-         Subnetting IPv4
-        </li>
-        <li>
-         Conceptos de redes y diagn&oacute;stico b&aacute;sico
-        </li>
-       </ul>
-       <div class="pie-habilidad">
-        &Aacute;REA DE INTER&Eacute;S PRINCIPAL
-        <b>
-         &nearrow;
-        </b>
-       </div>
-      </article>
-      <article class="tarjeta-habilidad">
-       <div class="cabecera-habilidad">
-        <span>
-         &lt;/&gt;
-        </span>
-        <small>
-         02 / WEB
-        </small>
-       </div>
-       <h2>
-        Desarrollo web
-       </h2>
-       <p>
-        Me gusta crear p&aacute;ginas web y trabajar en su estructura, presentaci&oacute;n y facilidad de uso.
-       </p>
-       <ul>
-        <li>
-         HTML5
-        </li>
-        <li>
-         CSS3
-        </li>
-        <li>
-         Estructura sem&aacute;ntica
-        </li>
-        <li>
-         Maquetaci&oacute;n adaptable a pantallas
-        </li>
-        <li>
-         Mejora de estilos y estructura existente
-        </li>
-       </ul>
-       <div class="pie-habilidad">
-        PR&Aacute;CTICA EN PROYECTOS
-        <b>
-         &nearrow;
-        </b>
-       </div>
-      </article>
-      <article class="tarjeta-habilidad">
-       <div class="cabecera-habilidad">
-        <span>
-         ▣
-        </span>
-        <small>
-         03 / SISTEMAS
-        </small>
-       </div>
-       <h2>
-        Equipos y sistemas
-       </h2>
-       <p>
-        Mi formaci&oacute;n me aporta una base para trabajar con equipos y profundizar en administraci&oacute;n de
-                            sistemas.
-       </p>
-       <ul>
-        <li>
-         Configuraci&oacute;n de equipos
-        </li>
-        <li>
-         Fundamentos de sistemas operativos
-        </li>
-        <li>
-         Resoluci&oacute;n met&oacute;dica de incidencias
-        </li>
-        <li>
-         Aprendizaje de herramientas nuevas
-        </li>
-       </ul>
-       <div class="pie-habilidad">
-        FORMACI&Oacute;N CONTINUA
-        <b>
-         &nearrow;
-        </b>
-       </div>
-      </article>
-      <article class="tarjeta-habilidad">
-       <div class="cabecera-habilidad">
-        <span>
-         ✳
-        </span>
-        <small>
-         04 / COMPETENCIAS
-        </small>
-       </div>
-       <h2>
-        Forma de trabajar
-       </h2>
-       <p>
-        Adem&aacute;s de los conocimientos t&eacute;cnicos, intento aportar constancia, iniciativa y disposici&oacute;n
-                            para aprender.
-       </p>
-       <ul>
-        <li>
-         Adaptaci&oacute;n a nuevas tareas
-        </li>
-        <li>
-         Investigaci&oacute;n aut&oacute;noma
-        </li>
-        <li>
-         Trabajo en equipo
-        </li>
-        <li>
-         Organizaci&oacute;n y atenci&oacute;n al detalle
-        </li>
-        <li>
-         Implicaci&oacute;n en los proyectos
-        </li>
-       </ul>
-       <div class="pie-habilidad">
-        ACTITUD PROFESIONAL
-        <b>
-         &nearrow;
-        </b>
-       </div>
-      </article>
-     </div>
-     <p class="aviso">
-      <strong>
-       Transparencia:
-      </strong>
-      estas categor&iacute;as reflejan mi formaci&oacute;n e intereses actuales. Mi
-                    nivel de experiencia var&iacute;a seg&uacute;n la herramienta y sigo ampliando conocimientos durante ASIR y con
-                    proyectos pr&aacute;cticos.
-     </p>
-    </section>
-   </main>
-   <aside aria-label="Barra lateral de acceso r&aacute;pido" class="barra-lateral">
-    <div class="tarjeta-lateral">
-     <div class="perfil-lateral">
-      <span class="avatar-lateral">
-       RL
-      </span>
-      <div class="datos-lateral">
-       <strong>
-        Rafael Lanti
-       </strong>
-       <small>
-        ASIR &middot; Redes y Sistemas
-       </small>
-      </div>
-     </div>
-     <div class="estado-lateral">
-      <span class="punto-estado">
-      </span>
-      <span>
-       Disponible
-      </span>
-     </div>
+      </a>
+      <!-- Menú de navegación principal -->
+      <nav class="navegacion" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+        <a class="activo" href="habilidades.html">Habilidades</a>
+        <a href="proyectos.html">Proyectos</a>
+        <a href="proceso.html">Mi método</a>
+        <!-- Botón oscuro «Contacto» del menú -->
+        <a class="contacto-navegacion" href="contacto.html">Contacto ↗</a>
+      </nav>
+    </header>
+
+    <!-- Estructura general: contenido principal a la izquierda y barra lateral a la derecha -->
+    <div class="estructura-pagina">
+      <!-- Zona principal de contenido de cada página -->
+      <main class="contenido-principal">
+        <!-- Portada de las páginas interiores: título grande + texto de introducción  —
+             Título: «Lo que conozco. Lo que sigo aprendiendo.» -->
+        <section class="portada-interior contenedor">
+          <!-- Texto pequeño en mayúsculas encima del título (con una raya verde delante) -->
+          <p class="antetitulo">02 / HABILIDADES</p>
+          <h1>Lo que conozco. <br> <span>Lo que sigo aprendiendo.</span></h1>
+          <!-- Párrafo de introducción de las páginas interiores -->
+          <p class="introduccion-interior">
+            Mi perfil se centra en la infraestructura informática y el desarrollo web. Presento las
+            áreas en las que tengo formación, práctica o interés, sin atribuirme certificaciones que
+            no tengo.
+          </p>
+        </section>
+        <!-- Sección de la página con espacio vertical arriba y abajo  —  Título: «Redes
+             informáticas» -->
+        <section class="seccion contenedor">
+          <!-- Cuadrícula con las tarjetas de habilidades -->
+          <div class="rejilla-habilidades">
+            <!-- Tarjeta de un grupo de habilidades (título, texto y lista) · Variante resaltada
+                 de la tarjeta (el área principal: redes)  —  Título: «Redes informáticas» -->
+            <article class="tarjeta-habilidad habilidad-destacada">
+              <!-- Cabecera de la tarjeta: símbolo y número de área -->
+              <div class="cabecera-habilidad"><span>⌁</span> <small>01 / REDES</small></div>
+              <h2>Redes informáticas</h2>
+              <p>
+                Es una de las áreas que más me gustan. Me interesa la conectividad y entender cómo
+                se comunican los dispositivos dentro de una red.
+              </p>
+              <ul>
+                <li>Configuración de routers</li>
+                <li>Configuración y conectividad Wi-Fi</li>
+                <li>Direccionamiento IP</li>
+                <li>Subnetting IPv4</li>
+                <li>Conceptos de redes y diagnóstico básico</li>
+              </ul>
+              <!-- Pie de la tarjeta con la etiqueta del área -->
+              <div class="pie-habilidad">ÁREA DE INTERÉS PRINCIPAL <b>↗</b></div>
+            </article>
+            <!-- Tarjeta de un grupo de habilidades (título, texto y lista)  —  Título:
+                 «Desarrollo web»  (se repite 3 veces seguidas) -->
+            <article class="tarjeta-habilidad">
+              <!-- Cabecera de la tarjeta: símbolo y número de área -->
+              <div class="cabecera-habilidad"><span>&lt;/&gt;</span> <small>02 / WEB</small></div>
+              <h2>Desarrollo web</h2>
+              <p>
+                Me gusta crear páginas web y trabajar en su estructura, presentación y facilidad de
+                uso.
+              </p>
+              <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Estructura semántica</li>
+                <li>Maquetación adaptable a pantallas</li>
+                <li>Mejora de estilos y estructura existente</li>
+              </ul>
+              <!-- Pie de la tarjeta con la etiqueta del área -->
+              <div class="pie-habilidad">PRÁCTICA EN PROYECTOS <b>↗</b></div>
+            </article>
+            <article class="tarjeta-habilidad">
+              <!-- Cabecera de la tarjeta: símbolo y número de área -->
+              <div class="cabecera-habilidad"><span>▣</span> <small>03 / SISTEMAS</small></div>
+              <h2>Equipos y sistemas</h2>
+              <p>
+                Mi formación me aporta una base para trabajar con equipos y profundizar en
+                administración de sistemas.
+              </p>
+              <ul>
+                <li>Configuración de equipos</li>
+                <li>Fundamentos de sistemas operativos</li>
+                <li>Resolución metódica de incidencias</li>
+                <li>Aprendizaje de herramientas nuevas</li>
+              </ul>
+              <!-- Pie de la tarjeta con la etiqueta del área -->
+              <div class="pie-habilidad">FORMACIÓN CONTINUA <b>↗</b></div>
+            </article>
+            <article class="tarjeta-habilidad">
+              <!-- Cabecera de la tarjeta: símbolo y número de área -->
+              <div class="cabecera-habilidad"><span>✳</span> <small>04 / COMPETENCIAS</small></div>
+              <h2>Forma de trabajar</h2>
+              <p>
+                Además de los conocimientos técnicos, intento aportar constancia, iniciativa y
+                disposición para aprender.
+              </p>
+              <ul>
+                <li>Adaptación a nuevas tareas</li>
+                <li>Investigación autónoma</li>
+                <li>Trabajo en equipo</li>
+                <li>Organización y atención al detalle</li>
+                <li>Implicación en los proyectos</li>
+              </ul>
+              <!-- Pie de la tarjeta con la etiqueta del área -->
+              <div class="pie-habilidad">ACTITUD PROFESIONAL <b>↗</b></div>
+            </article>
+          </div>
+          <!-- Nota de aviso o transparencia al final de la página -->
+          <p class="aviso">
+            <strong>Transparencia:</strong>
+            estas categorías reflejan mi formación e intereses actuales. Mi nivel de experiencia
+            varía según la herramienta y sigo ampliando conocimientos durante ASIR y con proyectos
+            prácticos.
+          </p>
+        </section>
+      </main>
+      <!-- Barra lateral derecha con accesos rápidos (se queda fija al bajar la página) -->
+      <aside class="barra-lateral" aria-label="Barra lateral de acceso rápido">
+        <!-- Tarjeta lateral: perfil y disponibilidad -->
+        <div class="tarjeta-lateral">
+          <!-- Fila con las iniciales y el nombre, dentro de la tarjeta de perfil -->
+          <div class="perfil-lateral">
+            <span class="avatar-lateral">RL</span>
+            <!-- Nombre y estudios al lado del avatar -->
+            <div class="datos-lateral">
+              <strong>Rafael Lanti</strong>
+              <small>ASIR · Redes y Sistemas</small>
+            </div>
+          </div>
+          <!-- Etiqueta verde clara que indica «Disponible» -->
+          <div class="estado-lateral">
+            <span class="punto-estado"></span>
+            <span>Disponible</span>
+          </div>
+        </div>
+        <div class="tarjeta-lateral">
+          <p class="titulo-lateral">SECCIONES</p>
+          <!-- Menú de enlaces numerados de la barra lateral -->
+          <nav class="menu-lateral" aria-label="Menú lateral">
+            <a href="index.html"><span>00</span> Inicio</a>
+            <a href="sobre-mi.html"><span>01</span> Sobre mí</a>
+            <a class="activo-lateral" href="habilidades.html"><span>02</span> Habilidades</a>
+            <a href="proyectos.html"><span>03</span> Proyectos</a>
+            <a href="proceso.html"><span>04</span> Mi método</a>
+            <a href="contacto.html"><span>05</span> Contacto</a>
+          </nav>
+        </div>
+        <div class="tarjeta-lateral">
+          <p class="titulo-lateral">ESPECIALIDADES</p>
+          <!-- Lista con viñetas (puntos) de especialidades -->
+          <ul class="lista-lateral">
+            <li>Redes y Subnetting IPv4</li>
+            <li>Routers y conectividad Wi-Fi</li>
+            <li>Administración de sistemas</li>
+            <li>HTML5 y CSS3</li>
+          </ul>
+        </div>
+        <div class="tarjeta-lateral">
+          <p class="titulo-lateral">CANALES Y REDES</p>
+          <!-- Rejilla de 2 columnas con botones a redes y canales -->
+          <div class="enlaces-lateral">
+            <a
+              href="https://www.linkedin.com/in/rafael-lanti-garrocho-1a99183ab?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn ↗
+            </a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="rss.xml">Canal RSS ↗</a>
+            <a href="atom.xml">Canal Atom ↗</a>
+          </div>
+        </div>
+      </aside>
     </div>
-    <div class="tarjeta-lateral">
-     <p class="titulo-lateral">
-      SECCIONES
-     </p>
-     <nav aria-label="Men&uacute; lateral" class="menu-lateral">
-      <a href="index.html">
-       <span>
-        00
-       </span>
-       Inicio
+
+    <!-- Pie de página (abajo del todo) -->
+    <footer class="pie-sitio">
+      <!-- Logo + nombre de la persona (es un enlace a la página de inicio) -->
+      <a class="marca" href="index.html">
+        <span class="simbolo-marca">RL</span>
+        <span class="nombre-marca">Rafael Lanti Garrocho <small>Portfolio profesional</small></span>
       </a>
-      <a href="sobre-mi.html">
-       <span>
-        01
-       </span>
-       Sobre m&iacute;
-      </a>
-      <a class="activo-lateral" href="habilidades.html">
-       <span>
-        02
-       </span>
-       Habilidades
-      </a>
-      <a href="proyectos.html">
-       <span>
-        03
-       </span>
-       Proyectos
-      </a>
-      <a href="proceso.html">
-       <span>
-        04
-       </span>
-       Mi m&eacute;todo
-      </a>
-      <a href="contacto.html">
-       <span>
-        05
-       </span>
-       Contacto
-      </a>
-     </nav>
-    </div>
-    <div class="tarjeta-lateral">
-     <p class="titulo-lateral">
-      ESPECIALIDADES
-     </p>
-     <ul class="lista-lateral">
-      <li>
-       Redes y Subnetting IPv4
-      </li>
-      <li>
-       Routers y conectividad Wi-Fi
-      </li>
-      <li>
-       Administraci&oacute;n de sistemas
-      </li>
-      <li>
-       HTML5 y CSS3
-      </li>
-     </ul>
-    </div>
-    <div class="tarjeta-lateral">
-     <p class="titulo-lateral">
-      CANALES Y REDES
-     </p>
-     <div class="enlaces-lateral">
-      <a href="https://www.linkedin.com/in/rafael-lanti-garrocho-1a99183ab?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" rel="noopener noreferrer" target="_blank">
-       LinkedIn &nearrow;
-      </a>
-      <a href="https://github.com/" rel="noopener noreferrer" target="_blank">
-       GitHub &nearrow;
-      </a>
-      <a href="rss.xml">
-       Canal RSS &nearrow;
-      </a>
-      <a href="atom.xml">
-       Canal Atom &nearrow;
-      </a>
-     </div>
-    </div>
-   </aside>
-  </div>
-  <footer class="pie-sitio">
-   <a class="marca" href="index.html">
-    <span class="simbolo-marca">
-     RL
-    </span>
-    <span class="nombre-marca">
-     Rafael Lanti Garrocho
-     <small>
-      Portfolio profesional
-     </small>
-    </span>
-   </a>
-   <p>
-    En formaci&oacute;n, con ganas de aprender y aportar.
-   </p>
-   <a href="contacto.html">
-    Hablemos &nearrow;
-   </a>
-  </footer>
- </body>
+      <p>En formación, con ganas de aprender y aportar.</p>
+      <a href="contacto.html">Hablemos ↗</a>
+    </footer>
+  </body>
 </html>

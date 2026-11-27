@@ -1,20 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es" xml:base="./">
-  <id>./</id>
-  <title>Portfolio de Rafael Lanti Garrocho</title>
-  <updated>2026-11-13T00:00:00Z</updated>
-  <link rel="alternate" href="index.html"/>
-  <link rel="self" href="atom.xml"/>
-  <author>
+<!-- =====================================================================
+     CANAL ATOM (atom.xml)
+     Igual que el RSS, pero en otro formato (Atom). Sirve para lo mismo:
+     que los lectores de noticias puedan listar las páginas de la web.
+     ===================================================================== -->
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es" xml:base="./"> <!-- «feed» = canal; el idioma es español -->
+  <id>./</id> <!-- Identificador único del canal -->
+  <title>Portfolio de Rafael Lanti Garrocho</title> <!-- Nombre del canal -->
+  <updated>2026-11-13T00:00:00Z</updated> <!-- Fecha de la última actualización (año-mes-día y hora) -->
+  <link rel="alternate" href="index.html"/> <!-- Enlace a la web (la versión que ve una persona) -->
+  <link rel="self" href="atom.xml"/> <!-- Enlace a este mismo archivo -->
+  <author> <!-- Autor -->
     <name>Rafael Lanti Garrocho</name>
   </author>
-  <category term="Informática y sistemas"/>
+  <category term="Informática y sistemas"/> <!-- Temática general -->
+
+  <!-- Cada <entry> es una página que aparece en la lista del canal -->
   <entry>
-    <id>sobre-mi.html</id>
-    <title>Sobre mí</title>
-    <updated>2026-11-13T00:00:00Z</updated>
-    <summary>Formación en ASIR, intereses profesionales y experiencia práctica.</summary>
-    <link rel="alternate" href="sobre-mi.html"/>
+    <id>sobre-mi.html</id> <!-- Identificador único -->
+    <title>Sobre mí</title> <!-- Título -->
+    <updated>2026-11-13T00:00:00Z</updated> <!-- Fecha de actualización -->
+    <summary>Formación en ASIR, intereses profesionales y experiencia práctica.</summary> <!-- Resumen -->
+    <link rel="alternate" href="sobre-mi.html"/> <!-- Página a la que lleva -->
   </entry>
   <entry>
     <id>habilidades.html</id>

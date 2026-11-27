@@ -1,560 +1,801 @@
-/* ESTILOS GENERALES COMPARTIDOS
-   Aquí solo se definen la base visual, colores, tipografía y elementos comunes. */
-/* Estilos compartidos. Edita las variables para cambiar la paleta. */
+/* =====================================================================
+   GUÍA RÁPIDA PARA LEER ESTE ARCHIVO CSS
+   =====================================================================
+   CSS es el lenguaje que decide CÓMO SE VE la página (colores, tamaños,
+   separaciones...). El HTML dice QUÉ hay; el CSS dice cómo se ve.
+
+   Cada bloque tiene esta forma:
+
+       .nombre-de-clase {            <- «selector»: a qué elementos afecta
+         propiedad: valor;           <- «declaración»: qué cambia y cómo
+       }
+
+   Un punto delante (.tarjeta) = elementos del HTML con class="tarjeta".
+   Sin punto (a, p, h1...) = todas las etiquetas de ese tipo.
+
+   UNIDADES DE MEDIDA QUE VERÁS:
+     px   = píxeles (tamaño fijo)
+     rem  = múltiplo del tamaño de letra base (1rem ≈ 16 px)
+     %    = porcentaje del tamaño de la caja que lo contiene
+     fr   = «fracción» del espacio libre en una cuadrícula
+     vw   = 1% del ancho de la ventana
+     s    = segundos (en animaciones)
+
+   COLORES: #rrggbb (o #rgb) son colores en hexadecimal; rgba(...) añade
+   transparencia; var(--nombre) usa una variable definida en :root.
+
+   Los comentarios (como éste) empiezan con barra-asterisco y terminan
+   con asterisco-barra. El navegador los ignora; sirven para explicar.
+   ===================================================================== */
+
+/* Importa las tipografías «DM Sans» y «Manrope» desde Google Fonts (necesita internet) */
 @import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+
 /* PERSONALIZACION RAPIDA
    Cambia estos valores para modificar los colores, el ancho general y las esquinas.
-   Los estilos comunes estan aqui; los estilos de cada pagina estan en su CSS correspondiente.
-*/
+   Los estilos comunes estan aqui; los estilos de cada pagina estan en su CSS correspondiente. */
+
+/* Se aplica a: La raíz de la página (aquí se guardan las variables) */
 :root {
-   --fondo-pagina: #f7f7f2;
-   --blanco: #fff;
-   --texto-principal: #182a2b;
-   --texto-secundario: #667473;
-   --verde: #c9f36b;
-   --verde-oscuro: #2d4c35;
-   --verde-claro: #e6f2df;
-   --borde: #dfe5dc;
-   --fondo-suave: #eef1e9;
-   --ancho-maximo: 1160px;
-   --radio-borde: 18px;
+  --fondo-pagina: #f7f7f2;                    /* Variable: color de fondo de toda la página */
+  --blanco: #fff;                             /* Variable: color blanco */
+  --texto-principal: #182a2b;                 /* Variable: color del texto principal (azul verdoso oscuro) */
+  --texto-secundario: #667473;                /* Variable: color del texto secundario (gris) */
+  --verde: #c9f36b;                           /* Variable: verde lima, el color de acento */
+  --verde-oscuro: #2d4c35;                    /* Variable: verde oscuro */
+  --verde-claro: #e6f2df;                     /* Variable: verde muy claro */
+  --borde: #dfe5dc;                           /* Variable: color de los bordes finos */
+  --fondo-suave: #eef1e9;                     /* Variable: gris verdoso muy claro */
+  --ancho-maximo: 1160px;                     /* Variable: ancho máximo del contenido */
+  --radio-borde: 18px;                        /* Variable: redondeo de las esquinas de las tarjetas */
 }
+
+/* Se aplica a: cualquier elemento */
 * {
-   box-sizing: border-box;
+  box-sizing: border-box;                     /* Forma de calcular el tamaño: el borde y el relleno cuentan dentro del ancho · «border-box» = el tamaño incluye relleno y borde */
 }
+
+/* Se aplica a: «html» (la página entera) */
 html {
-   scroll-behavior: smooth;
+  scroll-behavior: smooth;                    /* Cómo se desplaza la página al saltar a un enlace · «smooth» = desplazamiento suave */
 }
+
+/* Se aplica a: «body» (el cuerpo de la página) */
 body {
-   margin: 0;
-   color: var(--texto-principal);
-   background: var(--fondo-pagina);
-   font-family: "DM Sans", sans-serif;
-   line-height: 1.65;
-   -webkit-font-smoothing: antialiased;
+  margin: 0;                                  /* Margen exterior (espacio fuera de la caja) */
+  color: var(--texto-principal);              /* Color del texto */
+  background: var(--fondo-pagina);            /* Fondo de la caja (color, degradado o imagen) */
+  font-family: "DM Sans", sans-serif;         /* Tipo de letra (con alternativas por si falla) */
+  line-height: 1.65;                          /* Altura de cada línea de texto */
+  -webkit-font-smoothing: antialiased;        /* Suaviza las letras en Safari/Mac para que se vean más finas */
 }
+
+/* Se aplica a: «a» (enlace) */
 a {
-   color: inherit;
-   text-decoration: none;
+  color: inherit;                             /* Color del texto */
+  text-decoration: none;                      /* Subrayado u otros adornos del texto · «none» = sin subrayado */
 }
+
+/* Se aplica a: «a» (enlace), cuando recibe el foco con el teclado */
 a:focus-visible {
-   outline: 3px solid #799e37;
-   outline-offset: 4px;
+  outline: 3px solid #799e37;                 /* Contorno que se dibuja fuera del borde */
+  outline-offset: 4px;                        /* Separación entre el contorno y la caja */
 }
+
+/* Se aplica a: «p» (párrafo) */
 p {
-   color: var(--texto-secundario);
-   margin-top: 0;
+  color: var(--texto-secundario);             /* Color del texto */
+  margin-top: 0;                              /* Margen exterior superior */
 }
+
+/* Se aplica a: «h1» (título principal) | «h2» (título de sección) | «h3» (subtítulo) */
 h1,
 h2,
 h3 {
-   font-family: "Manrope", sans-serif;
-   line-height: 1.12;
-   letter-spacing: -0.045em;
-   margin-top: 0;
+  font-family: "Manrope", sans-serif;         /* Tipo de letra (con alternativas por si falla) */
+  line-height: 1.12;                          /* Altura de cada línea de texto */
+  letter-spacing: -0.045em;                   /* Espacio entre letras */
+  margin-top: 0;                              /* Margen exterior superior */
 }
+
+/* Se aplica a: «h1» (título principal) */
 h1 {
-   font-size: clamp(2.8rem, 6.5vw, 5.5rem);
-   font-weight: 800;
-   margin-bottom: 24px;
+  font-size: clamp(2.8rem, 6.5vw, 5.5rem);    /* Tamaño de la letra · clamp(mín, ideal, máx) = tamaño que se adapta a la pantalla sin pasar de esos límites */
+  font-weight: 800;                           /* Grosor de la letra (400 normal, 700 negrita, 800 extranegrita) */
+  margin-bottom: 24px;                        /* Margen exterior inferior */
 }
+
+/* Se aplica a: «h2» (título de sección) */
 h2 {
-   font-size: clamp(1.9rem, 3.6vw, 3.15rem);
-   font-weight: 800;
-   margin-bottom: 18px;
+  font-size: clamp(1.9rem, 3.6vw, 3.15rem);   /* Tamaño de la letra · clamp(mín, ideal, máx) = tamaño que se adapta a la pantalla sin pasar de esos límites */
+  font-weight: 800;                           /* Grosor de la letra (400 normal, 700 negrita, 800 extranegrita) */
+  margin-bottom: 18px;                        /* Margen exterior inferior */
 }
+
+/* Se aplica a: «h3» (subtítulo) */
 h3 {
-   font-size: 1.35rem;
-   margin-bottom: 12px;
+  font-size: 1.35rem;                         /* Tamaño de la letra */
+  margin-bottom: 12px;                        /* Margen exterior inferior */
 }
+
+/* Caja centrada que limita el ancho máximo del contenido */
 .contenedor {
-   width: min(var(--ancho-maximo), calc(100% - 48px));
-   margin-inline: auto;
+  width: min(var(--ancho-maximo), calc(100% - 48px));  /* Ancho · min(a, b) = el menor de los dos valores · calc() = operación matemática */
+  margin-inline: auto;                        /* Margen exterior a izquierda y derecha · «auto» = centrado automático */
 }
+
+/* Texto pequeño en mayúsculas encima del título (con una raya verde delante) */
 .antetitulo {
-   display: flex;
-   align-items: center;
-   gap: 10px;
-   color: #5c762f;
-   font-size: 0.72rem;
-   font-weight: 800;
-   letter-spacing: 0.14em;
-   margin: 0 0 20px;
+  display: flex;                              /* Tipo de caja y forma de colocar su contenido · «flex» = caja flexible: coloca los hijos en fila o en columna */
+  align-items: center;                        /* Alinea los elementos hijos en el eje transversal (vertical si están en fila) · «center» = centrados verticalmente */
+  gap: 10px;                                  /* Espacio entre los elementos hijos */
+  color: #5c762f;                             /* Color del texto */
+  font-size: 0.72rem;                         /* Tamaño de la letra */
+  font-weight: 800;                           /* Grosor de la letra (400 normal, 700 negrita, 800 extranegrita) */
+  letter-spacing: 0.14em;                     /* Espacio entre letras */
+  margin: 0 0 20px;                           /* Margen exterior (espacio fuera de la caja) */
 }
+
+/* Se aplica a: «i» (elemento i (decorativo)), dentro de elementos con clase «antetitulo» */
 .antetitulo i {
-   width: 25px;
-   height: 3px;
-   background: #8db83f;
-   display: inline-block;
+  width: 25px;                                /* Ancho */
+  height: 3px;                                /* Alto */
+  background: #8db83f;                        /* Fondo de la caja (color, degradado o imagen) */
+  display: inline-block;                      /* Tipo de caja y forma de colocar su contenido · «inline-block» = se comporta como texto pero admite ancho y alto */
 }
+
+/* Se aplica a: «span» (texto en línea (span)), dentro de «h1» (título principal) | «span» (texto en línea (span)), dentro de «h2» (título de sección) */
 h1 span,
 h2 span {
-   color: #5e7e34;
+  color: #5e7e34;                             /* Color del texto */
 }
+
 /* Navegación */
+
+/* Cabecera de la web (arriba): logo a la izquierda y menú a la derecha */
 .cabecera-sitio {
-   width: min(var(--ancho-maximo), calc(100% - 48px));
-   min-height: 92px;
-   margin: auto;
-   display: flex;
-   align-items: center;
-   justify-content: space-between;
-   gap: 30px;
-   border-bottom: 1px solid var(--borde);
+  width: min(var(--ancho-maximo), calc(100% - 48px));  /* Ancho · min(a, b) = el menor de los dos valores · calc() = operación matemática */
+  min-height: 92px;                           /* Alto mínimo */
+  margin: auto;                               /* Margen exterior (espacio fuera de la caja) */
+  display: flex;                              /* Tipo de caja y forma de colocar su contenido · «flex» = caja flexible: coloca los hijos en fila o en columna */
+  align-items: center;                        /* Alinea los elementos hijos en el eje transversal (vertical si están en fila) · «center» = centrados verticalmente */
+  justify-content: space-between;             /* Reparte los elementos a lo largo del eje principal (horizontal si están en fila) · «space-between» = separa los elementos: uno en cada extremo y el resto repartidos */
+  gap: 30px;                                  /* Espacio entre los elementos hijos */
+  border-bottom: 1px solid var(--borde);      /* Borde inferior */
 }
+
+/* Logo + nombre de la persona (es un enlace a la página de inicio) */
 .marca {
-   display: inline-flex;
-   align-items: center;
-   gap: 12px;
-   flex-shrink: 0;
+  display: inline-flex;                       /* Tipo de caja y forma de colocar su contenido · «inline-flex» = caja flexible que se comporta como texto (no ocupa toda la línea) */
+  align-items: center;                        /* Alinea los elementos hijos en el eje transversal (vertical si están en fila) · «center» = centrados verticalmente */
+  gap: 12px;                                  /* Espacio entre los elementos hijos */
+  flex-shrink: 0;                             /* Si el elemento puede encogerse (0 = no se encoge) · «0» = no se encoge */
 }
+
+/* Cuadrado verde con las iniciales «RL» */
 .simbolo-marca {
-   display: grid;
-   place-items: center;
-   width: 44px;
-   height: 44px;
-   background: var(--verde);
-   color: var(--texto-principal);
-   font:
-      800 1rem "Manrope",
-      sans-serif;
-   border-radius: 13px 13px 13px 4px;
-   letter-spacing: -0.06em;
+  display: grid;                              /* Tipo de caja y forma de colocar su contenido · «grid» = cuadrícula: filas y columnas */
+  place-items: center;                        /* Centra el contenido de cada celda (vertical y horizontal) · «center» = centrado */
+  width: 44px;                                /* Ancho */
+  height: 44px;                               /* Alto */
+  background: var(--verde);                   /* Fondo de la caja (color, degradado o imagen) */
+  color: var(--texto-principal);              /* Color del texto */
+  font: 800 1rem "Manrope", sans-serif;       /* Atajo de tipografía: grosor, tamaño y familia de letra */
+  border-radius: 13px 13px 13px 4px;          /* Redondeo de las esquinas */
+  letter-spacing: -0.06em;                    /* Espacio entre letras */
 }
+
+/* Nombre y subtítulo que van junto al logo */
 .nombre-marca {
-   font:
-      800 0.9rem "Manrope",
-      sans-serif;
-   line-height: 1.25;
+  font: 800 0.9rem "Manrope", sans-serif;     /* Atajo de tipografía: grosor, tamaño y familia de letra */
+  line-height: 1.25;                          /* Altura de cada línea de texto */
 }
+
+/* Se aplica a: «small» (texto pequeño), dentro de elementos con clase «nombre-marca» */
 .nombre-marca small {
-   display: block;
-   margin-top: 4px;
-   font:
-      500 0.7rem "DM Sans",
-      sans-serif;
-   color: var(--texto-secundario);
+  display: block;                             /* Tipo de caja y forma de colocar su contenido · «block» = ocupa toda la línea */
+  margin-top: 4px;                            /* Margen exterior superior */
+  font: 500 0.7rem "DM Sans", sans-serif;     /* Atajo de tipografía: grosor, tamaño y familia de letra */
+  color: var(--texto-secundario);             /* Color del texto */
 }
+
+/* Menú de navegación principal */
 .navegacion {
-   display: flex;
-   align-items: center;
-   justify-content: flex-end;
-   flex-wrap: wrap;
-   gap: 5px;
+  display: flex;                              /* Tipo de caja y forma de colocar su contenido · «flex» = caja flexible: coloca los hijos en fila o en columna */
+  align-items: center;                        /* Alinea los elementos hijos en el eje transversal (vertical si están en fila) · «center» = centrados verticalmente */
+  justify-content: flex-end;                  /* Reparte los elementos a lo largo del eje principal (horizontal si están en fila) · «flex-end» = al final */
+  flex-wrap: wrap;                            /* Permite que los elementos pasen a la línea siguiente si no caben · «wrap» = pasa a otra línea si no cabe */
+  gap: 5px;                                   /* Espacio entre los elementos hijos */
 }
+
+/* Se aplica a: «a» (enlace), dentro de elementos con clase «navegacion» */
 .navegacion a {
-   padding: 9px 11px;
-   color: #5e6d69;
-   font-size: 0.82rem;
-   font-weight: 600;
-   border-radius: 7px;
-   transition: 0.2s;
+  padding: 9px 11px;                          /* Relleno interior (espacio entre el borde y el contenido) */
+  color: #5e6d69;                             /* Color del texto */
+  font-size: 0.82rem;                         /* Tamaño de la letra */
+  font-weight: 600;                           /* Grosor de la letra (400 normal, 700 negrita, 800 extranegrita) */
+  border-radius: 7px;                         /* Redondeo de las esquinas */
+  transition: 0.2s;                           /* Animación suave al cambiar de estilo (por ejemplo al pasar el ratón) */
 }
+
+/* Enlace de la página en la que estás ahora (se ve resaltado)
+   Se aplica a: «a» (enlace), al pasar el ratón por encima, dentro de elementos con clase «navegacion» | «a» (enlace) con clase «activo», dentro de elementos con clase «navegacion» */
 .navegacion a:hover,
 .navegacion a.activo {
-   color: var(--texto-principal);
-   background: #e9eee3;
+  color: var(--texto-principal);              /* Color del texto */
+  background: #e9eee3;                        /* Fondo de la caja (color, degradado o imagen) */
 }
+
+/* Enlace de la página en la que estás ahora (se ve resaltado)
+   Se aplica a: «a» (enlace) con clase «activo», dentro de elementos con clase «navegacion» */
 .navegacion a.activo {
-   box-shadow: inset 0 -2px #91b747;
+  box-shadow: inset 0 -2px #91b747;           /* Sombra de la caja · sombra interior */
 }
+
+/* Botón oscuro «Contacto» del menú
+   Se aplica a: elementos con clase «contacto-navegacion», dentro de elementos con clase «navegacion» */
 .navegacion .contacto-navegacion {
-   background: var(--texto-principal);
-   color: white;
-   padding-inline: 16px;
-   margin-left: 7px;
+  background: var(--texto-principal);         /* Fondo de la caja (color, degradado o imagen) */
+  color: white;                               /* Color del texto */
+  padding-inline: 16px;                       /* Relleno interior a izquierda y derecha */
+  margin-left: 7px;                           /* Margen exterior izquierdo */
 }
+
+/* Botón oscuro «Contacto» del menú
+   Se aplica a: elementos con clase «contacto-navegacion», al pasar el ratón por encima, dentro de elementos con clase «navegacion» */
 .navegacion .contacto-navegacion:hover {
-   background: #36514b;
+  background: #36514b;                        /* Fondo de la caja (color, degradado o imagen) */
 }
 
 /* Páginas interiores */
+
+/* Portada de las páginas interiores: título grande + texto de introducción */
 .portada-interior {
-   padding-block: 76px 28px;
+  padding-block: 76px 28px;                   /* Relleno interior arriba y abajo */
 }
+
+/* Se aplica a: «h1» (título principal), dentro de elementos con clase «portada-interior» */
 .portada-interior h1 {
-   font-size: clamp(2.8rem, 6vw, 5rem);
+  font-size: clamp(2.8rem, 6vw, 5rem);        /* Tamaño de la letra · clamp(mín, ideal, máx) = tamaño que se adapta a la pantalla sin pasar de esos límites */
 }
+
+/* Párrafo de introducción de las páginas interiores */
 .introduccion-interior {
-   max-width: 720px;
-   font-size: 1.08rem;
-   line-height: 1.85;
+  max-width: 720px;                           /* Ancho máximo */
+  font-size: 1.08rem;                         /* Tamaño de la letra */
+  line-height: 1.85;                          /* Altura de cada línea de texto */
 }
 
 /* Pie de página */
+
+/* Pie de página (abajo del todo) */
 .pie-sitio {
-   width: min(var(--ancho-maximo), calc(100% - 48px));
-   min-height: 100px;
-   margin: auto;
-   display: flex;
-   align-items: center;
-   justify-content: space-between;
-   gap: 22px;
-   border-top: 1px solid var(--borde);
+  width: min(var(--ancho-maximo), calc(100% - 48px));  /* Ancho · min(a, b) = el menor de los dos valores · calc() = operación matemática */
+  min-height: 100px;                          /* Alto mínimo */
+  margin: auto;                               /* Margen exterior (espacio fuera de la caja) */
+  display: flex;                              /* Tipo de caja y forma de colocar su contenido · «flex» = caja flexible: coloca los hijos en fila o en columna */
+  align-items: center;                        /* Alinea los elementos hijos en el eje transversal (vertical si están en fila) · «center» = centrados verticalmente */
+  justify-content: space-between;             /* Reparte los elementos a lo largo del eje principal (horizontal si están en fila) · «space-between» = separa los elementos: uno en cada extremo y el resto repartidos */
+  gap: 22px;                                  /* Espacio entre los elementos hijos */
+  border-top: 1px solid var(--borde);         /* Borde superior */
 }
+
+/* Cuadrado verde con las iniciales «RL»
+   Se aplica a: elementos con clase «simbolo-marca», dentro de elementos con clase «pie-sitio» */
 .pie-sitio .simbolo-marca {
-   width: 37px;
-   height: 37px;
-   border-radius: 10px 10px 10px 3px;
+  width: 37px;                                /* Ancho */
+  height: 37px;                               /* Alto */
+  border-radius: 10px 10px 10px 3px;          /* Redondeo de las esquinas */
 }
+
+/* Nombre y subtítulo que van junto al logo
+   Se aplica a: elementos con clase «nombre-marca», dentro de elementos con clase «pie-sitio» */
 .pie-sitio .nombre-marca {
-   font-size: 0.8rem;
+  font-size: 0.8rem;                          /* Tamaño de la letra */
 }
+
+/* Se aplica a: «small» (texto pequeño), dentro de elementos con clase «nombre-marca», dentro de elementos con clase «pie-sitio» */
 .pie-sitio .nombre-marca small {
-   font-size: 0.65rem;
+  font-size: 0.65rem;                         /* Tamaño de la letra */
 }
+
+/* Se aplica a: «p» (párrafo), hijo directo de elementos con clase «pie-sitio» */
 .pie-sitio > p {
-   margin: 0;
-   font-size: 0.78rem;
+  margin: 0;                                  /* Margen exterior (espacio fuera de la caja) */
+  font-size: 0.78rem;                         /* Tamaño de la letra */
 }
+
+/* Se aplica a: «a» (enlace), si es el último hijo, hijo directo de elementos con clase «pie-sitio» */
 .pie-sitio > a:last-child {
-   font-size: 0.82rem;
-   font-weight: 800;
+  font-size: 0.82rem;                         /* Tamaño de la letra */
+  font-weight: 800;                           /* Grosor de la letra (400 normal, 700 negrita, 800 extranegrita) */
 }
 
-@media  (max-width: 960px)  {
-  .cabecera-sitio { align-items: flex-start;
-      flex-direction: column;
-      justify-content: center;
-      padding-block: 20px;
-      gap: 17px; }
-  .navegacion { justify-content: flex-start; }
+/* Reglas que SOLO se aplican cuando la ventana mide 960 píxeles de ancho o MENOS (pantallas pequeñas). */
+@media (max-width: 960px) {
+  /* Cabecera de la web (arriba): logo a la izquierda y menú a la derecha */
+  .cabecera-sitio {
+    align-items: flex-start;                    /* Alinea los elementos hijos en el eje transversal (vertical si están en fila) · «flex-start» = arriba */
+    flex-direction: column;                     /* Dirección de los elementos dentro de una caja flexible · «column» = en columna (uno debajo de otro) */
+    justify-content: center;                    /* Reparte los elementos a lo largo del eje principal (horizontal si están en fila) · «center» = centrados */
+    padding-block: 20px;                        /* Relleno interior arriba y abajo */
+    gap: 17px;                                  /* Espacio entre los elementos hijos */
+  }
+
+  /* Menú de navegación principal */
+  .navegacion {
+    justify-content: flex-start;                /* Reparte los elementos a lo largo del eje principal (horizontal si están en fila) · «flex-start» = al principio */
+  }
 }
 
-@media  (max-width: 680px)  {
+/* Reglas que SOLO se aplican cuando la ventana mide 680 píxeles de ancho o MENOS (pantallas pequeñas). */
+@media (max-width: 680px) {
+  /* Caja centrada que limita el ancho máximo del contenido / Cabecera de la web (arriba): logo a la izquierda y menú a la derecha / Pie de página (abajo del todo)
+     Se aplica a: elementos con clase «contenedor» | elementos con clase «cabecera-sitio» | elementos con clase «pie-sitio» */
   .contenedor,
-   .cabecera-sitio,
-   .pie-sitio { width: calc(100% - 32px); }
-  .cabecera-sitio { min-height: auto; }
-  .navegacion { gap: 3px; }
-  .navegacion a { padding: 8px;
-      font-size: 0.76rem; }
-  .navegacion .contacto-navegacion { margin-left: 0; }
-  .seccion { padding-block: 66px; }
-  .introduccion-seccion { display: block; }
-  .introduccion-seccion > p { margin-top: 20px; }
-  .portada-interior { padding-block: 52px 20px; }
-  .pie-sitio { flex-wrap: wrap;
-      padding-block: 20px; }
-  .pie-sitio > p { order: 3;
-      width: 100%; }
+  .cabecera-sitio,
+  .pie-sitio {
+    width: calc(100% - 32px);                   /* Ancho · calc() = operación matemática */
+  }
+
+  /* Cabecera de la web (arriba): logo a la izquierda y menú a la derecha */
+  .cabecera-sitio {
+    min-height: auto;                           /* Alto mínimo */
+  }
+
+  /* Menú de navegación principal */
+  .navegacion {
+    gap: 3px;                                   /* Espacio entre los elementos hijos */
+  }
+
+  /* Se aplica a: «a» (enlace), dentro de elementos con clase «navegacion» */
+  .navegacion a {
+    padding: 8px;                               /* Relleno interior (espacio entre el borde y el contenido) */
+    font-size: 0.76rem;                         /* Tamaño de la letra */
+  }
+
+  /* Botón oscuro «Contacto» del menú
+     Se aplica a: elementos con clase «contacto-navegacion», dentro de elementos con clase «navegacion» */
+  .navegacion .contacto-navegacion {
+    margin-left: 0;                             /* Margen exterior izquierdo */
+  }
+
+  /* Sección de la página con espacio vertical arriba y abajo */
+  .seccion {
+    padding-block: 66px;                        /* Relleno interior arriba y abajo */
+  }
+
+  /* Cabecera de una sección: título a la izquierda y texto a la derecha */
+  .introduccion-seccion {
+    display: block;                             /* Tipo de caja y forma de colocar su contenido · «block» = ocupa toda la línea */
+  }
+
+  /* Se aplica a: «p» (párrafo), hijo directo de elementos con clase «introduccion-seccion» */
+  .introduccion-seccion > p {
+    margin-top: 20px;                           /* Margen exterior superior */
+  }
+
+  /* Portada de las páginas interiores: título grande + texto de introducción */
+  .portada-interior {
+    padding-block: 52px 20px;                   /* Relleno interior arriba y abajo */
+  }
+
+  /* Pie de página (abajo del todo) */
+  .pie-sitio {
+    flex-wrap: wrap;                            /* Permite que los elementos pasen a la línea siguiente si no caben · «wrap» = pasa a otra línea si no cabe */
+    padding-block: 20px;                        /* Relleno interior arriba y abajo */
+  }
+
+  /* Se aplica a: «p» (párrafo), hijo directo de elementos con clase «pie-sitio» */
+  .pie-sitio > p {
+    order: 3;                                   /* Orden de aparición de los elementos (menor número = antes) */
+    width: 100%;                                /* Ancho */
+  }
 }
 
-@media  (max-width: 760px)  {
-  .marco-retrato { width: min(82%, 340px); }
-  .foto-perfil { min-height: 300px; }
-}
+/* Reglas que SOLO se aplican cuando la ventana mide 760 píxeles de ancho o MENOS (pantallas pequeñas). */
+@media (max-width: 760px) {
+  /* Marco blanco, ligeramente girado, alrededor de la foto */
+  .marco-retrato {
+    width: min(82%, 340px);                     /* Ancho · min(a, b) = el menor de los dos valores */
+  }
 
+  /* Tu fotografía (rellena el marco sin deformarse) */
+  .foto-perfil {
+    min-height: 300px;                          /* Alto mínimo */
+  }
+}
 
 /* Accesos a los canales RSS y Atom en la navegación del inicio */
+
+/* Enlaces pequeños con borde a los canales RSS y Atom
+   Se aplica a: elementos con clase «enlace-canales», dentro de elementos con clase «navegacion» */
 .navegacion .enlace-canales {
-   padding: 7px 9px;
-   border: 1px solid var(--borde);
-   color: var(--verde-oscuro);
-   font-size: 0.72rem;
-   font-weight: 800;
-   line-height: 1;
-}
-.navegacion .enlace-canales:hover {
-   background: var(--verde);
-   border-color: var(--verde);
+  padding: 7px 9px;                           /* Relleno interior (espacio entre el borde y el contenido) */
+  border: 1px solid var(--borde);             /* Borde de la caja (grosor, tipo y color) */
+  color: var(--verde-oscuro);                 /* Color del texto */
+  font-size: 0.72rem;                         /* Tamaño de la letra */
+  font-weight: 800;                           /* Grosor de la letra (400 normal, 700 negrita, 800 extranegrita) */
+  line-height: 1;                             /* Altura de cada línea de texto */
 }
 
+/* Enlaces pequeños con borde a los canales RSS y Atom
+   Se aplica a: elementos con clase «enlace-canales», al pasar el ratón por encima, dentro de elementos con clase «navegacion» */
+.navegacion .enlace-canales:hover {
+  background: var(--verde);                   /* Fondo de la caja (color, degradado o imagen) */
+  border-color: var(--verde);                 /* Color del borde */
+}
 
 /* Estructura con barra lateral común en todas las páginas */
+
+/* Estructura general: contenido principal a la izquierda y barra lateral a la derecha */
 .estructura-pagina {
-   width: min(1380px, calc(100% - 48px));
-   margin-inline: auto;
-   display: grid;
-   grid-template-columns: minmax(0, 1fr) 280px;
-   gap: 32px;
-   align-items: start;
+  width: min(1380px, calc(100% - 48px));      /* Ancho · min(a, b) = el menor de los dos valores · calc() = operación matemática */
+  margin-inline: auto;                        /* Margen exterior a izquierda y derecha · «auto» = centrado automático */
+  display: grid;                              /* Tipo de caja y forma de colocar su contenido · «grid» = cuadrícula: filas y columnas */
+  grid-template-columns: minmax(0, 1fr) 280px;  /* Define las columnas de la cuadrícula · minmax(mín, máx) = tamaño de columna con límites · fr = fracción del espacio disponible */
+  gap: 32px;                                  /* Espacio entre los elementos hijos */
+  align-items: start;                         /* Alinea los elementos hijos en el eje transversal (vertical si están en fila) · «start» = arriba */
 }
+
+/* Zona principal de contenido de cada página */
 .contenido-principal {
-   min-width: 0;
+  min-width: 0;                               /* Ancho mínimo */
 }
+
+/* Caja centrada que limita el ancho máximo del contenido
+   Se aplica a: elementos con clase «contenedor», dentro de elementos con clase «contenido-principal» */
 .contenido-principal .contenedor {
-   width: 100%;
+  width: 100%;                                /* Ancho */
 }
+
+/* Barra lateral derecha con accesos rápidos (se queda fija al bajar la página) */
 .barra-lateral {
-   position: sticky;
-   top: 24px;
-   margin-block: 48px;
-   display: flex;
-   flex-direction: column;
-   gap: 16px;
+  position: sticky;                           /* Forma de colocar la caja en la página · «sticky» = se queda pegado al borde al hacer scroll */
+  top: 24px;                                  /* Distancia al borde superior (solo en cajas posicionadas) */
+  margin-block: 48px;                         /* Margen exterior arriba y abajo */
+  display: flex;                              /* Tipo de caja y forma de colocar su contenido · «flex» = caja flexible: coloca los hijos en fila o en columna */
+  flex-direction: column;                     /* Dirección de los elementos dentro de una caja flexible · «column» = en columna (uno debajo de otro) */
+  gap: 16px;                                  /* Espacio entre los elementos hijos */
 }
+
+/* Tarjeta blanca con bordes redondeados dentro de la barra lateral */
 .tarjeta-lateral {
-   padding: 20px;
-   background: var(--blanco);
-   border: 1px solid var(--borde);
-   border-radius: var(--radio-borde);
+  padding: 20px;                              /* Relleno interior (espacio entre el borde y el contenido) */
+  background: var(--blanco);                  /* Fondo de la caja (color, degradado o imagen) */
+  border: 1px solid var(--borde);             /* Borde de la caja (grosor, tipo y color) */
+  border-radius: var(--radio-borde);          /* Redondeo de las esquinas */
 }
+
+/* Fila con las iniciales y el nombre, dentro de la tarjeta de perfil */
 .perfil-lateral {
-   display: flex;
-   align-items: center;
-   gap: 12px;
-   margin-bottom: 14px;
+  display: flex;                              /* Tipo de caja y forma de colocar su contenido · «flex» = caja flexible: coloca los hijos en fila o en columna */
+  align-items: center;                        /* Alinea los elementos hijos en el eje transversal (vertical si están en fila) · «center» = centrados verticalmente */
+  gap: 12px;                                  /* Espacio entre los elementos hijos */
+  margin-bottom: 14px;                        /* Margen exterior inferior */
 }
+
+/* Cuadrado verde con las iniciales «RL» de la barra lateral */
 .avatar-lateral {
-   display: grid;
-   place-items: center;
-   width: 42px;
-   height: 42px;
-   flex-shrink: 0;
-   border-radius: 12px 12px 12px 4px;
-   background: var(--verde);
-   color: var(--texto-principal);
-   font:
-      800 0.95rem "Manrope",
-      sans-serif;
+  display: grid;                              /* Tipo de caja y forma de colocar su contenido · «grid» = cuadrícula: filas y columnas */
+  place-items: center;                        /* Centra el contenido de cada celda (vertical y horizontal) · «center» = centrado */
+  width: 42px;                                /* Ancho */
+  height: 42px;                               /* Alto */
+  flex-shrink: 0;                             /* Si el elemento puede encogerse (0 = no se encoge) · «0» = no se encoge */
+  border-radius: 12px 12px 12px 4px;          /* Redondeo de las esquinas */
+  background: var(--verde);                   /* Fondo de la caja (color, degradado o imagen) */
+  color: var(--texto-principal);              /* Color del texto */
+  font: 800 0.95rem "Manrope", sans-serif;    /* Atajo de tipografía: grosor, tamaño y familia de letra */
 }
+
+/* Se aplica a: «strong» (texto en negrita), dentro de elementos con clase «datos-lateral» */
 .datos-lateral strong {
-   display: block;
-   font:
-      800 0.92rem "Manrope",
-      sans-serif;
-   line-height: 1.2;
+  display: block;                             /* Tipo de caja y forma de colocar su contenido · «block» = ocupa toda la línea */
+  font: 800 0.92rem "Manrope", sans-serif;    /* Atajo de tipografía: grosor, tamaño y familia de letra */
+  line-height: 1.2;                           /* Altura de cada línea de texto */
 }
+
+/* Se aplica a: «small» (texto pequeño), dentro de elementos con clase «datos-lateral» */
 .datos-lateral small {
-   display: block;
-   margin-top: 3px;
-   color: var(--texto-secundario);
-   font-size: 0.74rem;
+  display: block;                             /* Tipo de caja y forma de colocar su contenido · «block» = ocupa toda la línea */
+  margin-top: 3px;                            /* Margen exterior superior */
+  color: var(--texto-secundario);             /* Color del texto */
+  font-size: 0.74rem;                         /* Tamaño de la letra */
 }
+
+/* Etiqueta verde clara que indica «Disponible» */
 .estado-lateral {
-   display: flex;
-   align-items: center;
-   gap: 8px;
-   padding: 9px 12px;
-   border-radius: 10px;
-   background: var(--verde-claro);
-   color: var(--verde-oscuro);
-   font-size: 0.75rem;
-   font-weight: 700;
+  display: flex;                              /* Tipo de caja y forma de colocar su contenido · «flex» = caja flexible: coloca los hijos en fila o en columna */
+  align-items: center;                        /* Alinea los elementos hijos en el eje transversal (vertical si están en fila) · «center» = centrados verticalmente */
+  gap: 8px;                                   /* Espacio entre los elementos hijos */
+  padding: 9px 12px;                          /* Relleno interior (espacio entre el borde y el contenido) */
+  border-radius: 10px;                        /* Redondeo de las esquinas */
+  background: var(--verde-claro);             /* Fondo de la caja (color, degradado o imagen) */
+  color: var(--verde-oscuro);                 /* Color del texto */
+  font-size: 0.75rem;                         /* Tamaño de la letra */
+  font-weight: 700;                           /* Grosor de la letra (400 normal, 700 negrita, 800 extranegrita) */
 }
+
+/* Puntito verde con halo que acompaña al estado «Disponible» */
 .punto-estado {
-   width: 8px;
-   height: 8px;
-   flex-shrink: 0;
-   border-radius: 50%;
-   background: #7da742;
-   box-shadow: 0 0 0 4px rgba(125, 167, 66, 0.2);
+  width: 8px;                                 /* Ancho */
+  height: 8px;                                /* Alto */
+  flex-shrink: 0;                             /* Si el elemento puede encogerse (0 = no se encoge) · «0» = no se encoge */
+  border-radius: 50%;                         /* Redondeo de las esquinas */
+  background: #7da742;                        /* Fondo de la caja (color, degradado o imagen) */
+  box-shadow: 0 0 0 4px rgba(125, 167, 66, 0.2);  /* Sombra de la caja · color con transparencia: rojo, verde, azul, opacidad (0 a 1) */
 }
+
+/* Título pequeño en mayúsculas de cada tarjeta lateral */
 .titulo-lateral {
-   margin: 0 0 12px;
-   color: #5c762f;
-   font-size: 0.68rem;
-   font-weight: 800;
-   letter-spacing: 0.12em;
+  margin: 0 0 12px;                           /* Margen exterior (espacio fuera de la caja) */
+  color: #5c762f;                             /* Color del texto */
+  font-size: 0.68rem;                         /* Tamaño de la letra */
+  font-weight: 800;                           /* Grosor de la letra (400 normal, 700 negrita, 800 extranegrita) */
+  letter-spacing: 0.12em;                     /* Espacio entre letras */
 }
+
+/* Menú de enlaces numerados de la barra lateral */
 .menu-lateral {
-   display: flex;
-   flex-direction: column;
-   gap: 4px;
+  display: flex;                              /* Tipo de caja y forma de colocar su contenido · «flex» = caja flexible: coloca los hijos en fila o en columna */
+  flex-direction: column;                     /* Dirección de los elementos dentro de una caja flexible · «column» = en columna (uno debajo de otro) */
+  gap: 4px;                                   /* Espacio entre los elementos hijos */
 }
+
+/* Se aplica a: «a» (enlace), dentro de elementos con clase «menu-lateral» */
 .menu-lateral a {
-   display: flex;
-   align-items: center;
-   gap: 10px;
-   padding: 8px 10px;
-   border-radius: 8px;
-   color: var(--texto-secundario);
-   font-size: 0.84rem;
-   font-weight: 600;
-   transition:
-      background 0.2s,
-      color 0.2s;
+  display: flex;                              /* Tipo de caja y forma de colocar su contenido · «flex» = caja flexible: coloca los hijos en fila o en columna */
+  align-items: center;                        /* Alinea los elementos hijos en el eje transversal (vertical si están en fila) · «center» = centrados verticalmente */
+  gap: 10px;                                  /* Espacio entre los elementos hijos */
+  padding: 8px 10px;                          /* Relleno interior (espacio entre el borde y el contenido) */
+  border-radius: 8px;                         /* Redondeo de las esquinas */
+  color: var(--texto-secundario);             /* Color del texto */
+  font-size: 0.84rem;                         /* Tamaño de la letra */
+  font-weight: 600;                           /* Grosor de la letra (400 normal, 700 negrita, 800 extranegrita) */
+  transition: background 0.2s, color 0.2s;    /* Animación suave al cambiar de estilo (por ejemplo al pasar el ratón) */
 }
+
+/* Se aplica a: «span» (texto en línea (span)), dentro de «a» (enlace), dentro de elementos con clase «menu-lateral» */
 .menu-lateral a span {
-   font:
-      800 0.7rem "Manrope",
-      sans-serif;
-   color: #7c8d77;
+  font: 800 0.7rem "Manrope", sans-serif;     /* Atajo de tipografía: grosor, tamaño y familia de letra */
+  color: #7c8d77;                             /* Color del texto */
 }
+
+/* Enlace de la barra lateral que corresponde a la página actual
+   Se aplica a: «a» (enlace), al pasar el ratón por encima, dentro de elementos con clase «menu-lateral» | «a» (enlace) con clase «activo-lateral», dentro de elementos con clase «menu-lateral» */
 .menu-lateral a:hover,
 .menu-lateral a.activo-lateral {
-   background: #e9eee3;
-   color: var(--texto-principal);
+  background: #e9eee3;                        /* Fondo de la caja (color, degradado o imagen) */
+  color: var(--texto-principal);              /* Color del texto */
 }
+
+/* Enlace de la barra lateral que corresponde a la página actual
+   Se aplica a: «a» (enlace) con clase «activo-lateral», dentro de elementos con clase «menu-lateral» */
 .menu-lateral a.activo-lateral {
-   font-weight: 700;
-   box-shadow: inset 3px 0 0 #8db83f;
+  font-weight: 700;                           /* Grosor de la letra (400 normal, 700 negrita, 800 extranegrita) */
+  box-shadow: inset 3px 0 0 #8db83f;          /* Sombra de la caja · sombra interior */
 }
+
+/* Lista con viñetas (puntos) de especialidades */
 .lista-lateral {
-   list-style: none;
-   margin: 0;
-   padding: 0;
-   display: flex;
-   flex-direction: column;
-   gap: 8px;
+  list-style: none;                           /* Viñetas de las listas · «none» = sin viñetas */
+  margin: 0;                                  /* Margen exterior (espacio fuera de la caja) */
+  padding: 0;                                 /* Relleno interior (espacio entre el borde y el contenido) */
+  display: flex;                              /* Tipo de caja y forma de colocar su contenido · «flex» = caja flexible: coloca los hijos en fila o en columna */
+  flex-direction: column;                     /* Dirección de los elementos dentro de una caja flexible · «column» = en columna (uno debajo de otro) */
+  gap: 8px;                                   /* Espacio entre los elementos hijos */
 }
+
+/* Se aplica a: «li» (elemento de lista), dentro de elementos con clase «lista-lateral» */
 .lista-lateral li {
-   position: relative;
-   padding-left: 16px;
-   color: var(--texto-secundario);
-   font-size: 0.8rem;
-   line-height: 1.4;
+  position: relative;                         /* Forma de colocar la caja en la página · «relative» = se coloca normal, pero sirve de referencia para las cajas absolutas de dentro */
+  padding-left: 16px;                         /* Relleno interior izquierdo */
+  color: var(--texto-secundario);             /* Color del texto */
+  font-size: 0.8rem;                          /* Tamaño de la letra */
+  line-height: 1.4;                           /* Altura de cada línea de texto */
 }
+
+/* Se aplica a: «li» (elemento de lista), contenido decorativo insertado justo antes, dentro de elementos con clase «lista-lateral» */
 .lista-lateral li::before {
-   content: "•";
-   position: absolute;
-   left: 0;
-   color: #688b37;
-   font-weight: 800;
+  content: "•";                               /* Texto o símbolo que se inserta con ::before o ::after */
+  position: absolute;                         /* Forma de colocar la caja en la página · «absolute» = se coloca libremente dentro del padre relativo */
+  left: 0;                                    /* Distancia al borde izquierdo (solo en cajas posicionadas) */
+  color: #688b37;                             /* Color del texto */
+  font-weight: 800;                           /* Grosor de la letra (400 normal, 700 negrita, 800 extranegrita) */
 }
+
+/* Rejilla de 2 columnas con botones a redes y canales */
 .enlaces-lateral {
-   display: grid;
-   grid-template-columns: 1fr 1fr;
-   gap: 8px;
+  display: grid;                              /* Tipo de caja y forma de colocar su contenido · «grid» = cuadrícula: filas y columnas */
+  grid-template-columns: 1fr 1fr;             /* Define las columnas de la cuadrícula · fr = fracción del espacio disponible */
+  gap: 8px;                                   /* Espacio entre los elementos hijos */
 }
+
+/* Se aplica a: «a» (enlace), dentro de elementos con clase «enlaces-lateral» */
 .enlaces-lateral a {
-   display: flex;
-   align-items: center;
-   justify-content: space-between;
-   padding: 8px 10px;
-   border: 1px solid var(--borde);
-   border-radius: 8px;
-   background: var(--fondo-pagina);
-   color: var(--texto-principal);
-   font-size: 0.76rem;
-   font-weight: 700;
-   transition:
-      background 0.2s,
-      border-color 0.2s;
+  display: flex;                              /* Tipo de caja y forma de colocar su contenido · «flex» = caja flexible: coloca los hijos en fila o en columna */
+  align-items: center;                        /* Alinea los elementos hijos en el eje transversal (vertical si están en fila) · «center» = centrados verticalmente */
+  justify-content: space-between;             /* Reparte los elementos a lo largo del eje principal (horizontal si están en fila) · «space-between» = separa los elementos: uno en cada extremo y el resto repartidos */
+  padding: 8px 10px;                          /* Relleno interior (espacio entre el borde y el contenido) */
+  border: 1px solid var(--borde);             /* Borde de la caja (grosor, tipo y color) */
+  border-radius: 8px;                         /* Redondeo de las esquinas */
+  background: var(--fondo-pagina);            /* Fondo de la caja (color, degradado o imagen) */
+  color: var(--texto-principal);              /* Color del texto */
+  font-size: 0.76rem;                         /* Tamaño de la letra */
+  font-weight: 700;                           /* Grosor de la letra (400 normal, 700 negrita, 800 extranegrita) */
+  transition: background 0.2s, border-color 0.2s;  /* Animación suave al cambiar de estilo (por ejemplo al pasar el ratón) */
 }
+
+/* Se aplica a: «a» (enlace), al pasar el ratón por encima, dentro de elementos con clase «enlaces-lateral» */
 .enlaces-lateral a:hover {
-   background: var(--verde);
-   border-color: var(--verde);
+  background: var(--verde);                   /* Fondo de la caja (color, degradado o imagen) */
+  border-color: var(--verde);                 /* Color del borde */
 }
+
+/* Cabecera de la web (arriba): logo a la izquierda y menú a la derecha / Pie de página (abajo del todo)
+   Se aplica a: elementos con clase «cabecera-sitio» | elementos con clase «pie-sitio» */
 .cabecera-sitio,
 .pie-sitio {
-   width: min(1380px, calc(100% - 48px));
+  width: min(1380px, calc(100% - 48px));      /* Ancho · min(a, b) = el menor de los dos valores · calc() = operación matemática */
 }
 
+/* Reglas que SOLO se aplican cuando la ventana mide 1060 píxeles de ancho o MENOS (pantallas pequeñas). */
 @media (max-width: 1060px) {
-   .estructura-pagina {
-      grid-template-columns: 1fr;
-   }
-   .barra-lateral {
-      position: static;
-      margin-top: 0;
-      margin-bottom: 56px;
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-   }
+  /* Estructura general: contenido principal a la izquierda y barra lateral a la derecha */
+  .estructura-pagina {
+    grid-template-columns: 1fr;                 /* Define las columnas de la cuadrícula · fr = fracción del espacio disponible */
+  }
+
+  /* Barra lateral derecha con accesos rápidos (se queda fija al bajar la página) */
+  .barra-lateral {
+    position: static;                           /* Forma de colocar la caja en la página · «static» = posición normal */
+    margin-top: 0;                              /* Margen exterior superior */
+    margin-bottom: 56px;                        /* Margen exterior inferior */
+    display: grid;                              /* Tipo de caja y forma de colocar su contenido · «grid» = cuadrícula: filas y columnas */
+    grid-template-columns: repeat(2, 1fr);      /* Define las columnas de la cuadrícula · repeat(n, x) = repite la columna n veces · fr = fracción del espacio disponible */
+  }
 }
 
+/* Reglas que SOLO se aplican cuando la ventana mide 680 píxeles de ancho o MENOS (pantallas pequeñas). */
 @media (max-width: 680px) {
-   .estructura-pagina,
-   .cabecera-sitio,
-   .pie-sitio {
-      width: calc(100% - 32px);
-   }
-   .barra-lateral {
-      grid-template-columns: 1fr;
-      margin-bottom: 40px;
-   }
+  /* Estructura general: contenido principal a la izquierda y barra lateral a la derecha / Cabecera de la web (arriba): logo a la izquierda y menú a la derecha / Pie de página (abajo del todo)
+     Se aplica a: elementos con clase «estructura-pagina» | elementos con clase «cabecera-sitio» | elementos con clase «pie-sitio» */
+  .estructura-pagina,
+  .cabecera-sitio,
+  .pie-sitio {
+    width: calc(100% - 32px);                   /* Ancho · calc() = operación matemática */
+  }
+
+  /* Barra lateral derecha con accesos rápidos (se queda fija al bajar la página) */
+  .barra-lateral {
+    grid-template-columns: 1fr;                 /* Define las columnas de la cuadrícula · fr = fracción del espacio disponible */
+    margin-bottom: 40px;                        /* Margen exterior inferior */
+  }
 }
 
 /* AJUSTES ADICIONALES PARA MOVILES */
+
+/* Reglas que SOLO se aplican cuando la ventana mide 680 píxeles de ancho o MENOS (pantallas pequeñas). */
 @media (max-width: 680px) {
-   body {
-      overflow-x: hidden;
-   }
+  /* Se aplica a: «body» (el cuerpo de la página) */
+  body {
+    overflow-x: hidden;                         /* Qué pasa con el contenido que se sale por los lados · «hidden» = lo que se sale por los lados se recorta */
+  }
 
-   .contenedor,
-   .estructura-pagina,
-   .cabecera-sitio,
-   .pie-sitio {
-      max-width: 100%;
-   }
+  /* Caja centrada que limita el ancho máximo del contenido / Estructura general: contenido principal a la izquierda y barra lateral a la derecha / Cabecera de la web (arriba): logo a la izquierda y menú a la derecha / Pie de página (abajo del todo)
+     Se aplica a: elementos con clase «contenedor» | elementos con clase «estructura-pagina» | elementos con clase «cabecera-sitio» | elementos con clase «pie-sitio» */
+  .contenedor,
+  .estructura-pagina,
+  .cabecera-sitio,
+  .pie-sitio {
+    max-width: 100%;                            /* Ancho máximo */
+  }
 
-   .cabecera-sitio {
-      align-items: stretch;
-   }
+  /* Cabecera de la web (arriba): logo a la izquierda y menú a la derecha */
+  .cabecera-sitio {
+    align-items: stretch;                       /* Alinea los elementos hijos en el eje transversal (vertical si están en fila) · «stretch» = estirados para llenar el alto */
+  }
 
-   .navegacion {
-      width: 100%;
-      justify-content: flex-start;
-      gap: 4px;
-   }
+  /* Menú de navegación principal */
+  .navegacion {
+    width: 100%;                                /* Ancho */
+    justify-content: flex-start;                /* Reparte los elementos a lo largo del eje principal (horizontal si están en fila) · «flex-start» = al principio */
+    gap: 4px;                                   /* Espacio entre los elementos hijos */
+  }
 
-   .navegacion a {
-      padding: 8px 9px;
-      font-size: 0.75rem;
-   }
+  /* Se aplica a: «a» (enlace), dentro de elementos con clase «navegacion» */
+  .navegacion a {
+    padding: 8px 9px;                           /* Relleno interior (espacio entre el borde y el contenido) */
+    font-size: 0.75rem;                         /* Tamaño de la letra */
+  }
 
-   .navegacion .enlace-canales {
-      font-size: 0.68rem;
-   }
+  /* Enlaces pequeños con borde a los canales RSS y Atom
+     Se aplica a: elementos con clase «enlace-canales», dentro de elementos con clase «navegacion» */
+  .navegacion .enlace-canales {
+    font-size: 0.68rem;                         /* Tamaño de la letra */
+  }
 
-   .estructura-pagina {
-      gap: 12px;
-   }
+  /* Estructura general: contenido principal a la izquierda y barra lateral a la derecha */
+  .estructura-pagina {
+    gap: 12px;                                  /* Espacio entre los elementos hijos */
+  }
 
-   .contenido-principal,
-   .contenido-principal .contenedor,
-   .barra-lateral,
-   .tarjeta-lateral {
-      min-width: 0;
-   }
+  /* Zona principal de contenido de cada página / Caja centrada que limita el ancho máximo del contenido / Barra lateral derecha con accesos rápidos (se queda fija al bajar la página) / Tarjeta blanca con bordes redondeados dentro de la barra lateral
+     Se aplica a: elementos con clase «contenido-principal» | elementos con clase «contenedor», dentro de elementos con clase «contenido-principal» | elementos con clase «barra-lateral» | elementos con clase «tarjeta-lateral» */
+  .contenido-principal,
+  .contenido-principal .contenedor,
+  .barra-lateral,
+  .tarjeta-lateral {
+    min-width: 0;                               /* Ancho mínimo */
+  }
 
-   .barra-lateral {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-   }
+  /* Barra lateral derecha con accesos rápidos (se queda fija al bajar la página) */
+  .barra-lateral {
+    display: grid;                              /* Tipo de caja y forma de colocar su contenido · «grid» = cuadrícula: filas y columnas */
+    grid-template-columns: 1fr;                 /* Define las columnas de la cuadrícula · fr = fracción del espacio disponible */
+    gap: 12px;                                  /* Espacio entre los elementos hijos */
+  }
 
-   .tarjeta-lateral {
-      padding: 17px;
-   }
+  /* Tarjeta blanca con bordes redondeados dentro de la barra lateral */
+  .tarjeta-lateral {
+    padding: 17px;                              /* Relleno interior (espacio entre el borde y el contenido) */
+  }
 
-   .portada-interior h1 {
-      font-size: clamp(2.3rem, 10vw, 3.5rem);
-      overflow-wrap: anywhere;
-   }
+  /* Se aplica a: «h1» (título principal), dentro de elementos con clase «portada-interior» */
+  .portada-interior h1 {
+    font-size: clamp(2.3rem, 10vw, 3.5rem);     /* Tamaño de la letra · clamp(mín, ideal, máx) = tamaño que se adapta a la pantalla sin pasar de esos límites */
+    overflow-wrap: anywhere;                    /* Permite partir palabras largas para que no se salgan · «anywhere» = puede partir cualquier palabra */
+  }
 
-   .introduccion-interior {
-      font-size: 0.98rem;
-      line-height: 1.7;
-   }
+  /* Párrafo de introducción de las páginas interiores */
+  .introduccion-interior {
+    font-size: 0.98rem;                         /* Tamaño de la letra */
+    line-height: 1.7;                           /* Altura de cada línea de texto */
+  }
 
-   .pie-sitio {
-      align-items: flex-start;
-      gap: 14px;
-   }
+  /* Pie de página (abajo del todo) */
+  .pie-sitio {
+    align-items: flex-start;                    /* Alinea los elementos hijos en el eje transversal (vertical si están en fila) · «flex-start» = arriba */
+    gap: 14px;                                  /* Espacio entre los elementos hijos */
+  }
 
-   img,
-   svg,
-   video,
-   iframe {
-      max-width: 100%;
-   }
+  /* Se aplica a: «img» (imagen) | «svg» (dibujo SVG) | «video» (vídeo) | «iframe» (contenido incrustado) */
+  img,
+  svg,
+  video,
+  iframe {
+    max-width: 100%;                            /* Ancho máximo */
+  }
 
-   p,
-   li,
-   a,
-   strong,
-   small {
-      overflow-wrap: anywhere;
-   }
+  /* Se aplica a: «p» (párrafo) | «li» (elemento de lista) | «a» (enlace) | «strong» (texto en negrita) | «small» (texto pequeño) */
+  p,
+  li,
+  a,
+  strong,
+  small {
+    overflow-wrap: anywhere;                    /* Permite partir palabras largas para que no se salgan · «anywhere» = puede partir cualquier palabra */
+  }
 }
 
+/* Reglas que SOLO se aplican cuando la ventana mide 380 píxeles de ancho o MENOS (pantallas pequeñas). */
 @media (max-width: 380px) {
-   .contenedor,
-   .cabecera-sitio,
-   .pie-sitio,
-   .estructura-pagina {
-      width: calc(100% - 24px);
-   }
+  /* Caja centrada que limita el ancho máximo del contenido / Cabecera de la web (arriba): logo a la izquierda y menú a la derecha / Pie de página (abajo del todo) / Estructura general: contenido principal a la izquierda y barra lateral a la derecha
+     Se aplica a: elementos con clase «contenedor» | elementos con clase «cabecera-sitio» | elementos con clase «pie-sitio» | elementos con clase «estructura-pagina» */
+  .contenedor,
+  .cabecera-sitio,
+  .pie-sitio,
+  .estructura-pagina {
+    width: calc(100% - 24px);                   /* Ancho · calc() = operación matemática */
+  }
 
-   .navegacion a {
-      padding: 7px;
-      font-size: 0.7rem;
-   }
+  /* Se aplica a: «a» (enlace), dentro de elementos con clase «navegacion» */
+  .navegacion a {
+    padding: 7px;                               /* Relleno interior (espacio entre el borde y el contenido) */
+    font-size: 0.7rem;                          /* Tamaño de la letra */
+  }
 
-   .nombre-marca {
-      font-size: 0.82rem;
-   }
+  /* Nombre y subtítulo que van junto al logo */
+  .nombre-marca {
+    font-size: 0.82rem;                         /* Tamaño de la letra */
+  }
 }

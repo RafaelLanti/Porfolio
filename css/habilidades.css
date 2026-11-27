@@ -1,121 +1,163 @@
-/* Estilos específicos de esta página */
+/* ESTILOS SOLO DE LA PÁGINA DE HABILIDADES (habilidades.html)
+   Los estilos comunes están en styles.css. */
 
 /* Habilidades */
+
+/* Cuadrícula con las tarjetas de habilidades */
 .rejilla-habilidades {
-   display: grid;
-   grid-template-columns: repeat(2, 1fr);
-   gap: 18px;
-}
-.tarjeta-habilidad {
-   padding: 30px;
-   border-radius: var(--radio-borde);
-   border: 1px solid var(--borde);
-   background: white;
-}
-.habilidad-destacada {
-   background: #edf3e6;
-   border-color: #d8e3cf;
-}
-.cabecera-habilidad {
-   display: flex;
-   justify-content: space-between;
-   align-items: center;
-   margin-bottom: 27px;
-}
-.cabecera-habilidad > span {
-   display: grid;
-   place-items: center;
-   width: 47px;
-   height: 47px;
-   border-radius: 13px;
-   background: var(--verde);
-   color: var(--texto-principal);
-   font-weight: 800;
-   font-size: 1.05rem;
-}
-.cabecera-habilidad > small {
-   font-size: 0.65rem;
-   color: #7b8980;
-   font-weight: 800;
-   letter-spacing: 0.1em;
-}
-.tarjeta-habilidad h2 {
-   font-size: 1.65rem;
-   margin-bottom: 12px;
-}
-.tarjeta-habilidad > p {
-   font-size: 0.9rem;
-   min-height: 73px;
-}
-.tarjeta-habilidad ul {
-   list-style: none;
-   padding: 0;
-   margin: 22px 0 25px;
-}
-.tarjeta-habilidad li {
-   padding: 9px 0 9px 22px;
-   position: relative;
-   border-bottom: 1px solid #73877024;
-   font-size: 0.87rem;
-}
-.tarjeta-habilidad li:before {
-   content: "↗";
-   position: absolute;
-   left: 0;
-   color: #688b37;
-   font-weight: 800;
-}
-.pie-habilidad {
-   display: flex;
-   justify-content: space-between;
-   border-top: 1px solid #73877033;
-   padding-top: 17px;
-   color: #74836e;
-   font-size: 0.62rem;
-   font-weight: 800;
-   letter-spacing: 0.1em;
-}
-.pie-habilidad b {
-   color: #688b37;
-   font-size: 0.9rem;
-}
-.aviso {
-   padding: 17px 20px;
-   margin-top: 25px;
-   border-left: 3px solid #a6ca66;
-   background: #edf0e8;
-   color: #69766a;
-   font-size: 0.83rem;
-}
-.aviso strong {
-   color: var(--texto-principal);
+  display: grid;                              /* Tipo de caja y forma de colocar su contenido · «grid» = cuadrícula: filas y columnas */
+  grid-template-columns: repeat(2, 1fr);      /* Define las columnas de la cuadrícula · repeat(n, x) = repite la columna n veces · fr = fracción del espacio disponible */
+  gap: 18px;                                  /* Espacio entre los elementos hijos */
 }
 
-@media  (max-width: 680px)  {
-  .tarjeta-habilidad { padding: 23px; }
+/* Tarjeta de un grupo de habilidades (título, texto y lista) */
+.tarjeta-habilidad {
+  padding: 30px;                              /* Relleno interior (espacio entre el borde y el contenido) */
+  border-radius: var(--radio-borde);          /* Redondeo de las esquinas */
+  border: 1px solid var(--borde);             /* Borde de la caja (grosor, tipo y color) */
+  background: white;                          /* Fondo de la caja (color, degradado o imagen) */
+}
+
+/* Variante resaltada de la tarjeta (el área principal: redes) */
+.habilidad-destacada {
+  background: #edf3e6;                        /* Fondo de la caja (color, degradado o imagen) */
+  border-color: #d8e3cf;                      /* Color del borde */
+}
+
+/* Cabecera de la tarjeta: símbolo y número de área */
+.cabecera-habilidad {
+  display: flex;                              /* Tipo de caja y forma de colocar su contenido · «flex» = caja flexible: coloca los hijos en fila o en columna */
+  justify-content: space-between;             /* Reparte los elementos a lo largo del eje principal (horizontal si están en fila) · «space-between» = separa los elementos: uno en cada extremo y el resto repartidos */
+  align-items: center;                        /* Alinea los elementos hijos en el eje transversal (vertical si están en fila) · «center» = centrados verticalmente */
+  margin-bottom: 27px;                        /* Margen exterior inferior */
+}
+
+/* Se aplica a: «span» (texto en línea (span)), hijo directo de elementos con clase «cabecera-habilidad» */
+.cabecera-habilidad > span {
+  display: grid;                              /* Tipo de caja y forma de colocar su contenido · «grid» = cuadrícula: filas y columnas */
+  place-items: center;                        /* Centra el contenido de cada celda (vertical y horizontal) · «center» = centrado */
+  width: 47px;                                /* Ancho */
+  height: 47px;                               /* Alto */
+  border-radius: 13px;                        /* Redondeo de las esquinas */
+  background: var(--verde);                   /* Fondo de la caja (color, degradado o imagen) */
+  color: var(--texto-principal);              /* Color del texto */
+  font-weight: 800;                           /* Grosor de la letra (400 normal, 700 negrita, 800 extranegrita) */
+  font-size: 1.05rem;                         /* Tamaño de la letra */
+}
+
+/* Se aplica a: «small» (texto pequeño), hijo directo de elementos con clase «cabecera-habilidad» */
+.cabecera-habilidad > small {
+  font-size: 0.65rem;                         /* Tamaño de la letra */
+  color: #7b8980;                             /* Color del texto */
+  font-weight: 800;                           /* Grosor de la letra (400 normal, 700 negrita, 800 extranegrita) */
+  letter-spacing: 0.1em;                      /* Espacio entre letras */
+}
+
+/* Se aplica a: «h2» (título de sección), dentro de elementos con clase «tarjeta-habilidad» */
+.tarjeta-habilidad h2 {
+  font-size: 1.65rem;                         /* Tamaño de la letra */
+  margin-bottom: 12px;                        /* Margen exterior inferior */
+}
+
+/* Se aplica a: «p» (párrafo), hijo directo de elementos con clase «tarjeta-habilidad» */
+.tarjeta-habilidad > p {
+  font-size: 0.9rem;                          /* Tamaño de la letra */
+  min-height: 73px;                           /* Alto mínimo */
+}
+
+/* Se aplica a: «ul» (lista), dentro de elementos con clase «tarjeta-habilidad» */
+.tarjeta-habilidad ul {
+  list-style: none;                           /* Viñetas de las listas · «none» = sin viñetas */
+  padding: 0;                                 /* Relleno interior (espacio entre el borde y el contenido) */
+  margin: 22px 0 25px;                        /* Margen exterior (espacio fuera de la caja) */
+}
+
+/* Se aplica a: «li» (elemento de lista), dentro de elementos con clase «tarjeta-habilidad» */
+.tarjeta-habilidad li {
+  padding: 9px 0 9px 22px;                    /* Relleno interior (espacio entre el borde y el contenido) */
+  position: relative;                         /* Forma de colocar la caja en la página · «relative» = se coloca normal, pero sirve de referencia para las cajas absolutas de dentro */
+  border-bottom: 1px solid #73877024;         /* Borde inferior */
+  font-size: 0.87rem;                         /* Tamaño de la letra */
+}
+
+/* Se aplica a: «li» (elemento de lista), contenido decorativo insertado justo antes, dentro de elementos con clase «tarjeta-habilidad» */
+.tarjeta-habilidad li:before {
+  content: "↗";                               /* Texto o símbolo que se inserta con ::before o ::after */
+  position: absolute;                         /* Forma de colocar la caja en la página · «absolute» = se coloca libremente dentro del padre relativo */
+  left: 0;                                    /* Distancia al borde izquierdo (solo en cajas posicionadas) */
+  color: #688b37;                             /* Color del texto */
+  font-weight: 800;                           /* Grosor de la letra (400 normal, 700 negrita, 800 extranegrita) */
+}
+
+/* Pie de la tarjeta con la etiqueta del área */
+.pie-habilidad {
+  display: flex;                              /* Tipo de caja y forma de colocar su contenido · «flex» = caja flexible: coloca los hijos en fila o en columna */
+  justify-content: space-between;             /* Reparte los elementos a lo largo del eje principal (horizontal si están en fila) · «space-between» = separa los elementos: uno en cada extremo y el resto repartidos */
+  border-top: 1px solid #73877033;            /* Borde superior */
+  padding-top: 17px;                          /* Relleno interior superior */
+  color: #74836e;                             /* Color del texto */
+  font-size: 0.62rem;                         /* Tamaño de la letra */
+  font-weight: 800;                           /* Grosor de la letra (400 normal, 700 negrita, 800 extranegrita) */
+  letter-spacing: 0.1em;                      /* Espacio entre letras */
+}
+
+/* Se aplica a: «b» (texto en negrita), dentro de elementos con clase «pie-habilidad» */
+.pie-habilidad b {
+  color: #688b37;                             /* Color del texto */
+  font-size: 0.9rem;                          /* Tamaño de la letra */
+}
+
+/* Nota de aviso o transparencia al final de la página */
+.aviso {
+  padding: 17px 20px;                         /* Relleno interior (espacio entre el borde y el contenido) */
+  margin-top: 25px;                           /* Margen exterior superior */
+  border-left: 3px solid #a6ca66;             /* Borde izquierdo */
+  background: #edf0e8;                        /* Fondo de la caja (color, degradado o imagen) */
+  color: #69766a;                             /* Color del texto */
+  font-size: 0.83rem;                         /* Tamaño de la letra */
+}
+
+/* Se aplica a: «strong» (texto en negrita), dentro de elementos con clase «aviso» */
+.aviso strong {
+  color: var(--texto-principal);              /* Color del texto */
+}
+
+/* Reglas que SOLO se aplican cuando la ventana mide 680 píxeles de ancho o MENOS (pantallas pequeñas). */
+@media (max-width: 680px) {
+  /* Tarjeta de un grupo de habilidades (título, texto y lista) */
+  .tarjeta-habilidad {
+    padding: 23px;                              /* Relleno interior (espacio entre el borde y el contenido) */
+  }
 }
 
 /* Ajustes para pantallas pequeñas */
+
+/* Reglas que SOLO se aplican cuando la ventana mide 680 píxeles de ancho o MENOS (pantallas pequeñas). */
 @media (max-width: 680px) {
-   .rejilla-habilidades {
-      grid-template-columns: minmax(0, 1fr);
-   }
+  /* Cuadrícula con las tarjetas de habilidades */
+  .rejilla-habilidades {
+    grid-template-columns: minmax(0, 1fr);      /* Define las columnas de la cuadrícula · minmax(mín, máx) = tamaño de columna con límites · fr = fracción del espacio disponible */
+  }
 
-   .tarjeta-habilidad {
-      min-width: 0;
-      padding: 20px;
-   }
+  /* Tarjeta de un grupo de habilidades (título, texto y lista) */
+  .tarjeta-habilidad {
+    min-width: 0;                               /* Ancho mínimo */
+    padding: 20px;                              /* Relleno interior (espacio entre el borde y el contenido) */
+  }
 
-   .tarjeta-habilidad h2 {
-      font-size: 1.45rem;
-   }
+  /* Se aplica a: «h2» (título de sección), dentro de elementos con clase «tarjeta-habilidad» */
+  .tarjeta-habilidad h2 {
+    font-size: 1.45rem;                         /* Tamaño de la letra */
+  }
 
-   .tarjeta-habilidad > p {
-      min-height: 0;
-   }
+  /* Se aplica a: «p» (párrafo), hijo directo de elementos con clase «tarjeta-habilidad» */
+  .tarjeta-habilidad > p {
+    min-height: 0;                              /* Alto mínimo */
+  }
 
-   .pie-habilidad {
-      gap: 12px;
-      flex-wrap: wrap;
-   }
+  /* Pie de la tarjeta con la etiqueta del área */
+  .pie-habilidad {
+    gap: 12px;                                  /* Espacio entre los elementos hijos */
+    flex-wrap: wrap;                            /* Permite que los elementos pasen a la línea siguiente si no caben · «wrap» = pasa a otra línea si no cabe */
+  }
 }

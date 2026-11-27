@@ -1,17 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
-  <channel>
-    <title>Portfolio de Rafael Lanti Garrocho</title>
-    <link>index.html</link>
-    <description>Portfolio sobre mi formación, habilidades y proyectos en informática, sistemas y redes.</description>
-    <language>es-es</language>
-    <category>Informática / Sistemas / Redes / Desarrollo web</category>
-    <copyright>Rafael Lanti Garrocho</copyright>
+<!-- =====================================================================
+     CANAL RSS (rss.xml)
+     Un «canal RSS» es una lista de las páginas de la web en un formato que
+     entienden los lectores de noticias, para que alguien pueda suscribirse.
+     XML funciona como HTML: etiquetas que se abren <así> y se cierran </así>.
+     ===================================================================== -->
+<rss version="2.0"> <!-- Formato RSS, versión 2.0 -->
+  <channel> <!-- «Canal»: la información general de la web y sus elementos -->
+    <title>Portfolio de Rafael Lanti Garrocho</title> <!-- Nombre del canal -->
+    <link>index.html</link> <!-- Página principal de la web -->
+    <description>Portfolio sobre mi formación, habilidades y proyectos en informática, sistemas y redes.</description> <!-- Resumen del contenido -->
+    <language>es-es</language> <!-- Idioma: español de España -->
+    <category>Informática / Sistemas / Redes / Desarrollo web</category> <!-- Temática general -->
+    <copyright>Rafael Lanti Garrocho</copyright> <!-- Autor / propietario de los derechos -->
+
+    <!-- Cada <item> es una página que aparece en la lista del canal -->
     <item>
-      <title>Sobre mí</title>
-      <description>Conoce mi formación en Administración de Sistemas Informáticos en Red (ASIR), mis intereses y mi experiencia práctica.</description>
-      <link>sobre-mi.html</link>
-      <category>Formación</category>
+      <title>Sobre mí</title> <!-- Título del elemento -->
+      <description>Conoce mi formación en Administración de Sistemas Informáticos en Red (ASIR), mis intereses y mi experiencia práctica.</description> <!-- Resumen -->
+      <link>sobre-mi.html</link> <!-- Página a la que lleva -->
+      <category>Formación</category> <!-- Tema del elemento -->
     </item>
     <item>
       <title>Habilidades informáticas</title>

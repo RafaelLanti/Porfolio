@@ -1,444 +1,397 @@
 <!DOCTYPE html>
+<!-- DOCTYPE: indica al navegador que esto es un documento HTML5 moderno -->
+<!-- =====================================================================
+     PÁGINA: INICIO (portada de la web)
+     Archivo: index.html
+     Estilos que usa: css/styles.css (comunes) + css/index.css (solo de esta página)
+
+     CÓMO LEER ESTE HTML
+     HTML son «etiquetas» que dicen QUÉ es cada cosa de la página:
+         <etiqueta atributo="valor">contenido</etiqueta>
+     Las etiquetas se abren <así> y se cierran </así>; unas dentro de otras.
+     El atributo class="nombre" conecta la etiqueta con su aspecto en el CSS.
+     Atributos frecuentes:
+         href   = dirección a la que lleva un enlace
+         src    = ruta del archivo de una imagen
+         alt    = descripción de la imagen para quien no puede verla
+         target="_blank" = abre el enlace en una pestaña nueva
+         rel="noopener noreferrer" = medida de seguridad para enlaces externos
+         aria-label = texto para lectores de pantalla (accesibilidad)
+
+     ETIQUETAS QUE APARECEN EN ESTE ARCHIVO
+      <html>     = raíz del documento; lang="es" indica que está en español
+      <head>     = información «invisible»: título, estilos, descripción...
+      <meta>     = dato sobre la página (codificación, descripción...)
+      <title>    = título que sale en la pestaña del navegador
+      <link>     = enlaza con otro archivo (estilos CSS, canales RSS...)
+      <body>     = todo lo que se ve en la página
+      <header>   = cabecera
+      <a>        = enlace (href = a dónde lleva)
+      <span>     = trozo de texto dentro de una línea
+      <small>    = texto pequeño
+      <nav>      = zona de menú / enlaces de navegación
+      <div>      = caja genérica para agrupar cosas
+      <main>     = contenido principal
+      <section>  = sección temática
+      <p>        = párrafo
+      <i>        = aquí se usa como elemento decorativo
+      <h1>       = título principal (solo uno por página)
+      <br>       = salto de línea
+      <strong>   = texto importante (negrita)
+      <img>      = imagen
+      <h2>       = título de sección
+      <article>  = bloque independiente (tarjeta, proyecto...)
+      <h3>       = subtítulo
+      <b>        = texto en negrita
+      <aside>    = contenido lateral
+      <ul>       = lista con viñetas
+      <li>       = elemento de una lista
+      <footer>   = pie de página
+
+     Guía completa del código: LEEME_GUIA_DEL_CODIGO.md
+     ===================================================================== -->
 <html lang="es">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-  <meta content="Portfolio de Rafael Lanti Garrocho, estudiante de ASIR interesado en sistemas, redes inform&aacute;ticas y desarrollo web." name="description"/>
-  <title>
-   Inicio | Rafael Lanti Garrocho
-  </title>
-  <link href="css/styles.css" rel="stylesheet"/>
-  <link href="css/index.css" rel="stylesheet"/>
-  <link href="rss.xml" rel="alternate" title="RSS - Portfolio de Rafael Lanti Garrocho" type="application/rss+xml"/>
-  <link href="atom.xml" rel="alternate" title="Atom - Portfolio de Rafael Lanti Garrocho" type="application/atom+xml"/>
- </head>
- <body>
-  <header class="cabecera-sitio">
-   <a class="marca" href="index.html">
-    <span class="simbolo-marca">
-     RL
-    </span>
-    <span class="nombre-marca">
-     Rafael Lanti Garrocho
-     <small>
-      Inform&aacute;tica &middot; Sistemas &middot; Redes
-     </small>
-    </span>
-   </a>
-   <nav aria-label="Navegaci&oacute;n principal" class="navegacion">
-    <a class="activo" href="index.html">
-     Inicio
-    </a>
-    <a class="" href="sobre-mi.html">
-     Sobre m&iacute;
-    </a>
-    <a class="" href="habilidades.html">
-     Habilidades
-    </a>
-    <a class="" href="proyectos.html">
-     Proyectos
-    </a>
-    <a class="" href="proceso.html">
-     Mi m&eacute;todo
-    </a>
-    <a class="contacto-navegacion" href="contacto.html">
-     Contacto &nearrow;
-    </a>
-    <a aria-label="Abrir RSS" class="enlace-canales" href="rss.xml" type="application/rss+xml">
-     RSS
-    </a>
-    <a aria-label="Abrir Atom" class="enlace-canales" href="atom.xml" type="application/atom+xml">
-     Atom
-    </a>
-   </nav>
-  </header>
-  <div class="estructura-pagina">
-   <main class="contenido-principal">
-    <section class="portada contenedor">
-     <div class="texto-portada">
-      <p class="antetitulo">
-       <i>
-       </i>
-       PORTFOLIO &middot; PERFIL
-      </p>
-      <h1>
-       La tecnolog&iacute;a me mueve.
-       <br/>
-       <span>
-        Resolver problemas, tambi&eacute;n.
-       </span>
-      </h1>
-      <p class="introduccion-portada">
-       Soy Rafael Lanti Garrocho, estudiante de Administraci&oacute;n de Sistemas Inform&aacute;ticos en Red (ASIR). Me interesan
-            la infraestructura inform&aacute;tica, la configuraci&oacute;n de redes y el desarrollo web.
-      </p>
-      <div class="botones-portada">
-       <a class="boton boton-oscuro" href="proyectos.html">
-        Explorar proyectos &nearrow;
-       </a>
-       <a class="enlace-texto" href="contacto.html">
-        Contactar conmigo &rarr;
-       </a>
-      </div>
-      <div class="prueba-portada">
-       <span class="icono-prueba">
-        &nearrow;
-       </span>
-       <p>
-        <strong>
-         Experiencia pr&aacute;ctica
-        </strong>
-        <br/>
-        Pr&aacute;cticas en dos ayuntamientos y una empresa privada.
-       </p>
-      </div>
-     </div>
-     <div class="visual-portada retrato-portada">
-      <div class="marco-retrato">
-       <!-- Sustituye la ruta por el nombre de tu foto. Guarda la imagen en la carpeta images. -->
-       <img alt="Fotograf&iacute;a de Rafael Lanti Garrocho" class="foto-perfil" src="imagenes/imagen-mia.png"/>
-       <div class="pie-retrato">
-        <span class="punto-retrato">
+
+  <head>
+    <!-- Codificación de caracteres UTF-8: permite tildes, la ñ y símbolos -->
+    <meta charset="utf-8">
+    <!-- Hace que la página se adapte al ancho de los móviles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Descripción de la página: es el texto que suelen mostrar los buscadores (Google...) -->
+    <meta
+      name="description"
+      content="Portfolio de Rafael Lanti Garrocho, estudiante de ASIR interesado en sistemas, redes informáticas y desarrollo web."
+    >
+    <!-- Título que aparece en la pestaña del navegador -->
+    <title>Inicio | Rafael Lanti Garrocho</title>
+    <!-- Estilos (CSS) COMUNES a todas las páginas -->
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Estilos (CSS) propios de esta página: css/index.css -->
+    <link rel="stylesheet" href="css/index.css">
+    <!-- Avisa a los navegadores de que existe un canal RSS (noticias a las que se puede
+         suscribir) -->
+    <link
+      rel="alternate"
+      href="rss.xml"
+      type="application/rss+xml"
+      title="RSS - Portfolio de Rafael Lanti Garrocho"
+    >
+    <!-- Avisa a los navegadores de que existe un canal Atom (noticias a las que se puede
+         suscribir) -->
+    <link
+      rel="alternate"
+      href="atom.xml"
+      type="application/atom+xml"
+      title="Atom - Portfolio de Rafael Lanti Garrocho"
+    >
+  </head>
+
+  <body>
+    <!-- Cabecera de la web (arriba): logo a la izquierda y menú a la derecha -->
+    <header class="cabecera-sitio">
+      <!-- Logo + nombre de la persona (es un enlace a la página de inicio) -->
+      <a class="marca" href="index.html">
+        <span class="simbolo-marca">RL</span>
+        <span class="nombre-marca">
+          Rafael Lanti Garrocho
+          <small>Informática · Sistemas · Redes</small>
         </span>
-        DISPONIBLE PARA APRENDER Y COLABORAR
-       </div>
-      </div>
-      <div class="nota-retrato">
-       <strong>
-        Rafael Lanti Garrocho
-       </strong>
-       <span>
-        ASIR &middot; Sistemas &middot; Redes &middot; Desarrollo web
-       </span>
-      </div>
-     </div>
-    </section>
-    <section class="franja-estadisticas">
-     <div class="contenedor rejilla-estadisticas">
-      <div class="dato-estadistico">
-       <strong>
-        ASIR
-       </strong>
-       <span>
-        Formaci&oacute;n actual
-       </span>
-      </div>
-      <div class="dato-estadistico">
-       <strong>
-        3
-       </strong>
-       <span>
-        Entornos de pr&aacute;cticas
-       </span>
-      </div>
-      <div class="dato-estadistico">
-       <strong>
-        +400.000
-       </strong>
-       <span>
-        Visitas adicionales en un proyecto de club deportivo
-       </span>
-      </div>
-     </div>
-    </section>
-    <section class="seccion contenedor">
-     <div class="introduccion-seccion">
-      <div>
-       <p class="antetitulo">
-        &Aacute;REAS DE INTER&Eacute;S
-       </p>
-       <h2>
-        Una base t&eacute;cnica con
-        <br/>
-        <span>
-         mentalidad de aprendizaje.
-        </span>
-       </h2>
-      </div>
-      <p>
-       Me gusta entender c&oacute;mo funcionan las cosas, investigar cuando aparece un reto y encontrar soluciones
-            pr&aacute;cticas.
-      </p>
-     </div>
-     <div class="rejilla-areas">
-      <article class="tarjeta-area area-redes">
-       <div class="cabecera-area">
-        <span class="icono-area">
-         ⌁
-        </span>
-        <small>
-         01 / INFRAESTRUCTURA
-        </small>
-       </div>
-       <h3>
-        Redes inform&aacute;ticas
-       </h3>
-       <p>
-        Configuraci&oacute;n de routers y Wi-Fi, conectividad, direccionamiento IP y subnetting.
-       </p>
-       <a href="habilidades.html">
-        Ver competencias &nearrow;
-       </a>
-       <span class="decoracion-tarjeta">
-        &middot;&middot;&middot;&middot;&middot;&middot;
-       </span>
-      </article>
-      <article class="tarjeta-area area-desarrollo-web">
-       <div class="cabecera-area">
-        <span class="icono-area">
-         &lt;/&gt;
-        </span>
-        <small>
-         02 / DESARROLLO
-        </small>
-       </div>
-       <h3>
-        Desarrollo web
-       </h3>
-       <p>
-        Creaci&oacute;n y mejora de p&aacute;ginas web, con especial inter&eacute;s en HTML, CSS y estructura visual.
-       </p>
-       <a href="proyectos.html">
-        Ver proyectos &nearrow;
-       </a>
-       <span class="decoracion-tarjeta decoracion-web">
-        01
-        <br/>
-        10
-        <br/>
-        11
-       </span>
-      </article>
-      <article class="tarjeta-area area-sistemas">
-       <div class="cabecera-area">
-        <span class="icono-area">
-         ▣
-        </span>
-        <small>
-         03 / SISTEMAS
-        </small>
-       </div>
-       <h3>
-        Equipos y sistemas
-       </h3>
-       <p>
-        Configuraci&oacute;n de equipos y formaci&oacute;n continua en administraci&oacute;n de sistemas.
-       </p>
-       <a href="sobre-mi.html">
-        Mi trayectoria &nearrow;
-       </a>
-       <span class="decoracion-tarjeta decoracion-sistemas">
-        +
-       </span>
-      </article>
-     </div>
-    </section>
-    <section class="proyecto-destacado">
-     <div class="contenedor distribucion-destacado">
-      <div>
-       <p class="antetitulo">
-        PROYECTO DESTACADO &middot; COMUNICACI&Oacute;N DIGITAL
-       </p>
-       <h2>
-        De 100.000 a
-        <br/>
-        <span>
-         500.000 visitas.
-        </span>
-       </h2>
-       <p>
-        En un proyecto con un club deportivo, particip&eacute; en la gesti&oacute;n de sus redes sociales y se consigui&oacute; un
-              incremento de aproximadamente 400.000 visitas. Es una experiencia distinta a mi perfil t&eacute;cnico que me
-              ense&ntilde;&oacute; a trabajar con objetivos y observar resultados.
-       </p>
-       <a class="boton boton-contorno" href="proyectos.html">
-        Ver experiencia completa &nearrow;
-       </a>
-      </div>
-      <div class="visual-destacado">
-       <div class="cabecera-grafico">
-        <span>
-         ALCANCE DEL PROYECTO
-        </span>
-        <b>
-         &times;5 visitas
-        </b>
-       </div>
-       <div class="grafico">
-        <div class="barra-grafico barra-antes">
-         <strong>
-          100.000
-         </strong>
+      </a>
+      <!-- Menú de navegación principal -->
+      <nav class="navegacion" aria-label="Navegación principal">
+        <a class="activo" href="index.html">Inicio</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+        <a href="habilidades.html">Habilidades</a>
+        <a href="proyectos.html">Proyectos</a>
+        <a href="proceso.html">Mi método</a>
+        <!-- Botón oscuro «Contacto» del menú -->
+        <a class="contacto-navegacion" href="contacto.html">Contacto ↗</a>
+        <!-- Enlaces pequeños con borde a los canales RSS y Atom  (se repite 2 veces seguidas) -->
+        <a class="enlace-canales" href="rss.xml" aria-label="Abrir RSS" type="application/rss+xml">
+          RSS
+        </a>
+        <a
+          class="enlace-canales"
+          href="atom.xml"
+          aria-label="Abrir Atom"
+          type="application/atom+xml"
+        >
+          Atom
+        </a>
+      </nav>
+    </header>
+
+    <!-- Estructura general: contenido principal a la izquierda y barra lateral a la derecha -->
+    <div class="estructura-pagina">
+      <!-- Zona principal de contenido de cada página -->
+      <main class="contenido-principal">
+        <!-- Portada de la página de inicio: texto a un lado y foto al otro  —  Título: «La
+             tecnología me mueve. Resolver problemas, también.» -->
+        <section class="portada contenedor">
+          <!-- Columna de texto de la portada -->
+          <div class="texto-portada">
+            <!-- Texto pequeño en mayúsculas encima del título (con una raya verde delante) -->
+            <p class="antetitulo"><i></i> PORTFOLIO · PERFIL</p>
+            <h1>La tecnología me mueve. <br> <span>Resolver problemas, también.</span></h1>
+            <!-- Párrafo de presentación de la portada -->
+            <p class="introduccion-portada">
+              Soy Rafael Lanti Garrocho, estudiante de Administración de Sistemas Informáticos en
+              Red (ASIR). Me interesan la infraestructura informática, la configuración de redes y
+              el desarrollo web.
+            </p>
+            <!-- Fila con el botón principal y el enlace de contacto -->
+            <div class="botones-portada">
+              <!-- Botón básico (con esquinas redondeadas y pequeña animación al pasar el ratón)
+                   · Variante de botón con fondo oscuro y texto blanco -->
+              <a class="boton boton-oscuro" href="proyectos.html">Explorar proyectos ↗</a>
+              <a class="enlace-texto" href="contacto.html">Contactar conmigo →</a>
+            </div>
+            <!-- Bloque con icono + frase sobre la experiencia práctica -->
+            <div class="prueba-portada">
+              <span class="icono-prueba">↗</span>
+              <p>
+                <strong>Experiencia práctica</strong>
+                <br>
+                Prácticas en dos ayuntamientos y una empresa privada.
+              </p>
+            </div>
+          </div>
+          <!-- Zona visual de la portada (fondo verde grisáceo con forma de arco) · Variante de
+               la zona visual que contiene la foto de perfil -->
+          <div class="visual-portada retrato-portada">
+            <!-- Marco blanco, ligeramente girado, alrededor de la foto -->
+            <div class="marco-retrato">
+              <!-- Sustituye la ruta por el nombre de tu foto. Guarda la imagen en la carpeta
+                   imagenes. -->
+              <!-- Tu fotografía (rellena el marco sin deformarse) -->
+              <img
+                class="foto-perfil"
+                src="imagenes/imagen-mia.png"
+                alt="Fotografía de Rafael Lanti Garrocho"
+              >
+              <!-- Etiqueta blanca sobre la parte baja de la foto -->
+              <div class="pie-retrato">
+                <span class="punto-retrato"></span>
+                DISPONIBLE PARA APRENDER Y COLABORAR
+              </div>
+            </div>
+            <!-- Nombre y especialidades debajo de la foto -->
+            <div class="nota-retrato">
+              <strong>Rafael Lanti Garrocho</strong>
+              <span>ASIR · Sistemas · Redes · Desarrollo web</span>
+            </div>
+          </div>
+        </section>
+        <!-- Franja oscura a todo el ancho con 3 datos destacados -->
+        <section class="franja-estadisticas">
+          <!-- Cuadrícula de 3 columnas para los datos de la franja -->
+          <div class="contenedor rejilla-estadisticas">
+            <!-- Cada dato de la franja (número grande + explicación)  (se repite 3 veces
+                 seguidas) -->
+            <div class="dato-estadistico"><strong>ASIR</strong> <span>Formación actual</span></div>
+            <div class="dato-estadistico">
+              <strong>3</strong>
+              <span>Entornos de prácticas</span>
+            </div>
+            <div class="dato-estadistico">
+              <strong>+400.000</strong>
+              <span>Visitas adicionales en un proyecto de club deportivo</span>
+            </div>
+          </div>
+        </section>
+        <!-- Sección de la página con espacio vertical arriba y abajo  —  Título: «Una base
+             técnica con mentalidad de aprendizaje.» -->
+        <section class="seccion contenedor">
+          <!-- Cabecera de una sección: título a la izquierda y texto a la derecha -->
+          <div class="introduccion-seccion">
+            <div>
+              <!-- Texto pequeño en mayúsculas encima del título (con una raya verde delante) -->
+              <p class="antetitulo">ÁREAS DE INTERÉS</p>
+              <h2>Una base técnica con <br> <span>mentalidad de aprendizaje.</span></h2>
+            </div>
+            <p>
+              Me gusta entender cómo funcionan las cosas, investigar cuando aparece un reto y
+              encontrar soluciones prácticas.
+            </p>
+          </div>
+          <!-- Cuadrícula de 3 columnas con las tarjetas de áreas de interés -->
+          <div class="rejilla-areas">
+            <!-- Tarjeta de un área de interés (redes, desarrollo web, sistemas) · Tarjeta de
+                 «Redes informáticas» (fondo verde claro)  —  Título: «Redes informáticas» -->
+            <article class="tarjeta-area area-redes">
+              <!-- Parte de arriba de la tarjeta: icono a la izquierda y número a la derecha -->
+              <div class="cabecera-area">
+                <span class="icono-area">⌁</span>
+                <small>01 / INFRAESTRUCTURA</small>
+              </div>
+              <h3>Redes informáticas</h3>
+              <p>
+                Configuración de routers y Wi-Fi, conectividad, direccionamiento IP y subnetting.
+              </p>
+              <a href="habilidades.html">Ver competencias ↗</a>
+              <span class="decoracion-tarjeta">······</span>
+            </article>
+            <!-- Tarjeta de un área de interés (redes, desarrollo web, sistemas) · Tarjeta de
+                 «Desarrollo web» (fondo blanco)  —  Título: «Desarrollo web» -->
+            <article class="tarjeta-area area-desarrollo-web">
+              <!-- Parte de arriba de la tarjeta: icono a la izquierda y número a la derecha -->
+              <div class="cabecera-area">
+                <span class="icono-area">&lt;/&gt;</span>
+                <small>02 / DESARROLLO</small>
+              </div>
+              <h3>Desarrollo web</h3>
+              <p>
+                Creación y mejora de páginas web, con especial interés en HTML, CSS y estructura
+                visual.
+              </p>
+              <a href="proyectos.html">Ver proyectos ↗</a>
+              <span class="decoracion-tarjeta decoracion-web">01 <br> 10 <br> 11</span>
+            </article>
+            <!-- Tarjeta de un área de interés (redes, desarrollo web, sistemas) · Tarjeta de
+                 «Equipos y sistemas» (fondo beige)  —  Título: «Equipos y sistemas» -->
+            <article class="tarjeta-area area-sistemas">
+              <!-- Parte de arriba de la tarjeta: icono a la izquierda y número a la derecha -->
+              <div class="cabecera-area">
+                <span class="icono-area">▣</span>
+                <small>03 / SISTEMAS</small>
+              </div>
+              <h3>Equipos y sistemas</h3>
+              <p>Configuración de equipos y formación continua en administración de sistemas.</p>
+              <a href="sobre-mi.html">Mi trayectoria ↗</a>
+              <span class="decoracion-tarjeta decoracion-sistemas">+</span>
+            </article>
+          </div>
+        </section>
+        <!-- Banda de fondo verde claro con el proyecto más importante  —  Título: «De 100.000 a
+             500.000 visitas.» -->
+        <section class="proyecto-destacado">
+          <!-- Reparte el proyecto destacado en 2 columnas: texto y gráfico -->
+          <div class="contenedor distribucion-destacado">
+            <div>
+              <!-- Texto pequeño en mayúsculas encima del título (con una raya verde delante) -->
+              <p class="antetitulo">PROYECTO DESTACADO · COMUNICACIÓN DIGITAL</p>
+              <h2>De 100.000 a <br> <span>500.000 visitas.</span></h2>
+              <p>
+                En un proyecto con un club deportivo, participé en la gestión de sus redes sociales
+                y se consiguió un incremento de aproximadamente 400.000 visitas. Es una experiencia
+                distinta a mi perfil técnico que me enseñó a trabajar con objetivos y observar
+                resultados.
+              </p>
+              <!-- Botón básico (con esquinas redondeadas y pequeña animación al pasar el ratón)
+                   · Variante de botón con solo borde y fondo casi transparente -->
+              <a class="boton boton-contorno" href="proyectos.html">Ver experiencia completa ↗</a>
+            </div>
+            <!-- Caja blanca translúcida que contiene el gráfico de barras -->
+            <div class="visual-destacado">
+              <!-- Título del gráfico y etiqueta «×5 visitas» -->
+              <div class="cabecera-grafico">
+                <span>ALCANCE DEL PROYECTO</span>
+                <b>×5 visitas</b>
+              </div>
+              <!-- Zona del gráfico de barras -->
+              <div class="grafico">
+                <!-- Barra del gráfico (base común de las dos barras) · Barra pequeña: visitas
+                     antes del proyecto (100.000) -->
+                <div class="barra-grafico barra-antes"><strong>100.000</strong></div>
+                <!-- Barra del gráfico (base común de las dos barras) · Barra grande y verde:
+                     visitas después del proyecto (500.000) -->
+                <div class="barra-grafico barra-despues"><strong>500.000</strong></div>
+                <i></i>
+              </div>
+              <!-- Leyenda del gráfico (Antes / Después) -->
+              <div class="leyenda-grafico">
+                <span><i></i> Antes</span>
+                <span><i></i> Después</span>
+              </div>
+              <p class="nota-grafico">Cifras aproximadas comunicadas para el proyecto.</p>
+            </div>
+          </div>
+        </section>
+        <!-- Sección de la página con espacio vertical arriba y abajo · Bloque final centrado
+             que invita a contactar  —  Título: «Busco una oportunidad para seguir creciendo en
+             informática.» -->
+        <section class="seccion contenedor llamada-final">
+          <!-- Texto pequeño en mayúsculas encima del título (con una raya verde delante) -->
+          <p class="antetitulo">SIGUIENTE PASO</p>
+          <h2>Busco una oportunidad para <br> <span>seguir creciendo en informática.</span></h2>
+          <p>
+            Estoy abierto a prácticas y oportunidades junior donde pueda aportar, aprender y
+            trabajar en equipo.
+          </p>
+          <!-- Botón básico (con esquinas redondeadas y pequeña animación al pasar el ratón) ·
+               Variante de botón con fondo oscuro y texto blanco -->
+          <a class="boton boton-oscuro" href="contacto.html">Hablemos ↗</a>
+        </section>
+      </main>
+      <!-- Barra lateral derecha con accesos rápidos (se queda fija al bajar la página) -->
+      <aside class="barra-lateral" aria-label="Barra lateral de acceso rápido">
+        <!-- Tarjeta lateral: perfil y disponibilidad -->
+        <div class="tarjeta-lateral">
+          <!-- Fila con las iniciales y el nombre, dentro de la tarjeta de perfil -->
+          <div class="perfil-lateral">
+            <span class="avatar-lateral">RL</span>
+            <!-- Nombre y estudios al lado del avatar -->
+            <div class="datos-lateral">
+              <strong>Rafael Lanti</strong>
+              <small>ASIR · Redes y Sistemas</small>
+            </div>
+          </div>
+          <!-- Etiqueta verde clara que indica «Disponible» -->
+          <div class="estado-lateral">
+            <span class="punto-estado"></span>
+            <span>Disponible</span>
+          </div>
         </div>
-        <div class="barra-grafico barra-despues">
-         <strong>
-          500.000
-         </strong>
+        <div class="tarjeta-lateral">
+          <p class="titulo-lateral">SECCIONES</p>
+          <!-- Menú de enlaces numerados de la barra lateral -->
+          <nav class="menu-lateral" aria-label="Menú lateral">
+            <a class="activo-lateral" href="index.html"><span>00</span> Inicio</a>
+            <a href="sobre-mi.html"><span>01</span> Sobre mí</a>
+            <a href="habilidades.html"><span>02</span> Habilidades</a>
+            <a href="proyectos.html"><span>03</span> Proyectos</a>
+            <a href="proceso.html"><span>04</span> Mi método</a>
+            <a href="contacto.html"><span>05</span> Contacto</a>
+          </nav>
         </div>
-        <i>
-        </i>
-       </div>
-       <div class="leyenda-grafico">
-        <span>
-         <i>
-         </i>
-         Antes
-        </span>
-        <span>
-         <i>
-         </i>
-         Despu&eacute;s
-        </span>
-       </div>
-       <p class="nota-grafico">
-        Cifras aproximadas comunicadas para el proyecto.
-       </p>
-      </div>
-     </div>
-    </section>
-    <section class="seccion contenedor llamada-final">
-     <p class="antetitulo">
-      SIGUIENTE PASO
-     </p>
-     <h2>
-      Busco una oportunidad para
-      <br/>
-      <span>
-       seguir creciendo en inform&aacute;tica.
-      </span>
-     </h2>
-     <p>
-      Estoy abierto a pr&aacute;cticas y oportunidades junior donde pueda aportar, aprender y trabajar en equipo.
-     </p>
-     <a class="boton boton-oscuro" href="contacto.html">
-      Hablemos &nearrow;
-     </a>
-    </section>
-   </main>
-   <aside aria-label="Barra lateral de acceso r&aacute;pido" class="barra-lateral">
-    <div class="tarjeta-lateral">
-     <div class="perfil-lateral">
-      <span class="avatar-lateral">
-       RL
-      </span>
-      <div class="datos-lateral">
-       <strong>
-        Rafael Lanti
-       </strong>
-       <small>
-        ASIR &middot; Redes y Sistemas
-       </small>
-      </div>
-     </div>
-     <div class="estado-lateral">
-      <span class="punto-estado">
-      </span>
-      <span>
-       Disponible
-      </span>
-     </div>
+        <div class="tarjeta-lateral">
+          <p class="titulo-lateral">ESPECIALIDADES</p>
+          <!-- Lista con viñetas (puntos) de especialidades -->
+          <ul class="lista-lateral">
+            <li>Redes y Subnetting IPv4</li>
+            <li>Routers y conectividad Wi-Fi</li>
+            <li>Administración de sistemas</li>
+            <li>HTML5 y CSS3</li>
+          </ul>
+        </div>
+        <div class="tarjeta-lateral">
+          <p class="titulo-lateral">CANALES Y REDES</p>
+          <!-- Rejilla de 2 columnas con botones a redes y canales -->
+          <div class="enlaces-lateral">
+            <a
+              href="https://www.linkedin.com/in/rafael-lanti-garrocho-1a99183ab?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn ↗
+            </a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="rss.xml">Canal RSS ↗</a>
+            <a href="atom.xml">Canal Atom ↗</a>
+          </div>
+        </div>
+      </aside>
     </div>
-    <div class="tarjeta-lateral">
-     <p class="titulo-lateral">
-      SECCIONES
-     </p>
-     <nav aria-label="Men&uacute; lateral" class="menu-lateral">
-      <a class="activo-lateral" href="index.html">
-       <span>
-        00
-       </span>
-       Inicio
+
+    <!-- Pie de página (abajo del todo) -->
+    <footer class="pie-sitio">
+      <!-- Logo + nombre de la persona (es un enlace a la página de inicio) -->
+      <a class="marca" href="index.html">
+        <span class="simbolo-marca">RL</span>
+        <span class="nombre-marca">Rafael Lanti Garrocho <small>Portfolio profesional</small></span>
       </a>
-      <a href="sobre-mi.html">
-       <span>
-        01
-       </span>
-       Sobre m&iacute;
-      </a>
-      <a href="habilidades.html">
-       <span>
-        02
-       </span>
-       Habilidades
-      </a>
-      <a href="proyectos.html">
-       <span>
-        03
-       </span>
-       Proyectos
-      </a>
-      <a href="proceso.html">
-       <span>
-        04
-       </span>
-       Mi m&eacute;todo
-      </a>
-      <a href="contacto.html">
-       <span>
-        05
-       </span>
-       Contacto
-      </a>
-     </nav>
-    </div>
-    <div class="tarjeta-lateral">
-     <p class="titulo-lateral">
-      ESPECIALIDADES
-     </p>
-     <ul class="lista-lateral">
-      <li>
-       Redes y Subnetting IPv4
-      </li>
-      <li>
-       Routers y conectividad Wi-Fi
-      </li>
-      <li>
-       Administraci&oacute;n de sistemas
-      </li>
-      <li>
-       HTML5 y CSS3
-      </li>
-     </ul>
-    </div>
-    <div class="tarjeta-lateral">
-     <p class="titulo-lateral">
-      CANALES Y REDES
-     </p>
-     <div class="enlaces-lateral">
-      <a href="https://www.linkedin.com/in/rafael-lanti-garrocho-1a99183ab?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" rel="noopener noreferrer" target="_blank">
-       LinkedIn &nearrow;
-      </a>
-      <a href="https://github.com/" rel="noopener noreferrer" target="_blank">
-       GitHub &nearrow;
-      </a>
-      <a href="rss.xml">
-       Canal RSS &nearrow;
-      </a>
-      <a href="atom.xml">
-       Canal Atom &nearrow;
-      </a>
-     </div>
-    </div>
-   </aside>
-  </div>
-  <footer class="pie-sitio">
-   <a class="marca" href="index.html">
-    <span class="simbolo-marca">
-     RL
-    </span>
-    <span class="nombre-marca">
-     Rafael Lanti Garrocho
-     <small>
-      Portfolio profesional
-     </small>
-    </span>
-   </a>
-   <p>
-    En formaci&oacute;n, con ganas de aprender y aportar.
-   </p>
-   <a href="contacto.html">
-    Hablemos &nearrow;
-   </a>
-  </footer>
- </body>
+      <p>En formación, con ganas de aprender y aportar.</p>
+      <a href="contacto.html">Hablemos ↗</a>
+    </footer>
+  </body>
 </html>
